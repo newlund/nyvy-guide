@@ -240,7 +240,10 @@ Käynnistys jumittui, ja Nyvy yrittää itse uudelleen enintään kolme kertaa. 
 Palveluntarjoaja listaa nimikkeen, mutta tiedostoa ei enää ole. Sitä ei voi korjata Nyvyssä. Valitse toinen versio, jos sellainen on.
 
 ### Kuva pätkii tai latautuu jatkuvasti
-Tarkista verkko. 4K tarvitsee noin 25 Mbit/s tasaisesti, ja kiinteä yhteys on luotettavampi kuin wifi. Jos vain yksi kanava tai elokuva pätkii, ongelma on yleensä palveluntarjoajan päässä. Kun elokuvan kuva pysähtyy odottamaan dataa, sen päälle tulee latausosoitin, kunnes kuva jatkuu.
+Tarkista verkko. 4K tarvitsee noin 25 Mbit/s tasaisesti, ja kiinteä yhteys on luotettavampi kuin wifi. Jos vain yksi kanava tai elokuva pätkii, ongelma on yleensä palveluntarjoajan päässä. Kun elokuvan kuva pysähtyy odottamaan dataa, sen päälle tulee latausosoitin, kunnes kuva jatkuu. Jos kuva pysähtyy yhä uudelleen, Nyvy näyttää välillä "Hidas yhteys: video odottaa dataa", jotta tiedät, ettei sovellus ole jumissa.
+
+### "Vaihdettiin television omaan soittimeen, jotta elokuva toistuu katkeamatta"
+Muutamassa erittäin suuren bittinopeuden 4K-elokuvassa on kohtia, jotka ovat liian suuria Nyvyn soittimelle televisiossa. Silloin Nyvy jatkaa television omassa soittimessa samasta kohdasta, jotta elokuva jatkuu. Valitsemasi tekstitys piirretään silloin television omalla tyylillä, joten se voi näyttää erilaiselta kuin asetuksesi.
 
 ### Asetuksissa lukee "Download stalled"
 Palveluntarjoaja lakkasi lähettämästä soittolistaa tai TV-opasta kesken, ja Nyvy luovutti 30 sekunnin jälkeen. Se, mitä sinulla jo oli, säilyy. Yritä myöhemmin uudelleen: *Asetukset* → *Tili* → *Päivitä valikoima*.

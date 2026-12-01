@@ -240,7 +240,10 @@ Het starten bleef hangen, en Nyvy probeert het zelf tot drie keer opnieuw. Meest
 De aanbieder toont de titel, maar heeft het bestand niet meer. Dat kan in Nyvy niet worden opgelost. Kies een andere versie als die er is.
 
 ### Het beeld hapert of blijft laden
-Controleer het netwerk. 4K heeft ongeveer 25 Mbit/s stabiel nodig, en een bekabelde verbinding is betrouwbaarder dan wifi. Hapert maar één zender of film, dan ligt het probleem meestal bij de aanbieder. Als het beeld van een film stilstaat omdat het op data wacht, verschijnt er een laadcirkel op tot het verdergaat.
+Controleer het netwerk. 4K heeft ongeveer 25 Mbit/s stabiel nodig, en een bekabelde verbinding is betrouwbaarder dan wifi. Hapert maar één zender of film, dan ligt het probleem meestal bij de aanbieder. Als het beeld van een film stilstaat omdat het op data wacht, verschijnt er een laadcirkel op tot het verdergaat. Staat het beeld steeds weer stil, dan toont Nyvy af en toe "Trage verbinding: de video wacht op gegevens", zodat je weet dat de app niet is vastgelopen.
+
+### "Overgeschakeld naar de eigen speler van de tv, zodat de film zonder onderbreking speelt"
+Enkele 4K-films met een zeer hoge bitrate hebben stukken die te groot zijn voor de speler van Nyvy op de tv. Nyvy gaat dan op dezelfde plek verder in de eigen speler van de tv, zodat de film doorspeelt. Een gekozen ondertitel wordt dan door de tv in zijn eigen stijl getekend en kan er anders uitzien dan je instellingen.
 
 ### Instellingen toont "Download stalled"
 De aanbieder stopte halverwege met het sturen van de playlist of tv-gids, en Nyvy gaf het na 30 seconden op. Wat je al had, blijft bewaard. Probeer het later opnieuw: *Instellingen* → *Account* → *Aanbod bijwerken*.

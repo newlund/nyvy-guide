@@ -240,7 +240,10 @@ Le démarrage s’est bloqué, et Nyvy réessaie tout seul, jusqu’à trois foi
 Le fournisseur liste le titre mais n’a plus le fichier. Cela ne peut pas être corrigé dans Nyvy. Choisis une autre version s’il y en a une.
 
 ### L’image saccade ou se recharge sans cesse
-Vérifie le réseau. La 4K demande environ 25 Mbit/s en continu, et une connexion filaire est plus fiable que le Wi-Fi. Si une seule chaîne ou un seul film saccade, le problème vient généralement du fournisseur. Quand l’image d’un film s’arrête en attendant des données, un indicateur de chargement s’affiche dessus jusqu’à ce qu’elle reprenne.
+Vérifie le réseau. La 4K demande environ 25 Mbit/s en continu, et une connexion filaire est plus fiable que le Wi-Fi. Si une seule chaîne ou un seul film saccade, le problème vient généralement du fournisseur. Quand l’image d’un film s’arrête en attendant des données, un indicateur de chargement s’affiche dessus jusqu’à ce qu’elle reprenne. Si l’image s’arrête encore et encore, Nyvy affiche de temps en temps « Connexion lente : la vidéo attend des données », pour que tu saches que l’application n’est pas bloquée.
+
+### « Passage au lecteur intégré du téléviseur pour une lecture fluide de ce film »
+Quelques films 4K à très haut débit ont des passages trop lourds pour le lecteur de Nyvy sur le téléviseur. Nyvy continue alors dans le lecteur intégré du téléviseur au même endroit, pour que le film continue. Les sous-titres choisis sont alors dessinés par le téléviseur dans son propre style et peuvent être différents de tes réglages.
 
 ### Les réglages affichent « Download stalled »
 Le fournisseur a cessé d’envoyer la playlist ou le guide TV en cours de route, et Nyvy a abandonné au bout de 30 secondes. Ce que tu avais déjà est conservé. Réessaie plus tard : *Réglages* → *Compte* → *Mettre à jour le catalogue*.

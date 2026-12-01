@@ -240,7 +240,10 @@ El inicio se atascó, y Nyvy lo vuelve a intentar solo, hasta tres veces. Normal
 El proveedor muestra el título pero ya no tiene el archivo. No se puede arreglar en Nyvy. Elige otra versión si la hay.
 
 ### La imagen se entrecorta o se queda cargando
-Revisa la red. El 4K necesita unos 25 Mbit/s estables, y una conexión por cable es más fiable que el wifi. Si solo falla un canal o una película, el problema suele estar en el proveedor. Cuando la imagen de una película se detiene esperando datos, aparece un indicador de carga sobre ella hasta que continúa.
+Revisa la red. El 4K necesita unos 25 Mbit/s estables, y una conexión por cable es más fiable que el wifi. Si solo falla un canal o una película, el problema suele estar en el proveedor. Cuando la imagen de una película se detiene esperando datos, aparece un indicador de carga sobre ella hasta que continúa. Si la imagen se detiene una y otra vez, Nyvy muestra de vez en cuando «Conexión lenta: el vídeo está esperando datos», para que sepas que la aplicación no se ha colgado.
+
+### «Se cambió al reproductor propio del televisor para que la película se reproduzca sin cortes»
+Unas pocas películas 4K con una tasa de bits muy alta tienen tramos demasiado grandes para el reproductor de Nyvy en el televisor. Entonces Nyvy continúa en el reproductor propio del televisor desde el mismo punto, para que la película siga. Los subtítulos que hayas elegido los dibuja entonces el televisor con su propio estilo, así que pueden verse distintos de tus ajustes.
 
 ### Ajustes muestra «Download stalled»
 El proveedor dejó de enviar la lista o la guía de TV a mitad de camino, y Nyvy se rindió tras 30 segundos. Lo que ya tenías se conserva. Inténtalo más tarde: *Ajustes* → *Cuenta* → *Actualizar catálogo*.

@@ -240,7 +240,10 @@ Starten fastnade, och Nyvy försöker igen av sig själv upp till tre gånger. O
 Leverantören listar titeln men har inte filen längre. Det går inte att åtgärda i Nyvy. Välj en annan version om det finns.
 
 ### Bilden hackar eller laddar om
-Kontrollera nätverket. 4K behöver ungefär 25 Mbit/s stabilt, och trådbunden anslutning är säkrare än wifi. Hackar bara en kanal eller film ligger problemet oftast hos leverantören. När bilden i en film står still i väntan på data visas en snurra på den tills den fortsätter.
+Kontrollera nätverket. 4K behöver ungefär 25 Mbit/s stabilt, och trådbunden anslutning är säkrare än wifi. Hackar bara en kanal eller film ligger problemet oftast hos leverantören. När bilden i en film står still i väntan på data visas en snurra på den tills den fortsätter. Står bilden still om och om igen visar Nyvy ibland "Långsam anslutning: videon väntar på data", så att du vet att appen inte har hängt sig.
+
+### "Bytte till TV:ns egen spelare så att filmen spelas utan avbrott"
+Några 4K-filmer med mycket hög bithastighet har partier som är för stora för Nyvys spelare på TV:n. Då fortsätter Nyvy i TV:ns egen spelare från samma ställe, så att filmen spelas vidare. En undertext du har valt ritas då av TV:n i dess egen stil, så den kan se annorlunda ut än dina inställningar.
 
 ### Inställningar visar "Download stalled"
 Leverantören slutade skicka spellistan eller TV-guiden halvvägs, och Nyvy gav upp efter 30 sekunder. Det du redan hade finns kvar. Försök igen senare: *Inställningar* → *Konto* → *Uppdatera utbudet*.

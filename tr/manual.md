@@ -240,7 +240,10 @@ Başlatma takıldı ve Nyvy en fazla üç kez kendiliğinden yeniden deniyor. Ge
 Sağlayıcı başlığı listeliyor ama dosyası artık yok. Bu Nyvy’de düzeltilemez. Varsa başka bir sürüm seçin.
 
 ### Görüntü takılıyor veya sürekli yükleniyor
-Ağı kontrol edin. 4K için yaklaşık 25 Mbit/sn kararlı hız gerekir ve kablolu bağlantı Wi-Fi’den daha güvenilirdir. Yalnızca bir kanal veya film takılıyorsa sorun genellikle sağlayıcıdadır. Bir filmin görüntüsü veri beklerken durduğunda, devam edene kadar üzerinde bir yükleme göstergesi görünür.
+Ağı kontrol edin. 4K için yaklaşık 25 Mbit/sn kararlı hız gerekir ve kablolu bağlantı Wi-Fi’den daha güvenilirdir. Yalnızca bir kanal veya film takılıyorsa sorun genellikle sağlayıcıdadır. Bir filmin görüntüsü veri beklerken durduğunda, devam edene kadar üzerinde bir yükleme göstergesi görünür. Görüntü tekrar tekrar duruyorsa Nyvy, uygulamanın donmadığını bilmeniz için arada bir "Yavaş bağlantı: video veri bekliyor" gösterir.
+
+### "Filmin kesintisiz oynaması için televizyonun kendi oynatıcısına geçildi"
+Çok yüksek bit hızlı birkaç 4K filmde, Nyvy’nin televizyondaki oynatıcısı için fazla büyük bölümler vardır. Nyvy bu durumda filmin devam etmesi için aynı noktadan televizyonun kendi oynatıcısında sürdürür. Seçtiğiniz altyazı o zaman televizyon tarafından kendi stilinde çizilir ve ayarlarınızdan farklı görünebilir.
 
 ### Ayarlar "Download stalled" gösteriyor
 Sağlayıcı oynatma listesini veya TV rehberini yarıda göndermeyi bıraktı ve Nyvy 30 saniye sonra vazgeçti. Önceden sahip olduklarınız korunur. Daha sonra tekrar deneyin: *Ayarlar* → *Hesap* → *Kataloğu güncelle*.

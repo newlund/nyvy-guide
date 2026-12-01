@@ -240,7 +240,10 @@ The start got stuck, and Nyvy tries again by itself, up to three times. Usually 
 The provider lists the title but no longer has the file. This can't be fixed in Nyvy. Choose another version if there is one.
 
 ### The picture stutters or keeps loading
-Check the network. 4K needs about 25 Mbit/s steadily, and a wired connection is more reliable than Wi-Fi. If only one channel or film stutters, the problem is usually at the provider. When a film's picture stops to wait for data, a spinner shows on it until it continues.
+Check the network. 4K needs about 25 Mbit/s steadily, and a wired connection is more reliable than Wi-Fi. If only one channel or film stutters, the problem is usually at the provider. When a film's picture stops to wait for data, a spinner shows on it until it continues. If the picture keeps stopping, Nyvy now and then shows "Slow connection: the video is waiting for data", so you know the app hasn't hung.
+
+### "Switched to the TV's own player to keep this film playing smoothly"
+A few very high-bitrate 4K films have stretches that are too large for Nyvy's player on the TV. Nyvy then continues in the TV's own player from the same spot, so the film keeps playing. A subtitle you have chosen is then drawn by the TV in its own style, so it can look different from your settings.
 
 ### Settings shows "Download stalled"
 The provider stopped sending the playlist or TV guide halfway, and Nyvy gave up after 30 seconds. What you already had is kept. Try again later: *Settings* → *Account* → *Refresh catalogue*.

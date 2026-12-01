@@ -240,7 +240,10 @@ L’avvio si è bloccato, e Nyvy riprova da solo fino a tre volte. Di solito è 
 Il fornitore elenca il titolo ma non ha più il file. Non si può risolvere in Nyvy. Scegli un’altra versione, se c’è.
 
 ### L’immagine scatta o continua a caricare
-Controlla la rete. Il 4K richiede circa 25 Mbit/s costanti, e una connessione via cavo è più affidabile del Wi-Fi. Se scatta solo un canale o un film, il problema di solito è del fornitore. Quando l’immagine di un film si ferma in attesa di dati, compare un indicatore di caricamento finché non riprende.
+Controlla la rete. Il 4K richiede circa 25 Mbit/s costanti, e una connessione via cavo è più affidabile del Wi-Fi. Se scatta solo un canale o un film, il problema di solito è del fornitore. Quando l’immagine di un film si ferma in attesa di dati, compare un indicatore di caricamento finché non riprende. Se l’immagine si ferma di continuo, Nyvy mostra ogni tanto «Connessione lenta: il video è in attesa di dati», così sai che l’app non si è bloccata.
+
+### «Passato al lettore del televisore per una riproduzione fluida del film»
+Alcuni film 4K con bitrate molto alto hanno tratti troppo grandi per il lettore di Nyvy sul televisore. Nyvy allora continua nel lettore del televisore dallo stesso punto, così il film va avanti. I sottotitoli scelti vengono allora disegnati dal televisore con il suo stile e possono apparire diversi dalle tue impostazioni.
 
 ### Le impostazioni mostrano «Download stalled»
 Il provider ha smesso di inviare la playlist o la guida TV a metà, e Nyvy ha rinunciato dopo 30 secondi. Quello che avevi già resta. Riprova più tardi: *Impostazioni* → *Account* → *Aggiorna catalogo*.

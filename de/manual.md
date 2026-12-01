@@ -240,7 +240,10 @@ Der Start ist hängen geblieben, und Nyvy versucht es selbst bis zu dreimal erne
 Der Anbieter führt den Titel, hat die Datei aber nicht mehr. Das lässt sich in Nyvy nicht beheben. Wähle eine andere Version, falls vorhanden.
 
 ### Das Bild ruckelt oder lädt ständig
-Prüfe das Netzwerk. 4K braucht etwa 25 Mbit/s stabil, und eine Kabelverbindung ist zuverlässiger als WLAN. Ruckelt nur ein Sender oder Film, liegt das Problem meist beim Anbieter. Wenn das Bild eines Films anhält, weil es auf Daten wartet, erscheint ein Ladekreis darauf, bis es weiterläuft.
+Prüfe das Netzwerk. 4K braucht etwa 25 Mbit/s stabil, und eine Kabelverbindung ist zuverlässiger als WLAN. Ruckelt nur ein Sender oder Film, liegt das Problem meist beim Anbieter. Wenn das Bild eines Films anhält, weil es auf Daten wartet, erscheint ein Ladekreis darauf, bis es weiterläuft. Bleibt das Bild immer wieder stehen, zeigt Nyvy ab und zu „Langsame Verbindung: Das Video wartet auf Daten“ an, damit du weißt, dass die App nicht hängt.
+
+### „Zum eigenen Player des Fernsehers gewechselt, damit der Film ohne Unterbrechung läuft“
+Einige wenige 4K-Filme mit sehr hoher Bitrate haben Abschnitte, die für Nyvys Player auf dem Fernseher zu groß sind. Nyvy spielt dann an derselben Stelle im eigenen Player des Fernsehers weiter, damit der Film weiterläuft. Ein gewählter Untertitel wird dann vom Fernseher in dessen eigenem Stil gezeichnet und kann anders aussehen als in deinen Einstellungen.
 
 ### Die Einstellungen zeigen „Download stalled“
 Der Anbieter hat die Playlist oder das TV-Programm mittendrin nicht mehr gesendet, und Nyvy hat nach 30 Sekunden aufgegeben. Was du schon hattest, bleibt erhalten. Versuche es später erneut: *Einstellungen* → *Konto* → *Angebot aktualisieren*.

@@ -240,7 +240,10 @@ Uruchamianie utknęło, a Nyvy samo próbuje ponownie, do trzech razy. Zwykle to
 Dostawca pokazuje tytuł, ale nie ma już pliku. Nie da się tego naprawić w Nyvy. Wybierz inną wersję, jeśli jest.
 
 ### Obraz się zacina lub ciągle wczytuje
-Sprawdź sieć. 4K potrzebuje około 25 Mbit/s stabilnie, a połączenie kablowe jest pewniejsze niż Wi-Fi. Jeśli zacina się tylko jeden kanał lub film, problem zwykle leży po stronie dostawcy. Gdy obraz filmu zatrzymuje się w oczekiwaniu na dane, pojawia się na nim wskaźnik ładowania, dopóki nie ruszy dalej.
+Sprawdź sieć. 4K potrzebuje około 25 Mbit/s stabilnie, a połączenie kablowe jest pewniejsze niż Wi-Fi. Jeśli zacina się tylko jeden kanał lub film, problem zwykle leży po stronie dostawcy. Gdy obraz filmu zatrzymuje się w oczekiwaniu na dane, pojawia się na nim wskaźnik ładowania, dopóki nie ruszy dalej. Jeśli obraz raz po raz się zatrzymuje, Nyvy co jakiś czas pokazuje „Wolne połączenie: wideo czeka na dane”, żeby było wiadomo, że aplikacja się nie zawiesiła.
+
+### „Przełączono na odtwarzacz telewizora, aby film odtwarzał się płynnie”
+Kilka filmów 4K o bardzo wysokiej przepływności ma fragmenty zbyt duże dla odtwarzacza Nyvy w telewizorze. Nyvy kontynuuje wtedy w odtwarzaczu telewizora od tego samego miejsca, żeby film grał dalej. Wybrane napisy rysuje wtedy telewizor we własnym stylu, więc mogą wyglądać inaczej niż w twoich ustawieniach.
 
 ### Ustawienia pokazują „Download stalled”
 Dostawca przestał w połowie wysyłać playlistę lub przewodnik TV i Nyvy zrezygnował po 30 sekundach. To, co już było, zostaje. Spróbuj ponownie później: *Ustawienia* → *Konto* → *Odśwież katalog*.

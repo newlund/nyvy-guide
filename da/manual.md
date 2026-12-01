@@ -240,7 +240,10 @@ Starten satte sig fast, og Nyvy prøver selv igen op til tre gange. Som regel er
 Udbyderen viser titlen, men har ikke filen længere. Det kan ikke rettes i Nyvy. Vælg en anden version, hvis der er en.
 
 ### Billedet hakker eller indlæser igen og igen
-Tjek netværket. 4K kræver omkring 25 Mbit/s stabilt, og en kablet forbindelse er mere pålidelig end wi-fi. Hakker kun én kanal eller film, ligger problemet som regel hos udbyderen. Når billedet i en film står stille og venter på data, vises et ventehjul på det, indtil det fortsætter.
+Tjek netværket. 4K kræver omkring 25 Mbit/s stabilt, og en kablet forbindelse er mere pålidelig end wi-fi. Hakker kun én kanal eller film, ligger problemet som regel hos udbyderen. Når billedet i en film står stille og venter på data, vises et ventehjul på det, indtil det fortsætter. Står billedet stille igen og igen, viser Nyvy en gang imellem "Langsom forbindelse: videoen venter på data", så du ved, at appen ikke er gået i stå.
+
+### "Skiftede til tv'ets egen afspiller, så filmen afspilles uden afbrydelser"
+Nogle få 4K-film med meget høj bitrate har afsnit, der er for store til Nyvys afspiller på tv'et. Så fortsætter Nyvy i tv'ets egen afspiller fra samme sted, så filmen spiller videre. En undertekst, du har valgt, tegnes så af tv'et i dets egen stil og kan se anderledes ud end dine indstillinger.
 
 ### Indstillinger viser "Download stalled"
 Udbyderen holdt op med at sende playlisten eller tv-guiden halvvejs, og Nyvy gav op efter 30 sekunder. Det, du allerede havde, beholdes. Prøv igen senere: *Indstillinger* → *Konto* → *Opdater udvalget*.
