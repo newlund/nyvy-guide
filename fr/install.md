@@ -6,6 +6,13 @@ lang: fr
 
 # Installer Nyvy
 
+<div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
+  <button type="button" data-platform="lg">LG webOS</button>
+  <button type="button" data-platform="android">Android TV / Google TV</button>
+</div>
+
+<div class="platform" data-platform="lg" markdown="1">
+
 <p class="lead">Nyvy n’est pas encore sur le LG Content Store. En attendant, tu l’installes toi-même grâce au mode développeur du téléviseur, depuis un ordinateur sur le même réseau. La première fois prend environ 15 minutes.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Télécharger Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Nouveautés</a></p>
@@ -52,6 +59,10 @@ Télécharge le nouveau fichier et refais l’étape 4. Ton compte, tes favoris 
 
 Le mode développeur dure un temps limité, affiché dans l’app Developer Mode. Ouvre-la de temps en temps et prolonge la session. Si le temps expire, les apps installées de cette façon sont supprimées : réactive le mode développeur et refais l’étape 4.
 
+</div>
+
+<div class="platform" data-platform="android" markdown="1">
+
 ## Android TV et Google TV
 
 Nyvy fonctionne aussi sur Android TV et Google TV, par exemple un Chromecast avec Google TV. L’app n’est pas encore sur Google Play : tu installes donc le fichier toi-même. La vidéo est lue par le lecteur d’Android ; les images d’aperçu pendant l’avance rapide n’y sont pas encore disponibles.
@@ -88,3 +99,5 @@ Les noms des menus peuvent varier un peu selon le modèle.
 ### Mettre à jour sur Android TV
 
 Installe le nouveau fichier de la même façon. Le compte, les favoris et les réglages sont conservés. Si Nyvy arrive plus tard sur Google Play, désinstalle cette version une fois avant d’installer celle-là.
+
+</div>

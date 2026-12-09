@@ -6,6 +6,13 @@ lang: tr
 
 # Nyvy’yi kurun
 
+<div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
+  <button type="button" data-platform="lg">LG webOS</button>
+  <button type="button" data-platform="android">Android TV / Google TV</button>
+</div>
+
+<div class="platform" data-platform="lg" markdown="1">
+
 <p class="lead">Nyvy henüz LG Content Store’da yok. O zamana kadar uygulamayı aynı ağdaki bir bilgisayardan, televizyonun geliştirici modunu kullanarak kendiniz kurarsınız. İlk seferde yaklaşık 15 dakika sürer.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Nyvy {{ site.app_version }} indir</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Yenilikler</a></p>
@@ -52,6 +59,10 @@ Yeni dosyayı indirin ve 4. adımı tekrarlayın. Hesabınız, favorileriniz ve 
 
 Geliştirici modu, Developer Mode uygulamasında gösterilen sınırlı bir süre boyunca açık kalır. Uygulamayı ara sıra açıp oturumu uzatın. Süre dolarsa bu şekilde kurulan uygulamalar kaldırılır: geliştirici modunu yeniden açın ve 4. adımı tekrarlayın.
 
+</div>
+
+<div class="platform" data-platform="android" markdown="1">
+
 ## Android TV ve Google TV
 
 Nyvy, Android TV ve Google TV’de de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır; orada ileri sararken önizleme görüntüleri henüz yoktur.
@@ -88,3 +99,5 @@ Menü adları modele göre biraz farklı olabilir.
 ### Android TV’de güncelleme
 
 Yeni dosyayı aynı şekilde yükleyin. Hesap, favoriler ve ayarlar korunur. Nyvy ileride Google Play’e gelirse, onu yüklemeden önce bu sürümü bir kez kaldırın.
+
+</div>

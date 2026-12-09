@@ -6,6 +6,13 @@ lang: nl
 
 # Nyvy installeren
 
+<div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
+  <button type="button" data-platform="lg">LG webOS</button>
+  <button type="button" data-platform="android">Android TV / Google TV</button>
+</div>
+
+<div class="platform" data-platform="lg" markdown="1">
+
 <p class="lead">Nyvy staat nog niet in de LG Content Store. Tot die tijd installeer je de app zelf via de ontwikkelaarsmodus van de tv, vanaf een computer in hetzelfde netwerk. De eerste keer duurt dat ongeveer 15 minuten.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Nyvy {{ site.app_version }} downloaden</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Wat is er nieuw</a></p>
@@ -52,6 +59,10 @@ Download het nieuwe bestand en herhaal stap 4. Je account, favorieten en instell
 
 De ontwikkelaarsmodus geldt een beperkte tijd, die in de Developer Mode-app staat. Open die af en toe en verleng de sessie. Loopt de tijd af, dan worden apps die zo zijn geïnstalleerd verwijderd: zet de ontwikkelaarsmodus weer aan en herhaal stap 4.
 
+</div>
+
+<div class="platform" data-platform="android" markdown="1">
+
 ## Android TV en Google TV
 
 Nyvy werkt ook op Android TV en Google TV, bijvoorbeeld een Chromecast met Google TV. De app staat nog niet in Google Play, dus je installeert het bestand zelf. Video speelt af in de eigen speler van Android; voorbeeldbeelden bij het spoelen zijn daar nog niet beschikbaar.
@@ -88,3 +99,5 @@ De menunamen kunnen per model iets verschillen.
 ### Bijwerken op Android TV
 
 Installeer het nieuwe bestand op dezelfde manier. Account, favorieten en instellingen blijven behouden. Komt Nyvy later in Google Play, verwijder deze versie dan één keer voordat je die installeert.
+
+</div>

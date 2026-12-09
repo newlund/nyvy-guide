@@ -37,6 +37,7 @@
     {% if L and page.url contains '/manual' %}<p class="version">{{ L.for_version | replace: '%v', site.app_version }}</p>{% endif %}
     {{ content }}
   </main>
+  {% if page.url contains '/install' or page.url contains '/installera' %}<script src="{{ '/assets/platform.js' | relative_url }}" defer></script>{% endif %}
   {% if L %}<footer>{{ L.footer }}</footer>{% endif %}
 </body>
 </html>

@@ -9,6 +9,7 @@ da:
   privacy_page: privacy
   install: Installér
   install_page: install
+  choose_tv: "Vælg dit tv"
   footer: Nyvy indeholder ingen tv-kanaler, film eller serier. Du skal have dit eget abonnement hos en udbyder.
   notice: "Nyvy findes ikke i LG Content Store eller Google Play endnu. Du kan installere den selv:"
   notice_link: "se Installér"
@@ -25,6 +26,7 @@ de:
   privacy_page: privacy
   install: Installieren
   install_page: install
+  choose_tv: "Wähle deinen Fernseher"
   footer: Nyvy enthält keine TV-Sender, Filme oder Serien. Du brauchst ein eigenes Abonnement bei einem Anbieter.
   notice: "Nyvy ist noch nicht im LG Content Store oder bei Google Play. Du kannst die App selbst installieren:"
   notice_link: "siehe Installieren"
@@ -41,6 +43,7 @@ en:
   privacy_page: privacy
   install: Install
   install_page: install
+  choose_tv: "Choose your TV"
   footer: Nyvy contains no TV channels, films or series. You need your own subscription with a provider.
   notice: "Nyvy isn't in the LG Content Store or Google Play yet. You can install it yourself:"
   notice_link: "see Install"
@@ -55,6 +58,7 @@ es:
   privacy_page: privacy
   install: Instalar
   install_page: install
+  choose_tv: "Elige tu televisor"
   footer: Nyvy no incluye canales de TV, películas ni series. Necesitas tu propia suscripción con un proveedor.
   notice: "Nyvy aún no está en la LG Content Store ni en Google Play. Puedes instalarla tú mismo:"
   notice_link: "consulta Instalar"
@@ -71,6 +75,7 @@ fr:
   privacy_page: privacy
   install: Installer
   install_page: install
+  choose_tv: "Choisis ton téléviseur"
   footer: Nyvy ne contient aucune chaîne TV, aucun film ni aucune série. Tu as besoin de ton propre abonnement auprès d’un fournisseur.
   notice: "Nyvy n’est pas encore sur le LG Content Store ni sur Google Play. Tu peux l’installer toi-même :"
   notice_link: "voir Installer"
@@ -87,6 +92,7 @@ it:
   privacy_page: privacy
   install: Installa
   install_page: install
+  choose_tv: "Scegli il tuo televisore"
   footer: Nyvy non contiene canali TV, film o serie. Ti serve un abbonamento personale con un fornitore.
   notice: "Nyvy non è ancora nel LG Content Store né su Google Play. Puoi installarla da solo:"
   notice_link: "vedi Installa"
@@ -103,6 +109,7 @@ nl:
   privacy_page: privacy
   install: Installeren
   install_page: install
+  choose_tv: "Kies je tv"
   footer: Nyvy bevat geen tv-zenders, films of series. Je hebt een eigen abonnement bij een aanbieder nodig.
   notice: "Nyvy staat nog niet in de LG Content Store of Google Play. Je kunt de app zelf installeren:"
   notice_link: "zie Installeren"
@@ -119,6 +126,7 @@ nb:
   privacy_page: privacy
   install: Installer
   install_page: install
+  choose_tv: "Velg TV-en din"
   footer: Nyvy inneholder ingen TV-kanaler, filmer eller serier. Du trenger et eget abonnement hos en leverandør.
   notice: "Nyvy finnes ikke i LG Content Store eller Google Play ennå. Du kan installere den selv:"
   notice_link: "se Installer"
@@ -135,6 +143,7 @@ pl:
   privacy_page: privacy
   install: Instalacja
   install_page: install
+  choose_tv: "Wybierz swój telewizor"
   footer: Nyvy nie zawiera kanałów TV, filmów ani seriali. Potrzebujesz własnej subskrypcji u dostawcy.
   notice: "Nyvy nie ma jeszcze w LG Content Store ani w Google Play. Możesz zainstalować aplikację samodzielnie:"
   notice_link: "zobacz Instalacja"
@@ -151,6 +160,7 @@ pt:
   privacy_page: privacy
   install: Instalar
   install_page: install
+  choose_tv: "Escolha sua TV"
   footer: O Nyvy não contém canais de TV, filmes nem séries. Você precisa de uma assinatura própria com um provedor.
   notice: "O Nyvy ainda não está na LG Content Store nem no Google Play. Você pode instalá-lo por conta própria:"
   notice_link: "veja Instalar"
@@ -167,6 +177,7 @@ fi:
   privacy_page: privacy
   install: Asennus
   install_page: install
+  choose_tv: "Valitse televisiosi"
   footer: Nyvy ei sisällä TV-kanavia, elokuvia eikä sarjoja. Tarvitset oman tilauksen palveluntarjoajalta.
   notice: "Nyvy ei ole vielä LG Content Storessa eikä Google Playssa. Voit asentaa sen itse:"
   notice_link: "katso Asennus"
@@ -183,6 +194,7 @@ sv:
   privacy_page: integritet
   install: Installera
   install_page: installera
+  choose_tv: "Välj din TV"
   footer: Nyvy innehåller inga TV-kanaler, filmer eller serier. Du behöver ett eget abonnemang hos en leverantör.
   notice: "Nyvy finns inte i LG Content Store eller Google Play än. Du kan installera den själv:"
   notice_link: "se Installera"
@@ -197,6 +209,7 @@ tr:
   privacy_page: privacy
   install: Kurulum
   install_page: install
+  choose_tv: "Televizyonunuzu seçin"
   footer: Nyvy TV kanalı, film veya dizi içermez. Bir sağlayıcıda kendi aboneliğiniz olmalıdır.
   notice: "Nyvy henüz LG Content Store’da veya Google Play’de yok. Kendiniz kurabilirsiniz:"
   notice_link: "Kurulum’a bakın"
