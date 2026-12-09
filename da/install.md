@@ -67,7 +67,7 @@ Udviklertilstanden gælder i en begrænset tid, som vises i Developer Mode-appen
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy kører også på Android TV og Google TV, for eksempel en Chromecast med Google TV. Den er ikke på Google Play endnu, så du installerer filen selv. Video afspilles i Androids egen afspiller; eksempelbilleder ved spoling findes ikke der endnu.</p>
+<p class="lead">Nyvy kører på Android TV og Google TV, for eksempel en Chromecast med Google TV. Den er ikke på Google Play endnu, så du installerer filen selv. Video afspilles i Androids egen afspiller; eksempelbilleder ved spoling findes ikke der endnu.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} til Android TV</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Nyheder</a></p>
 

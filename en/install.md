@@ -67,7 +67,7 @@ Developer Mode runs for a limited time, shown in the Developer Mode app. Open it
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy also runs on Android TV and Google TV, for example a Chromecast with Google TV. It isn't in Google Play yet, so you install the file yourself. Video plays in Android's own player; seek preview pictures aren't available there yet.</p>
+<p class="lead">Nyvy runs on Android TV and Google TV, for example a Chromecast with Google TV. It isn't in Google Play yet, so you install the file yourself. Video plays in Android's own player; seek preview pictures aren't available there yet.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} for Android TV</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">What's new</a></p>
 

@@ -67,7 +67,7 @@ La modalità sviluppatore dura un tempo limitato, indicato nell’app Developer 
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy funziona anche su Android TV e Google TV, per esempio su un Chromecast con Google TV. Non è ancora su Google Play, quindi installi il file da solo. I video vengono riprodotti nel lettore di Android; lì le immagini di anteprima durante l’avanzamento non sono ancora disponibili.</p>
+<p class="lead">Nyvy funziona su Android TV e Google TV, per esempio su un Chromecast con Google TV. Non è ancora su Google Play, quindi installi il file da solo. I video vengono riprodotti nel lettore di Android; lì le immagini di anteprima durante l’avanzamento non sono ancora disponibili.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Scarica Nyvy {{ site.app_version }} per Android TV</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Novità</a></p>
 
