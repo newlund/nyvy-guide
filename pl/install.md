@@ -13,6 +13,8 @@ lang: pl
 
 <div class="platform" data-platform="lg" markdown="1">
 
+<h2 class="platform-title">LG webOS</h2>
+
 <p class="lead">Nyvy nie ma jeszcze w LG Content Store. Do tego czasu instalujesz aplikację samodzielnie w trybie dewelopera telewizora, z komputera w tej samej sieci. Za pierwszym razem zajmuje to około 15 minut.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Pobierz Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Co nowego</a></p>
@@ -63,13 +65,13 @@ Tryb dewelopera działa przez ograniczony czas, widoczny w aplikacji Developer M
 
 <div class="platform" data-platform="android" markdown="1">
 
-## Android TV i Google TV
+<h2 class="platform-title">Android TV / Google TV</h2>
 
-Nyvy działa też na Android TV i Google TV, na przykład na Chromecaście z Google TV. Nie ma jej jeszcze w Google Play, więc instalujesz plik samodzielnie. Wideo odtwarza wbudowany odtwarzacz Androida; obrazy podglądu przy przewijaniu nie są tam jeszcze dostępne.
+<p class="lead">Nyvy działa też na Android TV i Google TV, na przykład na Chromecaście z Google TV. Nie ma jej jeszcze w Google Play, więc instalujesz plik samodzielnie. Wideo odtwarza wbudowany odtwarzacz Androida; obrazy podglądu przy przewijaniu nie są tam jeszcze dostępne.</p>
 
-<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Pobierz Nyvy {{ site.app_version }} na Android TV</a></p>
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Pobierz Nyvy {{ site.app_version }} na Android TV</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Co nowego</a></p>
 
-### Bez komputera
+## Bez komputera
 
 1. Zainstaluj na telewizorze aplikację **Downloader** z Google Play.
 2. Pozwól jej instalować aplikacje: za pierwszym razem telewizor zapyta; wybierz **Ustawienia** i włącz **Downloader**. (Albo wcześniej: **Ustawienia → Aplikacje → Specjalny dostęp aplikacji → Instalowanie nieznanych aplikacji**; w niektórych modelach **Bezpieczeństwo i ograniczenia → Nieznane źródła**.)
@@ -79,7 +81,7 @@ Nyvy działa też na Android TV i Google TV, na przykład na Chromecaście z Goo
 
 4. Po zakończeniu pobierania wybierz **Zainstaluj**. Nyvy pojawi się wśród aplikacji telewizora.
 
-### Z komputerem
+## Z komputerem
 
 1. Na telewizorze otwórz **Ustawienia → System → Informacje** i naciśnij siedem razy OK na **Kompilacja systemu Android TV**. Opcje programisty są teraz włączone.
 2. Otwórz **Ustawienia → System → Opcje programisty** i włącz **Debugowanie bezprzewodowe**.
@@ -96,7 +98,7 @@ Użyj tego, co pokazuje telewizor: portu parowania i kodu na ekranie parowania, 
 
 Nazwy menu mogą się nieco różnić w zależności od modelu.
 
-### Aktualizacja na Android TV
+## Aktualizacja
 
 Zainstaluj nowy plik w ten sam sposób. Konto, ulubione i ustawienia zostają zachowane. Jeśli Nyvy trafi później do Google Play, odinstaluj tę wersję jeden raz przed instalacją tamtej.
 

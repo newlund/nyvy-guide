@@ -3,6 +3,7 @@
 (function () {
   var sw = document.querySelector('.platform-switch');
   if (!sw) return;
+  document.documentElement.className += ' js';
   var buttons = sw.querySelectorAll('button');
   var sections = document.querySelectorAll('.platform');
   function show(p) {

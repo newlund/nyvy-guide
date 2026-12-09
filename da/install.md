@@ -13,6 +13,8 @@ lang: da
 
 <div class="platform" data-platform="lg" markdown="1">
 
+<h2 class="platform-title">LG webOS</h2>
+
 <p class="lead">Nyvy findes ikke i LG Content Store endnu. Indtil da installerer du den selv med tv’ets udviklertilstand fra en computer på samme netværk. Første gang tager det omkring 15 minutter.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Hent Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Nyheder</a></p>
@@ -63,13 +65,13 @@ Udviklertilstanden gælder i en begrænset tid, som vises i Developer Mode-appen
 
 <div class="platform" data-platform="android" markdown="1">
 
-## Android TV og Google TV
+<h2 class="platform-title">Android TV / Google TV</h2>
 
-Nyvy kører også på Android TV og Google TV, for eksempel en Chromecast med Google TV. Den er ikke på Google Play endnu, så du installerer filen selv. Video afspilles i Androids egen afspiller; eksempelbilleder ved spoling findes ikke der endnu.
+<p class="lead">Nyvy kører også på Android TV og Google TV, for eksempel en Chromecast med Google TV. Den er ikke på Google Play endnu, så du installerer filen selv. Video afspilles i Androids egen afspiller; eksempelbilleder ved spoling findes ikke der endnu.</p>
 
-<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} til Android TV</a></p>
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} til Android TV</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Nyheder</a></p>
 
-### Uden computer
+## Uden computer
 
 1. Installér appen **Downloader** fra Google Play på tv’et.
 2. Lad den installere apps: første gang spørger tv’et; vælg **Indstillinger**, og slå **Downloader** til. (Eller på forhånd: **Indstillinger → Apps → Særlig appadgang → Installer ukendte apps**; på nogle modeller **Sikkerhed og begrænsninger → Ukendte kilder**.)
@@ -79,7 +81,7 @@ Nyvy kører også på Android TV og Google TV, for eksempel en Chromecast med Go
 
 4. Når filen er hentet, vælger du **Installér**. Nyvy vises derefter blandt tv’ets apps.
 
-### Med computer
+## Med computer
 
 1. Åbn **Indstillinger → System → Om** på tv’et, og tryk OK på **Android TV OS-build** syv gange. Udviklerindstillinger er nu slået til.
 2. Åbn **Indstillinger → System → Udviklerindstillinger**, og slå **Trådløs fejlretning** til.
@@ -96,7 +98,7 @@ Brug det, tv’et viser: parringsporten og koden på parringsskærmen, den anden
 
 Menunavnene kan variere lidt mellem modeller.
 
-### Opdatering på Android TV
+## Opdatering
 
 Installér den nye fil på samme måde. Konto, favoritter og indstillinger bevares. Hvis Nyvy senere kommer på Google Play, skal du afinstallere denne version én gang, før du installerer den.
 

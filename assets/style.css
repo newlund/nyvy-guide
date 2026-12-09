@@ -115,3 +115,5 @@ main img {
 .platform-switch button:hover { color: var(--text); }
 .platform-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
 .platform-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* The platform names head each section only without JavaScript; with it the switch names them. */
+.js .platform-title { display: none; }

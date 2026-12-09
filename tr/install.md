@@ -13,6 +13,8 @@ lang: tr
 
 <div class="platform" data-platform="lg" markdown="1">
 
+<h2 class="platform-title">LG webOS</h2>
+
 <p class="lead">Nyvy henüz LG Content Store’da yok. O zamana kadar uygulamayı aynı ağdaki bir bilgisayardan, televizyonun geliştirici modunu kullanarak kendiniz kurarsınız. İlk seferde yaklaşık 15 dakika sürer.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Nyvy {{ site.app_version }} indir</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Yenilikler</a></p>
@@ -63,13 +65,13 @@ Geliştirici modu, Developer Mode uygulamasında gösterilen sınırlı bir sür
 
 <div class="platform" data-platform="android" markdown="1">
 
-## Android TV ve Google TV
+<h2 class="platform-title">Android TV / Google TV</h2>
 
-Nyvy, Android TV ve Google TV’de de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır; orada ileri sararken önizleme görüntüleri henüz yoktur.
+<p class="lead">Nyvy, Android TV ve Google TV’de de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır; orada ileri sararken önizleme görüntüleri henüz yoktur.</p>
 
-<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Android TV için Nyvy {{ site.app_version }} indir</a></p>
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Android TV için Nyvy {{ site.app_version }} indir</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Yenilikler</a></p>
 
-### Bilgisayarsız
+## Bilgisayarsız
 
 1. TV’de Google Play’den **Downloader** uygulamasını yükleyin.
 2. Uygulama yüklemesine izin verin: ilk seferde TV sorar; **Ayarlar**’ı seçin ve **Downloader**’ı açın. (Veya önceden: **Ayarlar → Uygulamalar → Özel uygulama erişimi → Bilinmeyen uygulamaları yükle**; bazı modellerde **Güvenlik ve kısıtlamalar → Bilinmeyen kaynaklar**.)
@@ -79,7 +81,7 @@ Nyvy, Android TV ve Google TV’de de çalışır; örneğin Google TV’li bir 
 
 4. İndirme bitince **Yükle**’yi seçin. Nyvy ardından TV’nin uygulamaları arasında görünür.
 
-### Bilgisayarla
+## Bilgisayarla
 
 1. TV’de **Ayarlar → Sistem → Hakkında**’yı açın ve **Android TV OS derlemesi** üzerinde yedi kez OK’a basın. Geliştirici seçenekleri artık açık.
 2. **Ayarlar → Sistem → Geliştirici seçenekleri**’ni açın ve **Kablosuz hata ayıklama**’yı açın.
@@ -96,7 +98,7 @@ TV’nin gösterdiklerini kullanın: eşleme ekranındaki eşleme bağlantı nok
 
 Menü adları modele göre biraz farklı olabilir.
 
-### Android TV’de güncelleme
+## Güncelleme
 
 Yeni dosyayı aynı şekilde yükleyin. Hesap, favoriler ve ayarlar korunur. Nyvy ileride Google Play’e gelirse, onu yüklemeden önce bu sürümü bir kez kaldırın.
 

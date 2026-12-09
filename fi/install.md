@@ -13,6 +13,8 @@ lang: fi
 
 <div class="platform" data-platform="lg" markdown="1">
 
+<h2 class="platform-title">LG webOS</h2>
+
 <p class="lead">Nyvy ei ole vielä LG Content Storessa. Siihen asti asennat sen itse television kehittäjätilan avulla samassa verkossa olevalta tietokoneelta. Ensimmäinen kerta kestää noin 15 minuuttia.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/com.nyvy.tv_{{ site.app_version }}_all.ipk">Lataa Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
@@ -63,13 +65,13 @@ Kehittäjätila on voimassa rajoitetun ajan, joka näkyy Developer Mode -sovellu
 
 <div class="platform" data-platform="android" markdown="1">
 
-## Android TV ja Google TV
+<h2 class="platform-title">Android TV / Google TV</h2>
 
-Nyvy toimii myös Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa; kelauksen esikatselukuvia siellä ei vielä ole.
+<p class="lead">Nyvy toimii myös Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa; kelauksen esikatselukuvia siellä ei vielä ole.</p>
 
-<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }} Android TV:lle</a></p>
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }} Android TV:lle</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
 
-### Ilman tietokonetta
+## Ilman tietokonetta
 
 1. Asenna televisioon **Downloader**-sovellus Google Playsta.
 2. Salli sen asentaa sovelluksia: ensimmäisellä kerralla televisio kysyy; valitse **Asetukset** ja kytke **Downloader** päälle. (Tai etukäteen: **Asetukset → Sovellukset → Sovellusten erikoiskäyttö → Tuntemattomien sovellusten asentaminen**; joissakin malleissa **Turvallisuus ja rajoitukset → Tuntemattomat lähteet**.)
@@ -79,7 +81,7 @@ Nyvy toimii myös Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with
 
 4. Kun lataus on valmis, valitse **Asenna**. Nyvy näkyy sen jälkeen television sovelluksissa.
 
-### Tietokoneella
+## Tietokoneella
 
 1. Avaa televisiossa **Asetukset → Järjestelmä → Tietoja** ja paina OK seitsemän kertaa kohdassa **Android TV OS -koontiversio**. Kehittäjäasetukset ovat nyt päällä.
 2. Avaa **Asetukset → Järjestelmä → Kehittäjäasetukset** ja kytke **Langaton virheenkorjaus** päälle.
@@ -96,7 +98,7 @@ Käytä television näyttämiä tietoja: pariliitosportti ja koodi pariliitosnä
 
 Valikoiden nimet voivat vaihdella hieman mallista toiseen.
 
-### Päivittäminen Android TV:ssä
+## Päivittäminen
 
 Asenna uusi tiedosto samalla tavalla. Tili, suosikit ja asetukset säilyvät. Jos Nyvy tulee myöhemmin Google Playhin, poista tämä versio kerran ennen sen asentamista.
 
