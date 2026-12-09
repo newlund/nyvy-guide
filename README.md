@@ -1,6 +1,6 @@
 # nyvy-guide
 
-User manual, support page and privacy policy for **Nyvy**, an IPTV player for LG webOS TVs.
+User manual, support page and privacy policy for **Nyvy**, an IPTV player for LG webOS and Android TV.
 Published with GitHub Pages at <https://newlund.github.io/nyvy-guide/> in the app's 13 languages (da, de, en, es, fi, fr, it, nb, nl, pl, pt, sv, tr).
 
 - `<language>/`: the pages, in Markdown: `index`, `install`, `manual`, `support`, `privacy` (Swedish: `installera`, `stod`, `integritet`). Manual headings use the same anchors in every language (`{#getting-started}` …).

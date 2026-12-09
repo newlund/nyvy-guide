@@ -6,7 +6,7 @@ lang: fi
 
 # Nyvyn ohjeet
 
-<p class="lead">Nyvy on IPTV-soitin webOS-käyttöisille LG-televisioille. Kirjaudut palveluntarjoajasi Xtream Codes -tilillä tai M3U-soittolistalla.</p>
+<p class="lead">Nyvy on IPTV-soitin webOS-käyttöisille LG-televisioille sekä Android TV:lle ja Google TV:lle. Kirjaudut palveluntarjoajasi Xtream Codes -tilillä tai M3U-soittolistalla.</p>
 
 <div class="cards">
   <a class="card" href="install.html"><strong>Asennus</strong><span>Lataa Nyvy ja asenna se televisioon</span></a>

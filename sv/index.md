@@ -6,7 +6,7 @@ lang: sv
 
 # Hjälp med Nyvy
 
-<p class="lead">Nyvy är en IPTV-spelare för LG-TV med webOS. Du loggar in med ditt Xtream Codes-konto eller din M3U-spellista från leverantören.</p>
+<p class="lead">Nyvy är en IPTV-spelare för LG-TV med webOS och för Android TV / Google TV. Du loggar in med ditt Xtream Codes-konto eller din M3U-spellista från leverantören.</p>
 
 <div class="cards">
   <a class="card" href="installera.html"><strong>Installera</strong><span>Ladda ner Nyvy och lägg in den på TV:n</span></a>

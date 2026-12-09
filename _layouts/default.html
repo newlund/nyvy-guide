@@ -29,7 +29,7 @@
     {% endif %}
   </header>
   {% if site.prerelease %}
-  <p class="notice">{% if L %}{{ L.notice }}{% else %}Nyvy is not released yet. This guide describes the app ahead of its launch.{% endif %}</p>
+  <p class="notice">{% if L %}{{ L.notice }} <a href="{{ '/' | append: page.lang | append: '/' | append: L.install_page | append: '.html' | relative_url }}">{{ L.notice_link }}</a>{% else %}Available for LG webOS TVs and Android TV / Google TV. Not in the app stores yet: you install it yourself — see <em>Install</em> in your language.{% endif %}</p>
   {% endif %}
   <main>
     {% if L.auto_note %}<p class="machine-note">{{ L.auto_note }}</p>{% endif %}
