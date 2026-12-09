@@ -102,7 +102,7 @@ Myös Magic Remote toimii: osoita korostaaksesi, napsauta valitaksesi ja vierit�
 1. Avaa *TV-opas* ja valitse kanava, jossa on merkintä ↺.
 2. Paina vasemmalle, kunnes pääset ohjelmaan. Jälkikäteen katsottavat ohjelmat on merkitty ↺, ja tiedoissa lukee *Catch-up: katso alusta painamalla OK*.
 3. Paina OK. Ohjelma alkaa alusta.
-4. Kelaa vasemmalle/oikealle, keskeytä OK:lla ja lopeta Takaisin-painikkeella, kuten elokuvassa.
+4. Kelaa vasemmalle/oikealle (kokonainen minuutti painallusta kohden), keskeytä OK:lla ja lopeta Takaisin-painikkeella.
 
 ## Elokuvat ja sarjat {#films-series}
 

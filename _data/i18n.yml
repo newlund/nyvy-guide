@@ -12,6 +12,7 @@ da:
   footer: Nyvy indeholder ingen tv-kanaler, film eller serier. Du skal have dit eget abonnement hos en udbyder.
   notice: "Nyvy findes ikke i LG Content Store endnu. Du kan installere den med tv’ets udviklertilstand."
   for_version: "Gælder Nyvy %v"
+  auto_note: "Denne vejledning er genereret automatisk og kan indeholde fejl."
   machine_note: "Denne side er oversat automatisk og kan indeholde fejl."
   read_english: "Læs den på engelsk"
 de:
@@ -26,6 +27,7 @@ de:
   footer: Nyvy enthält keine TV-Sender, Filme oder Serien. Du brauchst ein eigenes Abonnement bei einem Anbieter.
   notice: "Nyvy ist noch nicht im LG Content Store. Du kannst die App über den Entwicklermodus des Fernsehers installieren."
   for_version: "Gilt für Nyvy %v"
+  auto_note: "Diese Anleitung wurde automatisch erstellt und kann Fehler enthalten."
   machine_note: "Diese Seite wurde automatisch übersetzt und kann Fehler enthalten."
   read_english: "Auf Englisch lesen"
 en:
@@ -40,6 +42,7 @@ en:
   footer: Nyvy contains no TV channels, films or series. You need your own subscription with a provider.
   notice: "Nyvy isn't in the LG Content Store yet. You can install it with the TV's Developer Mode."
   for_version: "For Nyvy %v"
+  auto_note: "This guide is generated automatically and may contain errors."
 es:
   name: Español
   manual: Manual
@@ -52,6 +55,7 @@ es:
   footer: Nyvy no incluye canales de TV, películas ni series. Necesitas tu propia suscripción con un proveedor.
   notice: "Nyvy aún no está en la LG Content Store. Puedes instalarla con el modo desarrollador del televisor."
   for_version: "Para Nyvy %v"
+  auto_note: "Esta guía se ha generado automáticamente y puede contener errores."
   machine_note: "Esta página se ha traducido automáticamente y puede contener errores."
   read_english: "Leer en inglés"
 fr:
@@ -66,6 +70,7 @@ fr:
   footer: Nyvy ne contient aucune chaîne TV, aucun film ni aucune série. Tu as besoin de ton propre abonnement auprès d’un fournisseur.
   notice: "Nyvy n’est pas encore sur le LG Content Store. Tu peux l’installer avec le mode développeur du téléviseur."
   for_version: "Pour Nyvy %v"
+  auto_note: "Ce guide est généré automatiquement et peut contenir des erreurs."
   machine_note: "Cette page a été traduite automatiquement et peut contenir des erreurs."
   read_english: "Lire en anglais"
 it:
@@ -80,6 +85,7 @@ it:
   footer: Nyvy non contiene canali TV, film o serie. Ti serve un abbonamento personale con un fornitore.
   notice: "Nyvy non è ancora nel LG Content Store. Puoi installarla con la modalità sviluppatore del televisore."
   for_version: "Per Nyvy %v"
+  auto_note: "Questa guida è generata automaticamente e può contenere errori."
   machine_note: "Questa pagina è stata tradotta automaticamente e può contenere errori."
   read_english: "Leggi in inglese"
 nl:
@@ -94,6 +100,7 @@ nl:
   footer: Nyvy bevat geen tv-zenders, films of series. Je hebt een eigen abonnement bij een aanbieder nodig.
   notice: "Nyvy staat nog niet in de LG Content Store. Je kunt de app installeren via de ontwikkelaarsmodus van de tv."
   for_version: "Voor Nyvy %v"
+  auto_note: "Deze handleiding is automatisch gegenereerd en kan fouten bevatten."
   machine_note: "Deze pagina is automatisch vertaald en kan fouten bevatten."
   read_english: "Lees in het Engels"
 nb:
@@ -108,6 +115,7 @@ nb:
   footer: Nyvy inneholder ingen TV-kanaler, filmer eller serier. Du trenger et eget abonnement hos en leverandør.
   notice: "Nyvy finnes ikke i LG Content Store ennå. Du kan installere den med TV-ens utviklermodus."
   for_version: "Gjelder Nyvy %v"
+  auto_note: "Denne veiledningen er generert automatisk og kan inneholde feil."
   machine_note: "Denne siden er oversatt automatisk og kan inneholde feil."
   read_english: "Les den på engelsk"
 pl:
@@ -122,6 +130,7 @@ pl:
   footer: Nyvy nie zawiera kanałów TV, filmów ani seriali. Potrzebujesz własnej subskrypcji u dostawcy.
   notice: "Nyvy nie ma jeszcze w LG Content Store. Możesz zainstalować aplikację w trybie dewelopera telewizora."
   for_version: "Dotyczy Nyvy %v"
+  auto_note: "Ten przewodnik został wygenerowany automatycznie i może zawierać błędy."
   machine_note: "Ta strona została przetłumaczona automatycznie i może zawierać błędy."
   read_english: "Czytaj po angielsku"
 pt:
@@ -136,6 +145,7 @@ pt:
   footer: O Nyvy não contém canais de TV, filmes nem séries. Você precisa de uma assinatura própria com um provedor.
   notice: "O Nyvy ainda não está na LG Content Store. Você pode instalá-lo com o modo de desenvolvedor da TV."
   for_version: "Para o Nyvy %v"
+  auto_note: "Este guia foi gerado automaticamente e pode conter erros."
   machine_note: "Esta página foi traduzida automaticamente e pode conter erros."
   read_english: "Ler em inglês"
 fi:
@@ -150,6 +160,7 @@ fi:
   footer: Nyvy ei sisällä TV-kanavia, elokuvia eikä sarjoja. Tarvitset oman tilauksen palveluntarjoajalta.
   notice: "Nyvy ei ole vielä LG Content Storessa. Voit asentaa sen television kehittäjätilan avulla."
   for_version: "Koskee Nyvyn versiota %v"
+  auto_note: "Tämä opas on luotu automaattisesti, ja siinä voi olla virheitä."
   machine_note: "Tämä sivu on käännetty automaattisesti, ja siinä voi olla virheitä."
   read_english: "Lue englanniksi"
 sv:
@@ -164,6 +175,7 @@ sv:
   footer: Nyvy innehåller inga TV-kanaler, filmer eller serier. Du behöver ett eget abonnemang hos en leverantör.
   notice: "Nyvy finns inte i LG Content Store än. Du kan installera den med TV:ns utvecklarläge."
   for_version: "Gäller Nyvy %v"
+  auto_note: "Den här guiden är automatiskt genererad och kan innehålla fel."
 tr:
   name: Türkçe
   manual: Kılavuz
@@ -176,5 +188,6 @@ tr:
   footer: Nyvy TV kanalı, film veya dizi içermez. Bir sağlayıcıda kendi aboneliğiniz olmalıdır.
   notice: "Nyvy henüz LG Content Store’da yok. Televizyonun geliştirici moduyla kurabilirsiniz."
   for_version: "Nyvy %v için"
+  auto_note: "Bu kılavuz otomatik olarak oluşturulmuştur ve hatalar içerebilir."
   machine_note: "Bu sayfa otomatik olarak çevrildi ve hatalar içerebilir."
   read_english: "İngilizce okuyun"

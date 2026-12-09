@@ -102,7 +102,7 @@ The Magic Remote works too: point to highlight, click to select and scroll with 
 1. Open *TV Guide* and choose a channel marked ↺.
 2. Press left until you reach the programme. Programmes you can watch afterwards are marked ↺, and the info says *Catch-up: OK to watch from the start*.
 3. Press OK. The programme starts from the beginning.
-4. Seek with left/right, pause with OK and exit with Back, just like a film.
+4. Seek with left/right (a whole minute per press), pause with OK and exit with Back.
 
 ## Films and series
 

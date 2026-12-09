@@ -102,7 +102,7 @@ Die Magic Remote funktioniert auch: zeigen zum Markieren, klicken zum Auswählen
 1. *TV-Programm* öffnen und einen Sender mit ↺ wählen.
 2. Links drücken, bis du bei der Sendung bist. Sendungen, die du nachträglich ansehen kannst, sind mit ↺ markiert, und die Info zeigt *Catch-up: OK zum Ansehen von Anfang an*.
 3. OK drücken. Die Sendung beginnt von vorn.
-4. Mit links/rechts spulen, mit OK pausieren und mit Zurück beenden, wie bei einem Film.
+4. Mit links/rechts spulen (eine ganze Minute pro Druck), mit OK pausieren und mit Zurück beenden.
 
 ## Filme und Serien {#films-series}
 

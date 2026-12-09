@@ -102,7 +102,7 @@ Działa też Magic Remote: wskaż, aby zaznaczyć, kliknij, aby wybrać, i przew
 1. Otwórz *Program TV* i wybierz kanał z ↺.
 2. Naciskaj w lewo, aż dojdziesz do programu. Programy, które można obejrzeć później, są oznaczone ↺, a informacja mówi *Catch-up: OK, aby oglądać od początku*.
 3. Naciśnij OK. Program zaczyna się od początku.
-4. Przewijaj lewo/prawo, pauzuj OK i kończ Wstecz, jak przy filmie.
+4. Przewijaj lewo/prawo (o pełną minutę na naciśnięcie), pauzuj OK i kończ Wstecz.
 
 ## Filmy i seriale {#films-series}
 

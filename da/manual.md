@@ -102,7 +102,7 @@ Magic Remote virker også: peg for at markere, klik for at vælge og rul med hju
 1. Åbn *Tv-guide* og vælg en kanal med ↺.
 2. Tryk venstre, til du når programmet. Programmer, du kan se bagefter, er markeret ↺, og infoen siger *Catch-up: OK for at se fra starten*.
 3. Tryk OK. Programmet starter fra begyndelsen.
-4. Spol med venstre/højre, sæt på pause med OK, og afslut med Tilbage, ligesom med en film.
+4. Spol med venstre/højre (et helt minut pr. tryk), sæt på pause med OK, og afslut med Tilbage.
 
 ## Film og serier {#films-series}
 

@@ -102,7 +102,7 @@ De Magic Remote werkt ook: wijs aan om te markeren, klik om te kiezen en scrol m
 1. Open *Tv-gids* en kies een zender met ↺.
 2. Druk op links tot je bij het programma bent. Programma’s die je kunt terugkijken, zijn gemarkeerd met ↺, en de info zegt *Terugkijken: OK om vanaf het begin te kijken*.
 3. Druk op OK. Het programma begint vanaf het begin.
-4. Spoel met links/rechts, pauzeer met OK en sluit af met Terug, net als bij een film.
+4. Spoel met links/rechts (een hele minuut per druk), pauzeer met OK en sluit af met Terug.
 
 ## Films en series {#films-series}
 

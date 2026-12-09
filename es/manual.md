@@ -102,7 +102,7 @@ El Magic Remote también funciona: apunta para marcar, haz clic para seleccionar
 1. Abre *Guía de TV* y elige un canal con ↺.
 2. Pulsa izquierda hasta llegar al programa. Los programas que se pueden ver después están marcados con ↺, y la información dice *Catch-up: OK para verlo desde el principio*.
 3. Pulsa OK. El programa empieza desde el principio.
-4. Avanza o retrocede con izquierda/derecha, pausa con OK y sal con Atrás, igual que una película.
+4. Avanza o retrocede con izquierda/derecha (un minuto entero por pulsación), pausa con OK y sal con Atrás.
 
 ## Películas y series {#films-series}
 

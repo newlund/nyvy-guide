@@ -102,7 +102,7 @@ Magic Remote da çalışır: işaretlemek için gösterin, seçmek için tıklay
 1. *TV Rehberi* açın ve ↺ işaretli bir kanal seçin.
 2. Programa gelene kadar sola basın. Sonradan izlenebilen programlar ↺ ile işaretlidir ve bilgide *Catch-up: baştan izlemek için OK* yazar.
 3. OK’ye basın. Program baştan başlar.
-4. Sol/sağ ile ileri geri sarın, OK ile duraklatın ve Geri ile çıkın; tıpkı bir filmde olduğu gibi.
+4. Sol/sağ ile ileri geri sarın (her basışta tam bir dakika), OK ile duraklatın ve Geri ile çıkın.
 
 ## Filmler ve diziler {#films-series}
 

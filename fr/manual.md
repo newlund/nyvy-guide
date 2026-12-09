@@ -102,7 +102,7 @@ La Magic Remote fonctionne aussi : pointe pour sélectionner, clique pour valide
 1. Ouvre *Guide TV* et choisis une chaîne marquée ↺.
 2. Appuie sur gauche jusqu’au programme. Les programmes visibles après coup sont marqués ↺, et l’info indique *Replay : OK pour regarder depuis le début*.
 3. Appuie sur OK. Le programme commence au début.
-4. Avance ou recule avec gauche/droite, mets en pause avec OK et quitte avec Retour, comme pour un film.
+4. Avance ou recule avec gauche/droite (une minute entière par appui), mets en pause avec OK et quitte avec Retour.
 
 ## Films et séries {#films-series}
 
