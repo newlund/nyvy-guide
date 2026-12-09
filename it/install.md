@@ -51,3 +51,40 @@ Scarica il nuovo file e ripeti il passo 4. Account, preferiti e impostazioni res
 ## Mantieni attiva la modalità sviluppatore
 
 La modalità sviluppatore dura un tempo limitato, indicato nell’app Developer Mode. Aprila ogni tanto e prolunga la sessione. Se scade, le app installate in questo modo vengono rimosse: riattiva la modalità sviluppatore e ripeti il passo 4.
+
+## Android TV e Google TV
+
+Nyvy funziona anche su Android TV e Google TV, per esempio su un Chromecast con Google TV. Non è ancora su Google Play, quindi installi il file da solo. I video vengono riprodotti nel lettore di Android; lì le immagini di anteprima durante l’avanzamento non sono ancora disponibili.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Scarica Nyvy {{ site.app_version }} per Android TV</a></p>
+
+### Senza computer
+
+1. Sul televisore, installa l’app **Downloader** da Google Play.
+2. Consentile di installare app: la prima volta il televisore lo chiede; scegli **Impostazioni** e attiva **Downloader**. (Oppure prima: **Impostazioni → App → Accesso speciale per le app → Installa app sconosciute**; su alcuni modelli **Sicurezza e limitazioni → Origini sconosciute**.)
+3. Apri Downloader e inserisci questo indirizzo:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. Al termine del download, scegli **Installa**. Nyvy compare poi tra le app del televisore.
+
+### Con un computer
+
+1. Sul televisore, apri **Impostazioni → Sistema → Informazioni** e premi OK sette volte su **Build sistema operativo Android TV**. Le opzioni sviluppatore sono ora attive.
+2. Apri **Impostazioni → Sistema → Opzioni sviluppatore** e attiva **Debug wireless**.
+3. Sul computer, installa gli [strumenti della piattaforma](https://developer.android.com/tools/releases/platform-tools) Android (adb).
+4. In Debug wireless, scegli **Accoppia dispositivo con codice di accoppiamento**. Poi esegui questo in un terminale, nella cartella con il file scaricato:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+Usa ciò che mostra il televisore: la porta di accoppiamento e il codice nella schermata di accoppiamento, l’altra porta nella schermata Debug wireless. Modelli più vecchi senza Debug wireless: attiva **Debug USB** o **Debug di rete**, esegui `adb connect TV-IP` e accetta la richiesta sul televisore.
+
+I nomi dei menu possono variare leggermente da un modello all’altro.
+
+### Aggiornare su Android TV
+
+Installa il nuovo file nello stesso modo. Account, preferiti e impostazioni restano. Se Nyvy arriverà in seguito su Google Play, disinstalla questa versione una volta prima di installare quella.

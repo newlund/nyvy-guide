@@ -51,3 +51,40 @@ Download the new file and repeat step 4. Your account, favorites and settings ar
 ## Keep Developer Mode on
 
 Developer Mode runs for a limited time, shown in the Developer Mode app. Open it now and then and extend the session. If it runs out, apps installed this way are removed: turn Developer Mode on again and repeat step 4.
+
+## Android TV and Google TV
+
+Nyvy also runs on Android TV and Google TV, for example a Chromecast with Google TV. It isn't in Google Play yet, so you install the file yourself. Video plays in Android's own player; seek preview pictures aren't available there yet.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} for Android TV</a></p>
+
+### Without a computer
+
+1. On the TV, install the **Downloader** app from Google Play.
+2. Let it install apps: the first time, the TV asks; choose **Settings** and turn on **Downloader**. (Or beforehand: **Settings → Apps → Special app access → Install unknown apps**; on some models **Security & restrictions → Unknown sources**.)
+3. Open Downloader and enter this address:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. When the download is done, choose **Install**. Nyvy then appears among the TV's apps.
+
+### With a computer
+
+1. On the TV, open **Settings → System → About** and press OK on **Android TV OS build** seven times. Developer options are now on.
+2. Open **Settings → System → Developer options** and turn on **Wireless debugging**.
+3. On the computer, install Android's [platform tools](https://developer.android.com/tools/releases/platform-tools) (adb).
+4. In Wireless debugging, choose **Pair device with pairing code**. Then run this in a terminal, in the folder with the downloaded file:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+Use what the TV shows: the pairing port and code on the pairing screen, the other port on the Wireless debugging screen. Older models without Wireless debugging: turn on **USB debugging** or **Network debugging**, run `adb connect TV-IP` and accept the question on the TV.
+
+The menu names can differ a little between models.
+
+### Updating on Android TV
+
+Install the new file the same way. Your account, favorites and settings are kept. If Nyvy later comes to Google Play, uninstall this version once before installing that one.

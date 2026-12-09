@@ -51,3 +51,40 @@ Ladda ner den nya filen och gör steg 4 igen. Konto, favoriter och inställninga
 ## Håll utvecklarläget igång
 
 Utvecklarläget gäller en begränsad tid, som visas i Developer Mode-appen. Öppna den då och då och förläng sessionen. Om tiden tar slut tas appar som installerats på det här sättet bort: slå på utvecklarläget igen och gör om steg 4.
+
+## Android TV och Google TV
+
+Nyvy fungerar också på Android TV och Google TV, till exempel en Chromecast med Google TV. Appen finns inte på Google Play än, så du installerar filen själv. Videon spelas i Androids egen spelare; förhandsbilder vid spolning finns inte där än.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Ladda ner Nyvy {{ site.app_version }} för Android TV</a></p>
+
+### Utan dator
+
+1. Installera appen **Downloader** från Google Play på TV:n.
+2. Låt den installera appar: första gången frågar TV:n; välj **Inställningar** och slå på **Downloader**. (Eller i förväg: **Inställningar → Appar → Särskild appåtkomst → Installera okända appar**; på vissa modeller **Säkerhet och begränsningar → Okända källor**.)
+3. Öppna Downloader och skriv in den här adressen:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. När filen är nedladdad väljer du **Installera**. Nyvy finns sedan bland TV:ns appar.
+
+### Med dator
+
+1. Öppna **Inställningar → System → Om** på TV:n och tryck OK på **Version av Android TV:s operativsystem** sju gånger. Nu är utvecklaralternativen påslagna.
+2. Öppna **Inställningar → System → Utvecklaralternativ** och slå på **Trådlös felsökning**.
+3. Installera Androids [plattformsverktyg](https://developer.android.com/tools/releases/platform-tools) (adb) på datorn.
+4. Välj **Parkoppla enheten med en parkopplingskod** under Trådlös felsökning. Kör sedan det här i en terminal, i mappen med den nedladdade filen:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+Använd det TV:n visar: parkopplingsporten och koden på parkopplingsskärmen, den andra porten på skärmen för Trådlös felsökning. Äldre modeller utan Trådlös felsökning: slå på **USB-felsökning** eller **Nätverksfelsökning**, kör `adb connect TV-IP` och godkänn frågan på TV:n.
+
+Menynamnen kan skilja sig lite mellan modeller.
+
+### Uppdatera på Android TV
+
+Installera den nya filen på samma sätt. Konto, favoriter och inställningar finns kvar. Om Nyvy senare kommer till Google Play avinstallerar du den här versionen en gång innan du installerar den.

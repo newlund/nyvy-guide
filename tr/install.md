@@ -51,3 +51,40 @@ Yeni dosyayı indirin ve 4. adımı tekrarlayın. Hesabınız, favorileriniz ve 
 ## Geliştirici modunu açık tutun
 
 Geliştirici modu, Developer Mode uygulamasında gösterilen sınırlı bir süre boyunca açık kalır. Uygulamayı ara sıra açıp oturumu uzatın. Süre dolarsa bu şekilde kurulan uygulamalar kaldırılır: geliştirici modunu yeniden açın ve 4. adımı tekrarlayın.
+
+## Android TV ve Google TV
+
+Nyvy, Android TV ve Google TV’de de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır; orada ileri sararken önizleme görüntüleri henüz yoktur.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Android TV için Nyvy {{ site.app_version }} indir</a></p>
+
+### Bilgisayarsız
+
+1. TV’de Google Play’den **Downloader** uygulamasını yükleyin.
+2. Uygulama yüklemesine izin verin: ilk seferde TV sorar; **Ayarlar**’ı seçin ve **Downloader**’ı açın. (Veya önceden: **Ayarlar → Uygulamalar → Özel uygulama erişimi → Bilinmeyen uygulamaları yükle**; bazı modellerde **Güvenlik ve kısıtlamalar → Bilinmeyen kaynaklar**.)
+3. Downloader’ı açın ve bu adresi girin:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. İndirme bitince **Yükle**’yi seçin. Nyvy ardından TV’nin uygulamaları arasında görünür.
+
+### Bilgisayarla
+
+1. TV’de **Ayarlar → Sistem → Hakkında**’yı açın ve **Android TV OS derlemesi** üzerinde yedi kez OK’a basın. Geliştirici seçenekleri artık açık.
+2. **Ayarlar → Sistem → Geliştirici seçenekleri**’ni açın ve **Kablosuz hata ayıklama**’yı açın.
+3. Bilgisayara Android’in [platform araçlarını](https://developer.android.com/tools/releases/platform-tools) (adb) yükleyin.
+4. Kablosuz hata ayıklama’da **Cihazı eşleme koduyla eşle**’yi seçin. Ardından indirilen dosyanın bulunduğu klasörde bir terminalde şunu çalıştırın:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+TV’nin gösterdiklerini kullanın: eşleme ekranındaki eşleme bağlantı noktası ve kod, Kablosuz hata ayıklama ekranındaki diğer bağlantı noktası. Kablosuz hata ayıklaması olmayan eski modeller: **USB hata ayıklama** veya **Ağ hata ayıklama**’yı açın, `adb connect TV-IP` çalıştırın ve TV’deki soruyu onaylayın.
+
+Menü adları modele göre biraz farklı olabilir.
+
+### Android TV’de güncelleme
+
+Yeni dosyayı aynı şekilde yükleyin. Hesap, favoriler ve ayarlar korunur. Nyvy ileride Google Play’e gelirse, onu yüklemeden önce bu sürümü bir kez kaldırın.

@@ -51,3 +51,40 @@ Hent den nye fil, og gentag trin 4. Konto, favoritter og indstillinger bevares.
 ## Hold udviklertilstanden i gang
 
 Udviklertilstanden gælder i en begrænset tid, som vises i Developer Mode-appen. Åbn den en gang imellem, og forlæng sessionen. Hvis tiden løber ud, fjernes apps installeret på denne måde: slå udviklertilstand til igen, og gentag trin 4.
+
+## Android TV og Google TV
+
+Nyvy kører også på Android TV og Google TV, for eksempel en Chromecast med Google TV. Den er ikke på Google Play endnu, så du installerer filen selv. Video afspilles i Androids egen afspiller; eksempelbilleder ved spoling findes ikke der endnu.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }} til Android TV</a></p>
+
+### Uden computer
+
+1. Installér appen **Downloader** fra Google Play på tv’et.
+2. Lad den installere apps: første gang spørger tv’et; vælg **Indstillinger**, og slå **Downloader** til. (Eller på forhånd: **Indstillinger → Apps → Særlig appadgang → Installer ukendte apps**; på nogle modeller **Sikkerhed og begrænsninger → Ukendte kilder**.)
+3. Åbn Downloader, og indtast denne adresse:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. Når filen er hentet, vælger du **Installér**. Nyvy vises derefter blandt tv’ets apps.
+
+### Med computer
+
+1. Åbn **Indstillinger → System → Om** på tv’et, og tryk OK på **Android TV OS-build** syv gange. Udviklerindstillinger er nu slået til.
+2. Åbn **Indstillinger → System → Udviklerindstillinger**, og slå **Trådløs fejlretning** til.
+3. Installér Androids [platformværktøjer](https://developer.android.com/tools/releases/platform-tools) (adb) på computeren.
+4. Vælg **Par enhed med parringskode** under Trådløs fejlretning. Kør derefter dette i en terminal, i mappen med den hentede fil:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+Brug det, tv’et viser: parringsporten og koden på parringsskærmen, den anden port på skærmen Trådløs fejlretning. Ældre modeller uden Trådløs fejlretning: slå **USB-fejlretning** eller **Netværksfejlretning** til, kør `adb connect TV-IP`, og godkend spørgsmålet på tv’et.
+
+Menunavnene kan variere lidt mellem modeller.
+
+### Opdatering på Android TV
+
+Installér den nye fil på samme måde. Konto, favoritter og indstillinger bevares. Hvis Nyvy senere kommer på Google Play, skal du afinstallere denne version én gang, før du installerer den.

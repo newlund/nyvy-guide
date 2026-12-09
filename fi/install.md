@@ -51,3 +51,40 @@ Lataa uusi tiedosto ja toista vaihe 4. Tili, suosikit ja asetukset säilyvät.
 ## Pidä kehittäjätila päällä
 
 Kehittäjätila on voimassa rajoitetun ajan, joka näkyy Developer Mode -sovelluksessa. Avaa se aika ajoin ja jatka istuntoa. Jos aika loppuu, näin asennetut sovellukset poistetaan: ota kehittäjätila uudelleen käyttöön ja toista vaihe 4.
+
+## Android TV ja Google TV
+
+Nyvy toimii myös Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa; kelauksen esikatselukuvia siellä ei vielä ole.
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }} Android TV:lle</a></p>
+
+### Ilman tietokonetta
+
+1. Asenna televisioon **Downloader**-sovellus Google Playsta.
+2. Salli sen asentaa sovelluksia: ensimmäisellä kerralla televisio kysyy; valitse **Asetukset** ja kytke **Downloader** päälle. (Tai etukäteen: **Asetukset → Sovellukset → Sovellusten erikoiskäyttö → Tuntemattomien sovellusten asentaminen**; joissakin malleissa **Turvallisuus ja rajoitukset → Tuntemattomat lähteet**.)
+3. Avaa Downloader ja kirjoita tämä osoite:
+
+   `https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk`
+
+4. Kun lataus on valmis, valitse **Asenna**. Nyvy näkyy sen jälkeen television sovelluksissa.
+
+### Tietokoneella
+
+1. Avaa televisiossa **Asetukset → Järjestelmä → Tietoja** ja paina OK seitsemän kertaa kohdassa **Android TV OS -koontiversio**. Kehittäjäasetukset ovat nyt päällä.
+2. Avaa **Asetukset → Järjestelmä → Kehittäjäasetukset** ja kytke **Langaton virheenkorjaus** päälle.
+3. Asenna tietokoneelle Androidin [alustatyökalut](https://developer.android.com/tools/releases/platform-tools) (adb).
+4. Valitse Langattomassa virheenkorjauksessa **Muodosta laitepari koodilla**. Suorita sitten tämä päätteessä kansiossa, jossa ladattu tiedosto on:
+
+```
+adb pair TV-IP:PAIRING-PORT CODE
+adb connect TV-IP:PORT
+adb install nyvy-{{ site.app_version }}-android.apk
+```
+
+Käytä television näyttämiä tietoja: pariliitosportti ja koodi pariliitosnäytöllä, toinen portti Langaton virheenkorjaus -näytöllä. Vanhemmat mallit ilman langatonta virheenkorjausta: kytke **USB-virheenkorjaus** tai **Verkkovirheenkorjaus** päälle, suorita `adb connect TV-IP` ja hyväksy kysymys televisiossa.
+
+Valikoiden nimet voivat vaihdella hieman mallista toiseen.
+
+### Päivittäminen Android TV:ssä
+
+Asenna uusi tiedosto samalla tavalla. Tili, suosikit ja asetukset säilyvät. Jos Nyvy tulee myöhemmin Google Playhin, poista tämä versio kerran ennen sen asentamista.
