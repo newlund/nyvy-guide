@@ -69,7 +69,7 @@ Kehittäjätila on voimassa rajoitetun ajan, joka näkyy Developer Mode -sovellu
 
 <p class="lead">Nyvy toimii Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa; kelauksen esikatselukuvia siellä ei vielä ole.</p>
 
-<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }} Android TV:lle</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
 
 ## Ilman tietokonetta
 
