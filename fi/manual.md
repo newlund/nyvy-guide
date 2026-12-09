@@ -260,6 +260,9 @@ Nyvy yhdistää kanavat TV-oppaaseen tvg-id:n tai muuten kanavan nimen perusteel
 ### Valikoima näyttää vanhentuneelta
 Nyvy päivittää valikoiman ja TV-oppaan, kun käynnistät sovelluksen, jos ne ovat yli 12 tuntia vanhoja. Päivitä heti: *Asetukset* → *Tili* → *Päivitä valikoima*.
 
+### "Ladataan valikoimaa uudelleen"
+Televisio voi tyhjentää sovelluksen tallennetut tiedot, kun tallennustila käy vähiin. Nyvy hakee silloin kanavat, elokuvat, sarjat ja TV-oppaan uudelleen, mikä kestää minuutin tai kaksi. Kirjautuminen, suosikit ja Jatka katsomista säilyvät, joten sinun ei tarvitse tehdä mitään.
+
 ### Etkö löytänyt vastausta?
 Ilmoita ongelmasta tai ehdota parannusta [GitHubissa](https://github.com/newlund/nyvy-guide/issues) (tarvitset ilmaisen GitHub-tilin). Kerro, mikä versio sinulla on (*Asetukset* → *Tietoja*), ja mitä tapahtui.
 

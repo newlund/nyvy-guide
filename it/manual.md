@@ -260,6 +260,9 @@ Nyvy abbina i canali alla guida TV tramite tvg-id, altrimenti tramite il nome de
 ### Il catalogo sembra vecchio
 Nyvy aggiorna catalogo e guida TV all’avvio dell’app, se hanno più di 12 ore. Per aggiornare subito: *Impostazioni* → *Account* → *Aggiorna catalogo*.
 
+### «Nuovo caricamento del catalogo»
+Il televisore può cancellare i dati salvati di un’app quando lo spazio scarseggia. Nyvy scarica allora di nuovo canali, film, serie e guida TV, il che richiede un paio di minuti. Accesso, preferiti e Continua a guardare restano, quindi non devi fare nulla.
+
 ### Non hai trovato la risposta?
 Segnala un problema o suggerisci un miglioramento su [GitHub](https://github.com/newlund/nyvy-guide/issues) (serve un account GitHub gratuito). Indica quale versione hai (*Impostazioni* → *Info*) e cosa è successo.
 

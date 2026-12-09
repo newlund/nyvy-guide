@@ -260,6 +260,9 @@ O Nyvy associa os canais ao guia de TV pelo tvg-id, ou então pelo nome do canal
 ### O catálogo parece desatualizado
 O Nyvy atualiza o catálogo e o guia de TV ao abrir o app, se tiverem mais de 12 horas. Para atualizar na hora: *Configurações* → *Conta* → *Atualizar catálogo*.
 
+### "Carregando seu catálogo de novo"
+A TV pode apagar os dados salvos de um app quando fica com pouco espaço. O Nyvy então baixa de novo os canais, filmes, séries e o guia de TV, o que leva um ou dois minutos. Seu login, seus favoritos e Continuar assistindo são mantidos, então você não precisa fazer nada.
+
 ### Não encontrou a resposta?
 Informe um problema ou sugira uma melhoria no [GitHub](https://github.com/newlund/nyvy-guide/issues) (é preciso uma conta gratuita do GitHub). Diga qual versão você tem (*Configurações* → *Sobre*) e o que aconteceu.
 

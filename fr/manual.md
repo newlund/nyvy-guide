@@ -260,6 +260,9 @@ Nyvy associe les chaînes au guide TV par tvg-id, sinon par le nom de la chaîne
 ### Le catalogue semble ancien
 Nyvy met à jour le catalogue et le guide TV au démarrage de l’appli s’ils ont plus de 12 heures. Pour mettre à jour tout de suite : *Réglages* → *Compte* → *Mettre à jour le catalogue*.
 
+### « Nouveau chargement de ton catalogue »
+Le téléviseur peut effacer les données enregistrées d’une app quand il manque de place. Nyvy recharge alors les chaînes, les films, les séries et le guide TV, ce qui prend une ou deux minutes. Ta connexion, tes favoris et Reprendre sont conservés : tu n’as rien à faire.
+
 ### Tu n’as pas trouvé la réponse ?
 Signale un problème ou propose une amélioration sur [GitHub](https://github.com/newlund/nyvy-guide/issues) (il faut un compte GitHub gratuit). Indique ta version (*Réglages* → *À propos*) et ce qui s’est passé.
 

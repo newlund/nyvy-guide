@@ -260,6 +260,9 @@ Nyvy koppelt zenders aan de tv-gids via tvg-id, anders via de zendernaam. Heeft 
 ### Het aanbod lijkt verouderd
 Nyvy werkt het aanbod en de tv-gids bij als je de app start en ze ouder zijn dan 12 uur. Meteen bijwerken: *Instellingen* → *Account* → *Aanbod bijwerken*.
 
+### "Je aanbod wordt opnieuw geladen"
+De tv kan de opgeslagen gegevens van een app wissen als de opslag bijna vol is. Nyvy haalt dan de zenders, films, series en tv-gids opnieuw op, wat een minuut of twee duurt. Je login, favorieten en Verder kijken blijven bewaard, dus je hoeft niets te doen.
+
 ### Geen antwoord gevonden?
 Meld een probleem of stel een verbetering voor op [GitHub](https://github.com/newlund/nyvy-guide/issues) (je hebt een gratis GitHub-account nodig). Vermeld welke versie je hebt (*Instellingen* → *Over*) en wat er gebeurde.
 

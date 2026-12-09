@@ -260,6 +260,9 @@ Nyvy matcher kanaler mot TV-guiden med tvg-id, ellers med kanalnavnet. Mangler k
 ### Utvalget virker gammelt
 Nyvy oppdaterer utvalget og TV-guiden når du starter appen, hvis de er eldre enn 12 timer. Oppdatere med en gang: *Innstillinger* → *Konto* → *Oppdater utvalget*.
 
+### «Laster inn utvalget ditt på nytt»
+TV-en kan slette en apps lagrede data når lagringsplassen blir knapp. Nyvy henter da kanalene, filmene, seriene og TV-guiden på nytt, noe som tar et minutt eller to. Innloggingen, favorittene og Fortsett å se er tatt vare på, så du trenger ikke gjøre noe.
+
 ### Fant du ikke svaret?
 Rapporter et problem eller foreslå en forbedring på [GitHub](https://github.com/newlund/nyvy-guide/issues) (du trenger en gratis GitHub-konto). Skriv hvilken versjon du har (*Innstillinger* → *Om*) og hva som skjedde.
 

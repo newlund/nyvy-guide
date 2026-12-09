@@ -260,6 +260,9 @@ Nyvy kanalları TV rehberiyle tvg-id’ye, yoksa kanal adına göre eşleştirir
 ### Katalog eski görünüyor
 Nyvy, uygulamayı başlattığınızda 12 saatten eskiyse kataloğu ve TV rehberini günceller. Hemen güncellemek için: *Ayarlar* → *Hesap* → *Kataloğu güncelle*.
 
+### "Katalog yeniden yükleniyor"
+TV, depolama alanı azaldığında bir uygulamanın kayıtlı verilerini silebilir. Nyvy bu durumda kanalları, filmleri, dizileri ve TV rehberini yeniden indirir; bu bir iki dakika sürer. Girişiniz, favorileriniz ve İzlemeye devam et korunur, yani bir şey yapmanıza gerek yok.
+
 ### Yanıtı bulamadınız mı?
 Bir sorunu bildirin veya bir iyileştirme önerin: [GitHub](https://github.com/newlund/nyvy-guide/issues) (ücretsiz bir GitHub hesabı gerekir). Hangi sürümü kullandığınızı (*Ayarlar* → *Hakkında*) ve ne olduğunu yazın.
 

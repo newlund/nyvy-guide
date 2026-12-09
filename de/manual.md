@@ -260,6 +260,9 @@ Nyvy ordnet Sender dem TV-Programm über die tvg-id zu, sonst über den Senderna
 ### Das Angebot wirkt veraltet
 Nyvy aktualisiert Angebot und TV-Programm beim Start der App, wenn sie älter als 12 Stunden sind. Sofort aktualisieren: *Einstellungen* → *Konto* → *Angebot aktualisieren*.
 
+### „Dein Angebot wird erneut geladen“
+Der Fernseher kann die gespeicherten Daten einer App löschen, wenn der Speicher knapp wird. Nyvy lädt dann Sender, Filme, Serien und den TV-Guide erneut, was ein bis zwei Minuten dauert. Anmeldung, Favoriten und Weiterschauen bleiben erhalten, du musst also nichts tun.
+
 ### Keine Antwort gefunden?
 Melde ein Problem oder schlage eine Verbesserung auf [GitHub](https://github.com/newlund/nyvy-guide/issues) vor (du brauchst ein kostenloses GitHub-Konto). Gib an, welche Version du hast (*Einstellungen* → *Info*), und was passiert ist.
 

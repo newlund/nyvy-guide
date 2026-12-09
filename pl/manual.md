@@ -260,6 +260,9 @@ Nyvy dopasowuje kanały do przewodnika TV po tvg-id, a w razie braku po nazwie k
 ### Katalog wygląda na nieaktualny
 Nyvy aktualizuje katalog i przewodnik TV przy uruchomieniu aplikacji, jeśli mają ponad 12 godzin. Aby zaktualizować od razu: *Ustawienia* → *Konto* → *Odśwież katalog*.
 
+### „Ponowne wczytywanie katalogu”
+Telewizor może usunąć zapisane dane aplikacji, gdy brakuje mu miejsca. Nyvy pobiera wtedy ponownie kanały, filmy, seriale i przewodnik TV, co trwa minutę lub dwie. Logowanie, ulubione i Oglądaj dalej zostają zachowane, więc nie musisz nic robić.
+
 ### Nie znalazłeś odpowiedzi?
 Zgłoś problem lub zaproponuj ulepszenie na [GitHubie](https://github.com/newlund/nyvy-guide/issues) (potrzebujesz bezpłatnego konta GitHub). Podaj, jaką masz wersję (*Ustawienia* → *Informacje*), i co się stało.
 
