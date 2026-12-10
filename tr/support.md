@@ -15,4 +15,4 @@ Destek isteğe bağlıdır ve ek bir özellik açmaz. Nyvy herkes için aynı ş
 ## Yardım etmenin diğer yolları
 
 - **Hataları ve fikirleri bildirin:** [GitHub](https://github.com/newlund/nyvy-guide/issues) (ücretsiz bir hesap gerekir): ne yaptığınızı, ne olduğunu ve hangi sürümü kullandığınızı (*Ayarlar* → *Hakkında*) yazın.
-- **Başkalarına önerin:** LG televizyonu ve IPTV aboneliği olan tanıdıklarınıza.
+- **Başkalarına önerin:** LG televizyonu, Android TV’si veya Google TV’si ve IPTV aboneliği olan tanıdıklarınıza.

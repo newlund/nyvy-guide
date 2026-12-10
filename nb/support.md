@@ -15,4 +15,4 @@ Et bidrag er frivillig og gir ingen ekstra funksjoner. Nyvy fungerer likt for al
 ## Andre måter å hjelpe på
 
 - **Si fra om feil og ideer** på [GitHub](https://github.com/newlund/nyvy-guide/issues) (du trenger en gratis konto): hva du gjorde, hva som skjedde og hvilken versjon du har (*Innstillinger* → *Om*).
-- **Tips andre** som har en LG-TV og et IPTV-abonnement.
+- **Tips andre** som har en LG-TV, Android TV eller Google TV og et IPTV-abonnement.

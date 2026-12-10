@@ -15,4 +15,4 @@ Wsparcie jest dobrowolne i niczego nie odblokowuje. Nyvy działa tak samo dla ws
 ## Inne sposoby pomocy
 
 - **Zgłaszaj błędy i pomysły** na [GitHubie](https://github.com/newlund/nyvy-guide/issues) (potrzebujesz bezpłatnego konta): co zrobiłeś, co się stało i jaką masz wersję (*Ustawienia* → *Informacje*).
-- **Poleć Nyvy** osobom, które mają telewizor LG i subskrypcję IPTV.
+- **Poleć Nyvy** osobom, które mają telewizor LG, Android TV lub Google TV i subskrypcję IPTV.

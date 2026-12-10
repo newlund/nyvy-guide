@@ -15,4 +15,4 @@ Una aportación es voluntaria y no desbloquea nada. Nyvy funciona igual para tod
 ## Otras formas de ayudar
 
 - **Informa de errores e ideas** en [GitHub](https://github.com/newlund/nyvy-guide/issues) (necesitas una cuenta gratuita): qué hiciste, qué pasó y qué versión tienes (*Ajustes* → *Acerca de*).
-- **Recomiéndalo** a quien tenga un televisor LG y una suscripción IPTV.
+- **Recomiéndalo** a quien tenga un televisor LG, Android TV o Google TV y una suscripción IPTV.

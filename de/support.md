@@ -15,4 +15,4 @@ Ein Beitrag ist freiwillig und schaltet nichts frei. Nyvy funktioniert für alle
 ## Andere Möglichkeiten zu helfen
 
 - **Fehler und Ideen melden** auf [GitHub](https://github.com/newlund/nyvy-guide/issues) (du brauchst ein kostenloses Konto): was du gemacht hast, was passiert ist und welche Version du hast (*Einstellungen* → *Info*).
-- **Weitersagen** an andere mit einem LG-Fernseher und einem IPTV-Abonnement.
+- **Weitersagen** an andere mit einem LG-Fernseher, Android TV oder Google TV und einem IPTV-Abonnement.
