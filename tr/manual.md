@@ -153,6 +153,10 @@ Televizyonun oynatamadığı bir parça soluk görünür ve yanında *bu cihazda
 
 Bir filmin ana sesi oynatılamıyor ama başka bir parça oynatılabiliyorsa, Nyvy o parçayı oynatır ve bir bildirim hangisi olduğunu söyler. Yorum parçaları yalnızca başka hiçbir şey oynatılamadığında seçilir; yine de bunları kendiniz seçebilirsiniz.
 
+### Sesli betimleme ve zorunlu altyazılar
+
+*Sesli betimleme* olarak işaretli bir parçada, görüntüde olanları da anlatan bir ses vardır. Nyvy bunu yalnızca başka hiçbir şey oynatılamadığında kendiliğinden seçer; yine de kendiniz seçebilirsiniz. *Zorunlu* olarak işaretli altyazılar genellikle yalnızca çevrilmesi gerekenleri, örneğin tabelaları ve başka dildeki replikleri kapsar.
+
 ### Altyazı boyutu ve stili
 
 *Ayarlar* → *Genel* altında *Altyazı boyutu* (Küçük, Orta, Büyük veya Çok büyük) ve *Altyazı stili* (Kontur veya Arka plan kutusu) seçersiniz. Bir önizleme nasıl görüneceğini gösterir.
@@ -163,7 +167,7 @@ Bir filmin ana sesi oynatılamıyor ama başka bir parça oynatılabiliyorsa, Ny
 
 ![Arama, favoriler ve sıralama](../assets/screens/tr/search.jpg)
 
-- **Arama:** ekran klavyesiyle veya kumandanın rakamlarıyla yazın. Arama kanalları, filmleri ve dizileri bulur ve aksanları dikkate almaz (*malmo*, *Malmö*’yü bulur).
+- **Arama:** ekran klavyesiyle veya kumandanın rakamlarıyla yazın. Arama kanalları, filmleri ve dizileri bulur ve aksanları dikkate almaz (*malmo*, *Malmö*’yü bulur). En iyi eşleşmeler önce gelir. Aramanın kendi sıralaması vardır; orada değiştirmeniz diğer listelerinizi etkilemez.
 - **Favoriler:** bir film veya dizinin ayrıntı sayfasında, kanal listesinin sağında veya tam ekranda bilgi çubuğunda ☆ *Favori*’yi seçin (Kırmızı bir kısayoldur). Favoriler her listede ilk sırada ve menüdeki *Favoriler* bölümünde görünür.
 - **Sıralama:** listelerin üstündeki *Sıralama* düğmesi (veya Yeşil). Kanallar numaraya, kaliteye veya ada göre, filmler ve diziler örneğin son eklenenlere, yıla, puana veya kaliteye göre sıralanabilir. Diziler ayrıca bölüm süresine göre de sıralanabilir.
 
@@ -236,8 +240,14 @@ Yan menü seçili olana kadar Geri tuşuna basın, tekrar Geri’ye basın ve *�
 ### “Yeniden deneniyor… (2/3)”
 Başlatma takıldı ve Nyvy en fazla üç kez kendiliğinden yeniden deniyor. Genellikle sağlayıcıda geçici bir sorundur. Üçüncü deneme de başarısız olursa Nyvy sorunun ne olduğunu gösterir.
 
+### “Bağlantı kesildi, yeniden deneniyor…”
+Bir filmin veya bölümün ortasında sağlayıcıyla bağlantı kesildi. Nyvy bir süre denemeye devam eder ve bağlantı geri geldiğinde aynı yerden sürdürür. Vazgeçerse kaldığınız yerden devam etmek için OK tuşuna basın. Sık sık oluyorsa ağı kontrol edin.
+
 ### “Bu içerik sağlayıcıda bulunmuyor”
 Sağlayıcı başlığı listeliyor ama dosyası artık yok. Bu Nyvy’de düzeltilemez. Varsa başka bir sürüm seçin.
+
+### “Ayrıntılar yüklenemedi”
+Nyvy film veya dizinin ayrıntılarını istediğinde sağlayıcı yanıt vermedi. *Tekrar dene* seçeneğini seçin. İşe yaramazsa biraz bekleyip yeniden deneyin.
 
 ### Görüntü takılıyor veya sürekli yükleniyor
 Ağı kontrol edin. 4K için yaklaşık 25 Mbit/sn kararlı hız gerekir ve kablolu bağlantı Wi-Fi’den daha güvenilirdir. Yalnızca bir kanal veya film takılıyorsa sorun genellikle sağlayıcıdadır. Bir filmin görüntüsü veri beklerken durduğunda, devam edene kadar üzerinde bir yükleme göstergesi görünür. Görüntü tekrar tekrar duruyorsa Nyvy, uygulamanın donmadığını bilmeniz için arada bir "Yavaş bağlantı: video veri bekliyor" gösterir.

@@ -153,6 +153,10 @@ Na początku *Filmy* i *Seriale* są twoje ulubione, *Oglądaj dalej* (to, co za
 
 Jeśli głównego dźwięku filmu nie można odtworzyć, ale inną ścieżkę tak, Nyvy odtwarza tę ścieżkę, a komunikat informuje, którą. Ścieżki z komentarzem są wybierane tylko wtedy, gdy nic innego nie da się odtworzyć; nadal możesz wybrać je sam.
 
+### Audiodeskrypcja i wymuszone napisy
+
+Ścieżka oznaczona *Audiodeskrypcja* zawiera głos, który opisuje też to, co dzieje się na obrazie. Nyvy wybiera ją samo tylko wtedy, gdy nic innego nie da się odtworzyć; nadal możesz wybrać ją ręcznie. Napisy oznaczone *Wymuszone* zwykle obejmują tylko to, co wymaga tłumaczenia, na przykład szyldy i kwestie w innym języku.
+
 ### Rozmiar i styl napisów
 
 W *Ustawienia* → *Ogólne* wybierasz *Rozmiar napisów* (Małe, Średnie, Duże lub Bardzo duże) i *Styl napisów* (Obrys lub Tło). Podgląd pokazuje efekt.
@@ -163,7 +167,7 @@ W *Ustawienia* → *Ogólne* wybierasz *Rozmiar napisów* (Małe, Średnie, Duż
 
 ![Wyszukiwanie, ulubione i sortowanie](../assets/screens/pl/search.jpg)
 
-- **Wyszukiwanie:** pisz klawiaturą ekranową lub cyframi pilota. Wyszukiwanie znajduje kanały, filmy i seriale i ignoruje znaki diakrytyczne (*malmo* znajduje *Malmö*, *lodz* znajduje *Łódź*).
+- **Wyszukiwanie:** pisz klawiaturą ekranową lub cyframi pilota. Wyszukiwanie znajduje kanały, filmy i seriale i ignoruje znaki diakrytyczne (*malmo* znajduje *Malmö*, *lodz* znajduje *Łódź*). Najlepsze dopasowania są na początku. Wyszukiwanie ma własne sortowanie, więc jego zmiana nie wpływa na inne listy.
 - **Ulubione:** wybierz ☆ *Ulubione* na stronie szczegółów filmu lub serialu, na prawo od listy kanałów albo na pasku informacji na pełnym ekranie (Czerwony to skrót). Ulubione są na początku każdej listy i w *Ulubione* w menu.
 - **Sortowanie:** przycisk *Sortowanie* u góry list (lub Zielony). Kanały można sortować według numeru, jakości lub nazwy, a filmy i seriale na przykład według ostatnio dodanych, roku, oceny lub jakości. Seriale można też sortować według długości odcinków.
 
@@ -236,8 +240,14 @@ Naciskaj Wstecz, aż menu boczne zostanie zaznaczone, naciśnij Wstecz jeszcze r
 ### „Ponowna próba… (2/3)”
 Uruchamianie utknęło, a Nyvy samo próbuje ponownie, do trzech razy. Zwykle to chwilowy problem u dostawcy. Jeśli i trzecia próba się nie uda, Nyvy pokaże, co jest nie tak.
 
+### „Utracono połączenie, ponowna próba…”
+Połączenie z dostawcą zostało przerwane w trakcie filmu lub odcinka. Nyvy próbuje jeszcze przez pewien czas i wznawia od tego samego miejsca, gdy połączenie wróci. Jeśli się podda, naciśnij OK, aby kontynuować od tego miejsca. Jeśli zdarza się to często, sprawdź sieć.
+
 ### „Ten tytuł nie jest dostępny u dostawcy”
 Dostawca pokazuje tytuł, ale nie ma już pliku. Nie da się tego naprawić w Nyvy. Wybierz inną wersję, jeśli jest.
+
+### „Nie udało się wczytać szczegółów”
+Dostawca nie odpowiedział, gdy Nyvy pytało o szczegóły filmu lub serialu. Wybierz *Spróbuj ponownie*. Jeśli to nie pomoże, odczekaj chwilę i spróbuj jeszcze raz.
 
 ### Obraz się zacina lub ciągle wczytuje
 Sprawdź sieć. 4K potrzebuje około 25 Mbit/s stabilnie, a połączenie kablowe jest pewniejsze niż Wi-Fi. Jeśli zacina się tylko jeden kanał lub film, problem zwykle leży po stronie dostawcy. Gdy obraz filmu zatrzymuje się w oczekiwaniu na dane, pojawia się na nim wskaźnik ładowania, dopóki nie ruszy dalej. Jeśli obraz raz po raz się zatrzymuje, Nyvy co jakiś czas pokazuje „Wolne połączenie: wideo czeka na dane”, żeby było wiadomo, że aplikacja się nie zawiesiła.

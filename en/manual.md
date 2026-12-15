@@ -153,6 +153,10 @@ A track the TV can't play is greyed out with the text *not playable on this devi
 
 If a film's main audio can't be played but another track can, Nyvy plays that one and a notice names it. Commentary tracks are only chosen when nothing else can be played; you can still pick them yourself.
 
+### Audio description and forced subtitles
+
+A track marked *Audio description* has a voice that also describes what happens in the picture. Nyvy only chooses it by itself when nothing else can be played; you can still pick it yourself. Subtitles marked *Forced* usually only cover what needs translating, such as signs and lines in another language.
+
 ### Subtitle size and style
 
 Under *Settings* → *Preferences* you choose *Subtitle size* (Small, Medium, Large or Extra large) and *Subtitle style* (Outline or Background box). A preview shows how it will look.
@@ -163,7 +167,7 @@ Under *Settings* → *Preferences* you choose *Subtitle size* (Small, Medium, La
 
 ![Search, favorites and sorting](../assets/screens/en/search.jpg)
 
-- **Search:** type with the on-screen keyboard or the remote's digits. Search finds channels, films and series, and ignores accents (*malmo* finds *Malmö*).
+- **Search:** type with the on-screen keyboard or the remote's digits. Search finds channels, films and series, and ignores accents (*malmo* finds *Malmö*). The best matches come first. Search has its own sort order, so changing it there doesn't affect your other lists.
 - **Favorites:** choose ☆ *Favorite* on the details page of a film or series, to the right of the channel list, or in the info bar in full screen (Red is a shortcut). Favorites come first in every list and under *Favorites* in the menu.
 - **Sorting:** the *Sort* button at the top of lists (or Green). Channels can be sorted by number, quality or name, and films and series by, for example, recently added, year, rating or quality. Series can also be sorted by episode length.
 
@@ -236,8 +240,14 @@ Press Back until the side menu is highlighted, press Back again and choose *Exit
 ### "Retrying… (2/3)"
 The start got stuck, and Nyvy tries again by itself, up to three times. Usually it's a temporary problem at the provider. If the third try fails too, Nyvy shows what is wrong.
 
+### "Connection lost, trying again…"
+The connection to the provider went down in the middle of a film or episode. Nyvy keeps trying for a while and goes on from the same spot when the connection is back. If it gives up, press OK to continue where you were. If it happens often, check the network.
+
 ### "This title is not available from the provider"
 The provider lists the title but no longer has the file. This can't be fixed in Nyvy. Choose another version if there is one.
+
+### "Couldn't load the details"
+The provider didn't answer when Nyvy asked about the film or series. Choose *Retry*. If that doesn't help, wait a moment and try again.
 
 ### The picture stutters or keeps loading
 Check the network. 4K needs about 25 Mbit/s steadily, and a wired connection is more reliable than Wi-Fi. If only one channel or film stutters, the problem is usually at the provider. When a film's picture stops to wait for data, a spinner shows on it until it continues. If the picture keeps stopping, Nyvy now and then shows "Slow connection: the video is waiting for data", so you know the app hasn't hung.

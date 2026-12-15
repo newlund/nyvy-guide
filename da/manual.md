@@ -153,6 +153,10 @@ Et spor, som tv'et ikke kan afspille, vises nedtonet med teksten *kan ikke afspi
 
 Kan filmens hovedlyd ikke afspilles, men et andet spor kan, afspiller Nyvy det spor, og en besked fortæller hvilket. Kommentarspor vælges kun, når intet andet kan afspilles; du kan stadig selv vælge dem.
 
+### Synstolkning og tvungne undertekster
+
+Et spor mærket *Synstolkning* har en stemme, der også beskriver, hvad der sker i billedet. Nyvy vælger det kun selv, når intet andet kan afspilles; du kan stadig selv vælge det. Undertekster mærket *Tvungen* dækker som regel kun det, der skal oversættes, for eksempel skilte og replikker på et andet sprog.
+
 ### Underteksternes størrelse og stil
 
 Under *Indstillinger* → *Generelt* vælger du *Undertekststørrelse* (Lille, Mellem, Stor eller Ekstra stor) og *Underteksttype* (Kontur eller Baggrundsboks). En forhåndsvisning viser, hvordan det bliver.
@@ -163,7 +167,7 @@ Under *Indstillinger* → *Generelt* vælger du *Undertekststørrelse* (Lille, M
 
 ![Søgning, favoritter og sortering](../assets/screens/da/search.jpg)
 
-- **Søg:** skriv med tastaturet på skærmen eller med fjernbetjeningens tal. Søgningen finder kanaler, film og serier og ser bort fra accenter (*malmo* finder *Malmö*).
+- **Søg:** skriv med tastaturet på skærmen eller med fjernbetjeningens tal. Søgningen finder kanaler, film og serier og ser bort fra accenter (*malmo* finder *Malmö*). De bedste resultater kommer først. Søgningen har sin egen sortering, så dine andre lister påvirkes ikke, hvis du ændrer den der.
 - **Favoritter:** vælg ☆ *Favorit* på detaljesiden for en film eller serie, til højre for kanallisten eller i infolinjen i fuld skærm (Rød er en genvej). Favoritterne ligger først i hver liste og under *Favoritter* i menuen.
 - **Sortering:** knappen *Sortering* øverst i listerne (eller Grøn). Kanaler kan sorteres efter nummer, kvalitet eller navn, og film og serier for eksempel efter senest tilføjet, år, bedømmelse eller kvalitet. Serier kan også sorteres efter afsnittenes længde.
 
@@ -236,8 +240,14 @@ Tryk Tilbage, indtil sidemenuen er markeret, tryk Tilbage igen, og vælg *Afslut
 ### »Prøver igen… (2/3)«
 Starten satte sig fast, og Nyvy prøver selv igen op til tre gange. Som regel er det et midlertidigt problem hos udbyderen. Mislykkes også tredje forsøg, viser Nyvy, hvad der er galt.
 
+### »Forbindelsen blev afbrudt, prøver igen…«
+Forbindelsen til udbyderen blev afbrudt midt i en film eller et afsnit. Nyvy prøver igen et stykke tid og fortsætter fra samme sted, når forbindelsen er tilbage. Hvis Nyvy giver op, trykker du på OK for at fortsætte, hvor du var. Sker det ofte, så tjek netværket.
+
 ### »Titlen findes ikke hos udbyderen«
 Udbyderen viser titlen, men har ikke filen længere. Det kan ikke rettes i Nyvy. Vælg en anden version, hvis der er en.
+
+### »Kunne ikke hente oplysningerne«
+Udbyderen svarede ikke, da Nyvy spurgte om filmen eller serien. Vælg *Prøv igen*. Hjælper det ikke, så vent lidt og prøv igen.
 
 ### Billedet hakker eller indlæser igen og igen
 Tjek netværket. 4K kræver omkring 25 Mbit/s stabilt, og en kablet forbindelse er mere pålidelig end wi-fi. Hakker kun én kanal eller film, ligger problemet som regel hos udbyderen. Når billedet i en film står stille og venter på data, vises et ventehjul på det, indtil det fortsætter. Står billedet stille igen og igen, viser Nyvy en gang imellem "Langsom forbindelse: videoen venter på data", så du ved, at appen ikke er gået i stå.

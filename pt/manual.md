@@ -153,6 +153,10 @@ Uma faixa que a TV não consegue reproduzir aparece esmaecida com o texto *não 
 
 Se o som principal de um filme não puder ser reproduzido, mas outra faixa puder, o Nyvy reproduz essa e um aviso diz qual é. Faixas de comentário só são escolhidas quando nada mais pode ser reproduzido; você ainda pode escolhê-las.
 
+### Audiodescrição e legendas forçadas
+
+Uma faixa marcada como *Audiodescrição* tem uma voz que também descreve o que acontece na imagem. O Nyvy só a escolhe sozinho quando nada mais pode ser reproduzido; você ainda pode escolhê-la. Legendas marcadas como *Forçadas* geralmente cobrem só o que precisa de tradução, como placas e falas em outro idioma.
+
 ### Tamanho e estilo das legendas
 
 Em *Configurações* → *Geral* você escolhe *Tamanho da legenda* (Pequeno, Médio, Grande ou Muito grande) e *Estilo da legenda* (Contorno ou Caixa de fundo). Uma prévia mostra como vai ficar.
@@ -163,7 +167,7 @@ Em *Configurações* → *Geral* você escolhe *Tamanho da legenda* (Pequeno, M�
 
 ![Busca, favoritos e ordem](../assets/screens/pt/search.jpg)
 
-- **Busca:** digite com o teclado na tela ou com os números do controle. A busca encontra canais, filmes e séries e ignora acentos (*malmo* encontra *Malmö*).
+- **Busca:** digite com o teclado na tela ou com os números do controle. A busca encontra canais, filmes e séries e ignora acentos (*malmo* encontra *Malmö*). Os melhores resultados vêm primeiro. A busca tem sua própria ordenação: mudar a ordem ali não altera as outras listas.
 - **Favoritos:** escolha ☆ *Favorito* na página de detalhes de um filme ou série, à direita da lista de canais ou na barra de informações em tela cheia (Vermelho é um atalho). Os favoritos aparecem primeiro em cada lista e em *Favoritos* no menu.
 - **Ordem:** o botão *Ordem* no alto das listas (ou Verde). Canais podem ser ordenados por número, qualidade ou nome, e filmes e séries por, por exemplo, adicionados recentemente, ano, nota ou qualidade. As séries também podem ser ordenadas pela duração dos episódios.
 
@@ -236,8 +240,14 @@ Pressione Voltar até o menu lateral ficar selecionado, pressione Voltar de novo
 ### “Tentando de novo… (2/3)”
 O início travou, e o Nyvy tenta de novo sozinho, até três vezes. Geralmente é um problema temporário do provedor. Se a terceira tentativa também falhar, o Nyvy mostra o que há de errado.
 
+### “Conexão perdida, tentando de novo…”
+A conexão com o provedor caiu no meio de um filme ou episódio. O Nyvy continua tentando por um tempo e segue do mesmo ponto quando a conexão volta. Se ele desistir, pressione OK para continuar de onde estava. Se acontecer com frequência, verifique a rede.
+
 ### “Este título não está disponível no provedor”
 O provedor lista o título, mas não tem mais o arquivo. Isso não pode ser corrigido no Nyvy. Escolha outra versão, se houver.
+
+### “Não foi possível carregar os detalhes”
+O provedor não respondeu quando o Nyvy pediu os detalhes do filme ou da série. Escolha *Tentar de novo*. Se não resolver, espere um momento e tente outra vez.
 
 ### A imagem trava ou fica carregando
 Verifique a rede. O 4K precisa de cerca de 25 Mbit/s estáveis, e uma conexão a cabo é mais confiável que o Wi-Fi. Se só um canal ou filme trava, o problema geralmente é do provedor. Quando a imagem de um filme para esperando dados, aparece um indicador de carregamento sobre ela até continuar. Se a imagem para várias vezes, o Nyvy mostra de vez em quando "Ligação lenta: o vídeo está à espera de dados", para você saber que o app não travou.

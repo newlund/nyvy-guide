@@ -153,6 +153,10 @@ Raita, jota televisio ei voi toistaa, näkyy himmennettynä tekstillä *ei toist
 
 Jos elokuvan pääääntä ei voi toistaa mutta jotain toista raitaa voi, Nyvy toistaa sen ja ilmoitus kertoo, mikä raita on käytössä. Kommentaariraitoja valitaan vain, kun mitään muuta ei voi toistaa; voit silti valita ne itse.
 
+### Kuvailutulkkaus ja pakotetut tekstitykset
+
+Raidalla, jossa on merkintä *Kuvailutulkkaus*, ääni kuvailee myös kuvan tapahtumia. Nyvy valitsee sen itse vain, kun mitään muuta ei voi toistaa; voit silti valita sen itse. Tekstitykset, joissa on merkintä *Pakotettu*, kattavat yleensä vain sen, mikä pitää kääntää, esimerkiksi kyltit ja vieraskieliset repliikit.
+
 ### Tekstityksen koko ja tyyli
 
 Kohdassa *Asetukset* → *Yleiset* valitset *Tekstityksen koko* (Pieni, Keskikoko, Suuri tai Erittäin suuri) ja *Tekstityksen tyyli* (Ääriviiva tai Taustalaatikko). Esikatselu näyttää, miltä se näyttää.
@@ -163,7 +167,7 @@ Kohdassa *Asetukset* → *Yleiset* valitset *Tekstityksen koko* (Pieni, Keskikok
 
 ![Haku, suosikit ja järjestys](../assets/screens/fi/search.jpg)
 
-- **Haku:** kirjoita näytön näppäimistöllä tai kaukosäätimen numeroilla. Haku löytää kanavat, elokuvat ja sarjat eikä välitä aksenteista (*malmo* löytää *Malmö*).
+- **Haku:** kirjoita näytön näppäimistöllä tai kaukosäätimen numeroilla. Haku löytää kanavat, elokuvat ja sarjat eikä välitä aksenteista (*malmo* löytää *Malmö*). Parhaat osumat tulevat ensin. Haulla on oma lajittelunsa, joten sen muuttaminen ei vaikuta muihin luetteloihin.
 - **Suosikit:** valitse ☆ *Suosikki* elokuvan tai sarjan tietosivulla, kanavalistan oikealla puolella tai tietopalkissa koko näytöllä (Punainen on pikavalinta). Suosikit ovat ensimmäisinä jokaisessa listassa ja kohdassa *Suosikit* valikossa.
 - **Järjestys:** painike *Järjestys* listojen yläosassa (tai Vihreä). Kanavat voi järjestää numeron, laadun tai nimen mukaan, elokuvat ja sarjat esimerkiksi viimeksi lisättyjen, vuoden, arvion tai laadun mukaan. Sarjat voi järjestää myös jaksojen keston mukaan.
 
@@ -236,8 +240,14 @@ Paina Takaisin, kunnes sivuvalikko on korostettuna, paina Takaisin vielä kerran
 ### ”Yritetään uudelleen… (2/3)”
 Käynnistys jumittui, ja Nyvy yrittää itse uudelleen enintään kolme kertaa. Yleensä kyse on palveluntarjoajan tilapäisestä ongelmasta. Jos kolmaskin yritys epäonnistuu, Nyvy näyttää, mikä on vialla.
 
+### ”Yhteys katkesi, yritetään uudelleen…”
+Yhteys palveluntarjoajaan katkesi kesken elokuvan tai jakson. Nyvy yrittää uudelleen jonkin aikaa ja jatkaa samasta kohdasta, kun yhteys palaa. Jos Nyvy luovuttaa, paina OK, niin katselu jatkuu siitä, mihin jäit. Jos näin käy usein, tarkista verkko.
+
 ### ”Nimikettä ei löydy palveluntarjoajalta”
 Palveluntarjoaja listaa nimikkeen, mutta tiedostoa ei enää ole. Sitä ei voi korjata Nyvyssä. Valitse toinen versio, jos sellainen on.
+
+### ”Tietoja ei voitu ladata”
+Palveluntarjoaja ei vastannut, kun Nyvy pyysi elokuvan tai sarjan tietoja. Valitse *Yritä uudelleen*. Jos se ei auta, odota hetki ja yritä uudelleen.
 
 ### Kuva pätkii tai latautuu jatkuvasti
 Tarkista verkko. 4K tarvitsee noin 25 Mbit/s tasaisesti, ja kiinteä yhteys on luotettavampi kuin wifi. Jos vain yksi kanava tai elokuva pätkii, ongelma on yleensä palveluntarjoajan päässä. Kun elokuvan kuva pysähtyy odottamaan dataa, sen päälle tulee latausosoitin, kunnes kuva jatkuu. Jos kuva pysähtyy yhä uudelleen, Nyvy näyttää välillä "Hidas yhteys: video odottaa dataa", jotta tiedät, ettei sovellus ole jumissa.

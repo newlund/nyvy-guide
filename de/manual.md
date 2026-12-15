@@ -153,6 +153,10 @@ Eine Spur, die der Fernseher nicht abspielen kann, ist ausgegraut und mit *auf d
 
 Kann der Hauptton eines Films nicht abgespielt werden, eine andere Spur aber schon, spielt Nyvy diese ab, und ein Hinweis nennt sie. Kommentarspuren werden nur gewählt, wenn sonst nichts abspielbar ist; du kannst sie trotzdem selbst wählen.
 
+### Audiodeskription und erzwungene Untertitel
+
+Eine Spur mit der Kennzeichnung *Audiodeskription* hat eine Stimme, die auch beschreibt, was im Bild geschieht. Nyvy wählt sie nur dann von selbst, wenn sonst nichts abspielbar ist; du kannst sie trotzdem selbst wählen. Untertitel mit der Kennzeichnung *Erzwungen* decken meist nur ab, was übersetzt werden muss, etwa Schilder und Dialoge in einer anderen Sprache.
+
 ### Größe und Stil der Untertitel
 
 Unter *Einstellungen* → *Allgemein* wählst du *Untertitelgröße* (Klein, Mittel, Groß oder Sehr groß) und *Untertitelstil* (Kontur oder Hintergrundbox). Eine Vorschau zeigt, wie es aussieht.
@@ -163,7 +167,7 @@ Unter *Einstellungen* → *Allgemein* wählst du *Untertitelgröße* (Klein, Mit
 
 ![Suche, Favoriten und Sortierung](../assets/screens/de/search.jpg)
 
-- **Suche:** mit der Bildschirmtastatur oder den Ziffern der Fernbedienung tippen. Die Suche findet Sender, Filme und Serien und ignoriert Akzente (*malmo* findet *Malmö*).
+- **Suche:** mit der Bildschirmtastatur oder den Ziffern der Fernbedienung tippen. Die Suche findet Sender, Filme und Serien und ignoriert Akzente (*malmo* findet *Malmö*). Die besten Treffer stehen oben. Die Suche hat ihre eigene Sortierung: Änderst du sie dort, bleiben deine anderen Listen unverändert.
 - **Favoriten:** ☆ *Favorit* auf der Detailseite eines Films oder einer Serie, rechts neben der Senderliste oder in der Infoleiste im Vollbild wählen (Rot ist eine Kurzwahl). Favoriten stehen in jeder Liste ganz oben und unter *Favoriten* im Menü.
 - **Sortierung:** die Taste *Sortierung* oben in den Listen (oder Grün). Sender lassen sich nach Nummer, Qualität oder Name sortieren, Filme und Serien zum Beispiel nach zuletzt hinzugefügt, Jahr, Bewertung oder Qualität. Serien lassen sich außerdem nach der Länge der Folgen sortieren.
 
@@ -236,8 +240,14 @@ Drücke Zurück, bis das Seitenmenü markiert ist, drücke noch einmal Zurück u
 ### „Neuer Versuch… (2/3)“
 Der Start ist hängen geblieben, und Nyvy versucht es selbst bis zu dreimal erneut. Meist ist es ein vorübergehendes Problem beim Anbieter. Klappt auch der dritte Versuch nicht, zeigt Nyvy, was nicht stimmt.
 
+### „Verbindung unterbrochen, neuer Versuch…“
+Die Verbindung zum Anbieter ist mitten in einem Film oder einer Folge abgebrochen. Nyvy versucht es eine Weile weiter und macht an derselben Stelle weiter, sobald die Verbindung wieder da ist. Gibt Nyvy auf, drücke OK, um dort fortzufahren, wo du warst. Passiert das oft, prüfe das Netzwerk.
+
 ### „Dieser Titel ist beim Anbieter nicht verfügbar“
 Der Anbieter führt den Titel, hat die Datei aber nicht mehr. Das lässt sich in Nyvy nicht beheben. Wähle eine andere Version, falls vorhanden.
+
+### „Die Details konnten nicht geladen werden“
+Der Anbieter hat nicht geantwortet, als Nyvy die Angaben zum Film oder zur Serie abgefragt hat. Wähle *Erneut versuchen*. Hilft das nicht, warte einen Moment und versuche es noch einmal.
 
 ### Das Bild ruckelt oder lädt ständig
 Prüfe das Netzwerk. 4K braucht etwa 25 Mbit/s stabil, und eine Kabelverbindung ist zuverlässiger als WLAN. Ruckelt nur ein Sender oder Film, liegt das Problem meist beim Anbieter. Wenn das Bild eines Films anhält, weil es auf Daten wartet, erscheint ein Ladekreis darauf, bis es weiterläuft. Bleibt das Bild immer wieder stehen, zeigt Nyvy ab und zu „Langsame Verbindung: Das Video wartet auf Daten“ an, damit du weißt, dass die App nicht hängt.

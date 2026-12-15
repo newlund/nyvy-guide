@@ -153,6 +153,10 @@ Een spoor dat de tv niet kan afspelen, is grijs met de tekst *niet af te spelen 
 
 Kan het hoofdgeluid van een film niet worden afgespeeld maar een ander spoor wel, dan speelt Nyvy dat spoor af en noemt een melding welk het is. Commentaarsporen worden alleen gekozen als niets anders kan worden afgespeeld; je kunt ze nog steeds zelf kiezen.
 
+### Audiodescriptie en geforceerde ondertitels
+
+Een spoor met de aanduiding *Audiodescriptie* heeft een stem die ook beschrijft wat er in beeld gebeurt. Nyvy kiest het alleen uit zichzelf als niets anders kan worden afgespeeld; je kunt het nog steeds zelf kiezen. Ondertitels met de aanduiding *Geforceerd* geven meestal alleen weer wat vertaald moet worden, zoals borden en zinnen in een andere taal.
+
 ### Grootte en stijl van ondertitels
 
 Onder *Instellingen* → *Algemeen* kies je *Grootte ondertiteling* (Klein, Gemiddeld, Groot of Extra groot) en *Stijl ondertiteling* (Omlijning of Achtergrondvak). Een voorbeeld laat zien hoe het eruitziet.
@@ -163,7 +167,7 @@ Onder *Instellingen* → *Algemeen* kies je *Grootte ondertiteling* (Klein, Gemi
 
 ![Zoeken, favorieten en sorteren](../assets/screens/nl/search.jpg)
 
-- **Zoeken:** typ met het schermtoetsenbord of met de cijfers van de afstandsbediening. Zoeken vindt zenders, films en series en negeert accenten (*malmo* vindt *Malmö*).
+- **Zoeken:** typ met het schermtoetsenbord of met de cijfers van de afstandsbediening. Zoeken vindt zenders, films en series en negeert accenten (*malmo* vindt *Malmö*). De beste resultaten staan bovenaan. Zoeken heeft een eigen sortering: als je die daar wijzigt, blijven je andere lijsten hetzelfde.
 - **Favorieten:** kies ☆ *Favoriet* op de detailpagina van een film of serie, rechts van de zenderlijst of in de infobalk op volledig scherm (Rood is een sneltoets). Favorieten staan bovenaan in elke lijst en onder *Favorieten* in het menu.
 - **Sorteren:** de knop *Sortering* bovenaan de lijsten (of Groen). Zenders kun je sorteren op nummer, kwaliteit of naam, films en series bijvoorbeeld op recent toegevoegd, jaar, beoordeling of kwaliteit. Series kun je ook sorteren op de lengte van de afleveringen.
 
@@ -236,8 +240,14 @@ Druk op Terug tot het zijmenu gemarkeerd is, druk nog een keer op Terug en kies 
 ### ‘Opnieuw proberen… (2/3)’
 Het starten bleef hangen, en Nyvy probeert het zelf tot drie keer opnieuw. Meestal is het een tijdelijk probleem bij de aanbieder. Lukt ook de derde poging niet, dan toont Nyvy wat er mis is.
 
+### ‘Verbinding verbroken, opnieuw proberen…’
+De verbinding met de aanbieder viel weg midden in een film of aflevering. Nyvy blijft het een tijdje proberen en gaat verder vanaf dezelfde plek zodra de verbinding terug is. Geeft Nyvy het op, druk dan op OK om verder te gaan waar je was. Gebeurt het vaak, controleer dan het netwerk.
+
 ### ‘Deze titel is niet beschikbaar bij de aanbieder’
 De aanbieder toont de titel, maar heeft het bestand niet meer. Dat kan in Nyvy niet worden opgelost. Kies een andere versie als die er is.
+
+### ‘De details konden niet worden geladen’
+De aanbieder antwoordde niet toen Nyvy de gegevens van de film of serie opvroeg. Kies *Opnieuw proberen*. Helpt dat niet, wacht dan even en probeer het opnieuw.
 
 ### Het beeld hapert of blijft laden
 Controleer het netwerk. 4K heeft ongeveer 25 Mbit/s stabiel nodig, en een bekabelde verbinding is betrouwbaarder dan wifi. Hapert maar één zender of film, dan ligt het probleem meestal bij de aanbieder. Als het beeld van een film stilstaat omdat het op data wacht, verschijnt er een laadcirkel op tot het verdergaat. Staat het beeld steeds weer stil, dan toont Nyvy af en toe "Trage verbinding: de video wacht op gegevens", zodat je weet dat de app niet is vastgelopen.

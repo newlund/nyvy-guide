@@ -153,6 +153,10 @@ Una traccia che la TV non può riprodurre appare in grigio con la scritta *non r
 
 Se l’audio principale di un film non può essere riprodotto ma un’altra traccia sì, Nyvy riproduce quella e un avviso indica quale. Le tracce di commento vengono scelte solo quando nient’altro è riproducibile; puoi comunque sceglierle tu.
 
+### Audiodescrizione e sottotitoli forzati
+
+Una traccia indicata come *Audiodescrizione* ha una voce che descrive anche ciò che accade nell’immagine. Nyvy la sceglie da solo soltanto quando nient’altro è riproducibile; puoi comunque sceglierla tu. I sottotitoli indicati come *Forzati* di solito coprono solo ciò che va tradotto, come cartelli e battute in un’altra lingua.
+
 ### Dimensioni e stile dei sottotitoli
 
 In *Impostazioni* → *Generali* scegli *Dimensione sottotitoli* (Piccola, Media, Grande o Molto grande) e *Stile sottotitoli* (Contorno o Sfondo). Un’anteprima mostra il risultato.
@@ -163,7 +167,7 @@ In *Impostazioni* → *Generali* scegli *Dimensione sottotitoli* (Piccola, Media
 
 ![Ricerca, preferiti e ordine](../assets/screens/it/search.jpg)
 
-- **Ricerca:** scrivi con la tastiera sullo schermo o con i numeri del telecomando. La ricerca trova canali, film e serie e ignora gli accenti (*malmo* trova *Malmö*).
+- **Ricerca:** scrivi con la tastiera sullo schermo o con i numeri del telecomando. La ricerca trova canali, film e serie e ignora gli accenti (*malmo* trova *Malmö*). I risultati migliori vengono prima. La ricerca ha un ordine tutto suo: se lo cambi lì, gli altri elenchi restano come sono.
 - **Preferiti:** scegli ☆ *Preferito* nella pagina dei dettagli di un film o una serie, a destra dell’elenco dei canali o nella barra informazioni a schermo intero (Rosso è una scorciatoia). I preferiti compaiono per primi in ogni elenco e in *Preferiti* nel menu.
 - **Ordine:** il pulsante *Ordine* in alto negli elenchi (o Verde). I canali si ordinano per numero, qualità o nome, film e serie per esempio per aggiunti di recente, anno, voto o qualità. Le serie si possono ordinare anche per durata degli episodi.
 
@@ -236,8 +240,14 @@ Premi Indietro finché il menu laterale è selezionato, premi di nuovo Indietro 
 ### «Nuovo tentativo… (2/3)»
 L’avvio si è bloccato, e Nyvy riprova da solo fino a tre volte. Di solito è un problema temporaneo del fornitore. Se anche il terzo tentativo fallisce, Nyvy mostra cosa non va.
 
+### «Connessione persa, nuovo tentativo…»
+La connessione con il fornitore è caduta a metà di un film o di un episodio. Nyvy continua a provare per un po’ e riprende dallo stesso punto quando la connessione torna. Se si arrende, premi OK per continuare da dove eri. Se succede spesso, controlla la rete.
+
 ### «Questo titolo non è disponibile presso il fornitore»
 Il fornitore elenca il titolo ma non ha più il file. Non si può risolvere in Nyvy. Scegli un’altra versione, se c’è.
+
+### «Impossibile caricare i dettagli»
+Il fornitore non ha risposto quando Nyvy ha chiesto i dettagli del film o della serie. Scegli *Riprova*. Se non basta, aspetta un momento e riprova.
 
 ### L’immagine scatta o continua a caricare
 Controlla la rete. Il 4K richiede circa 25 Mbit/s costanti, e una connessione via cavo è più affidabile del Wi-Fi. Se scatta solo un canale o un film, il problema di solito è del fornitore. Quando l’immagine di un film si ferma in attesa di dati, compare un indicatore di caricamento finché non riprende. Se l’immagine si ferma di continuo, Nyvy mostra ogni tanto «Connessione lenta: il video è in attesa di dati», così sai che l’app non si è bloccata.

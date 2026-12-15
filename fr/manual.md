@@ -153,6 +153,10 @@ Une piste que le téléviseur ne peut pas lire apparaît grisée avec la mention
 
 Si le son principal d’un film ne peut pas être lu mais qu’une autre piste le peut, Nyvy lit celle-ci et un message indique laquelle. Les pistes de commentaire ne sont choisies que si rien d’autre n’est lisible ; tu peux toujours les choisir toi-même.
 
+### Audiodescription et sous-titres forcés
+
+Une piste marquée *Audiodescription* comporte une voix qui décrit aussi ce qui se passe à l’image. Nyvy ne la choisit de lui-même que si rien d’autre n’est lisible ; tu peux toujours la choisir toi-même. Les sous-titres marqués *Forcés* ne couvrent en général que ce qui doit être traduit, comme les panneaux et les répliques dans une autre langue.
+
 ### Taille et style des sous-titres
 
 Dans *Réglages* → *Général*, tu choisis *Taille des sous-titres* (Petite, Moyenne, Grande ou Très grande) et *Style des sous-titres* (Contour ou Fond). Un aperçu montre le résultat.
@@ -163,7 +167,7 @@ Dans *Réglages* → *Général*, tu choisis *Taille des sous-titres* (Petite, M
 
 ![Recherche, favoris et tri](../assets/screens/fr/search.jpg)
 
-- **Recherche :** tape avec le clavier à l’écran ou les chiffres de la télécommande. La recherche trouve chaînes, films et séries et ignore les accents (*malmo* trouve *Malmö*).
+- **Recherche :** tape avec le clavier à l’écran ou les chiffres de la télécommande. La recherche trouve chaînes, films et séries et ignore les accents (*malmo* trouve *Malmö*). Les meilleurs résultats viennent en premier. La recherche a son propre tri : le modifier ne change pas tes autres listes.
 - **Favoris :** choisis ☆ *Favori* sur la page de détails d’un film ou d’une série, à droite de la liste des chaînes ou dans la barre d’informations en plein écran (Rouge est un raccourci). Les favoris apparaissent en premier dans chaque liste et sous *Favoris* dans le menu.
 - **Tri :** le bouton *Tri* en haut des listes (ou Vert). Les chaînes se trient par numéro, qualité ou nom, les films et séries par exemple par ajouts récents, année, note ou qualité. Les séries peuvent aussi être triées par durée des épisodes.
 
@@ -236,8 +240,14 @@ Appuie sur Retour jusqu’à ce que le menu latéral soit sélectionné, appuie 
 ### « Nouvel essai… (2/3) »
 Le démarrage s’est bloqué, et Nyvy réessaie tout seul, jusqu’à trois fois. Le plus souvent, c’est un problème passager chez le fournisseur. Si le troisième essai échoue aussi, Nyvy indique ce qui ne va pas.
 
+### « Connexion perdue, nouvel essai… »
+La connexion au fournisseur a été coupée au milieu d’un film ou d’un épisode. Nyvy continue d’essayer pendant un moment et reprend au même endroit quand la connexion revient. S’il abandonne, appuie sur OK pour reprendre où tu en étais. Si cela arrive souvent, vérifie le réseau.
+
 ### « Ce titre n’est pas disponible chez le fournisseur »
 Le fournisseur liste le titre mais n’a plus le fichier. Cela ne peut pas être corrigé dans Nyvy. Choisis une autre version s’il y en a une.
+
+### « Impossible de charger les détails »
+Le fournisseur n’a pas répondu quand Nyvy a demandé les détails du film ou de la série. Choisis *Réessayer*. Si cela ne suffit pas, attends un moment et réessaie.
 
 ### L’image saccade ou se recharge sans cesse
 Vérifie le réseau. La 4K demande environ 25 Mbit/s en continu, et une connexion filaire est plus fiable que le Wi-Fi. Si une seule chaîne ou un seul film saccade, le problème vient généralement du fournisseur. Quand l’image d’un film s’arrête en attendant des données, un indicateur de chargement s’affiche dessus jusqu’à ce qu’elle reprenne. Si l’image s’arrête encore et encore, Nyvy affiche de temps en temps « Connexion lente : la vidéo attend des données », pour que tu saches que l’application n’est pas bloquée.
