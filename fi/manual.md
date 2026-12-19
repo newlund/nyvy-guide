@@ -14,22 +14,47 @@ lang: fi
 
 ![Aloitus](../assets/screens/fi/login.jpg)
 
-Nyvy ei itse sisällä kanavia. Tarvitset tilauksen IPTV-palveluntarjoajalta ja heiltä saamasi tiedot.
+Nyvy on mediasoitin IPTV:lle ja Jellyfinille. Sovellus ei itse sisällä kanavia, elokuvia eikä sarjoja. Tarvitset tilauksen IPTV-palveluntarjoajalta, oman Jellyfin-palvelimen tai molemmat.
 
 ### Kirjautuminen
 
-Kun käynnistät Nyvyn ensimmäisen kerran, valitse tilin tyyppi:
+Kun käynnistät Nyvyn ensimmäisen kerran, valitse välilehti:
 
-| Tilin tyyppi | Mitä täytät | Mitä saat |
+| Välilehti | Mitä täytät | Mitä saat |
 |---|---|---|
-| **Xtream Codes** | Palvelimen osoite, käyttäjätunnus ja salasana | Suora TV, TV-opas, catch-up, elokuvat, sarjat ja tilin tila |
-| **M3U-soittolista** | Soittolistan osoite ja tarvittaessa TV-oppaan osoite | Suora TV ryhmineen, TV-opas, suosikit ja haku |
+| **IPTV** | Palveluntarjoajalta saamasi osoite tai linkki sekä käyttäjätunnus ja salasana, jos sait ne | Suora TV ja TV-opas. Käyttäjätunnuksella ja salasanalla yleensä myös catch-up, elokuvat ja sarjat |
+| **Jellyfin** | Palvelimesi osoite sekä käyttäjätunnus ja salasana tai Quick Connect -koodi | Elokuvat ja sarjat palvelimelta |
 
-> Saitko "M3U-linkin", jossa on `get.php?username=…&password=…`? Se on oikeastaan Xtream-tili. Nyvy tunnistaa sen ja tarjoaa kirjautumista Xtream-tilinä, jolloin saat myös elokuvat ja sarjat.
-
-Kirjautumisen jälkeen Nyvy lataa valikoiman (kanavat, elokuvat ja sarjat) ja TV-oppaan. Ensimmäisellä kerralla se voi kestää minuutin, sen jälkeen se on nopeaa. Kun käynnistät Nyvyn, valikoima ja opas päivittyvät automaattisesti, jos ne ovat yli 12 tuntia vanhoja, ja voit aina päivittää ne itse kohdassa *Asetukset → Tili*.
+Kirjautumisen jälkeen Nyvy lataa valikoiman ja TV-oppaan. Ensimmäisellä kerralla se voi kestää minuutin, sen jälkeen se on nopeaa. Kun käynnistät Nyvyn, valikoima ja opas päivittyvät automaattisesti, jos ne ovat yli 12 tuntia vanhoja, ja voit aina päivittää ne itse kohdassa *Asetukset → Tili*.
 
 Haluatko ensin katsella ympärillesi? Valitse *Ohita toistaiseksi*. Voit lisätä palveluntarjoajan myöhemmin kohdassa *Asetukset → Tili → Lisää palveluntarjoaja*.
+
+### IPTV
+
+Kirjoita tiedot, jotka sait palveluntarjoajalta. Nyvy selvittää itse, millainen tili on:
+
+- **Osoite, käyttäjätunnus ja salasana:** täytä kaikki kolme kenttää.
+- **Vain linkki:** kirjoita linkki osoitekenttään ja jätä käyttäjätunnus ja salasana tyhjiksi. Jos linkki sisältää jo kirjautumistiedot, Nyvy käyttää niitä, joten saat elokuvat ja sarjat, kun palveluntarjoajalla on niitä.
+
+Jos linkki on tavallinen M3U-soittolista, saat suoran TV:n, TV-oppaan, suosikit ja haun, mutta et elokuvia etkä sarjoja.
+
+### Jellyfin
+
+Nyvy näyttää elokuvat ja sarjat omalta Jellyfin-palvelimeltasi, jonka version on oltava 10.9 tai uudempi. Television on saatava yhteys palvelimeen.
+
+- **Quick Connect:** valitse *Quick Connect*, niin Nyvy näyttää koodin. Avaa käyttäjävalikko Jellyfin-sovelluksessa, johon olet jo kirjautunut, valitse Quick Connect ja anna koodi. Näin sinun ei tarvitse kirjoittaa salasanaa kaukosäätimellä.
+- **Sama kaikkialla:** suosikit, katsotut ja kohdat, joihin jäit, tallentuvat palvelimelle ja näkyvät myös muissa Jellyfin-sovelluksissasi.
+- **Ääni ja kuva, joita televisio ei pysty toistamaan:** Nyvy pyytää palvelinta muuntamaan elokuvan, jos käyttäjälläsi on siihen lupa.
+
+Jellyfinin suoraa TV:tä ja musiikkia ei näytetä Nyvyssä.
+
+### Useita tilejä
+
+Sinulla voi olla useita tilejä samaan aikaan, esimerkiksi IPTV-palveluntarjoaja ja Jellyfin-palvelin. Lisää tilejä kohdassa *Asetukset → Tili → Lisää palveluntarjoaja* ja anna niille halutessasi nimet.
+
+- **Luetteloissa** jokaisella tilillä on oma otsikko, jonka alla ovat sen luokat. OK otsikon kohdalla sulkee tai avaa sen.
+- **Haussa ja kohdassa Suosikit** näet, miltä tililtä nimike on.
+- **Kanavanumerot** ja kanavanvaihto pysyvät sillä tilillä, jota katsot.
 
 ## Kaukosäädin {#remote}
 
@@ -102,7 +127,7 @@ Myös Magic Remote toimii: osoita korostaaksesi, napsauta valitaksesi ja vierit�
 1. Avaa *TV-opas* ja valitse kanava, jossa on merkintä ↺.
 2. Paina vasemmalle, kunnes pääset ohjelmaan. Jälkikäteen katsottavat ohjelmat on merkitty ↺, ja tiedoissa lukee *Catch-up: katso alusta painamalla OK*.
 3. Paina OK. Ohjelma alkaa alusta.
-4. Kelaa vasemmalle/oikealle (kokonainen minuutti painallusta kohden), keskeytä OK:lla ja lopeta Takaisin-painikkeella.
+4. Kelaa vasemmalle/oikealle (kokonainen minuutti painallusta kohden), keskeytä OK:lla ja lopeta Takaisin-painikkeella. LG-televisiossa ensimmäinen hyppy kanavalla voi kestää jopa 20 sekuntia; sen jälkeen se on nopeampaa.
 
 ## Elokuvat ja sarjat {#films-series}
 
@@ -110,7 +135,7 @@ Myös Magic Remote toimii: osoita korostaaksesi, napsauta valitaksesi ja vierit�
 ![Elokuvat ja sarjat](../assets/screens/fi/film-details.jpg)
 ![Elokuvat ja sarjat](../assets/screens/fi/series-details.jpg)
 
-Elokuvat ja sarjat ovat käytettävissä Xtream-tileillä.
+Elokuvat ja sarjat ovat käytettävissä Jellyfinissä ja niillä IPTV-tileillä, joille palveluntarjoaja tarjoaa niitä. M3U-soittolista antaa vain suoran TV:n.
 
 - **Tietosivu** näyttää juonen, näyttelijät, laadun (esimerkiksi 4K tai Dolby Vision) sekä painikkeet *Toista*, *Jatka* ja *Suosikki*. Jos elokuvasta on useita versioita, ne näkyvät valintoina painikkeiden alla.
 - **Sarjat:** valitse kausi ja jakso. Kun jakso loppuu, seuraava alkaa lähtölaskennan jälkeen.
@@ -123,6 +148,10 @@ Elokuvat ja sarjat ovat käytettävissä Xtream-tileillä.
 ### Versiot
 
 Palveluntarjoajilla on usein sama elokuva useana versiona, esimerkiksi 4K, 1080p tai eri kielillä ja tekstityksillä. Nyvy kokoaa ne yhteen: tietosivu näyttää ne kohdassa *Versiot*, ja toiston aikana vaihdat kohdassa *Ääni ja tekstitys* → *Versio*.
+
+### Jellyfinin tiedostot
+
+Jellyfin-elokuvan tietosivulla näkyvät tiedoston nimi ja koko sekä kansio, jossa se on palvelimella. Luettelossa koko näkyy elokuvan alla.
 
 ### Jatka katsomista ja viimeksi lisätyt
 
@@ -147,9 +176,15 @@ Kohtien *Elokuvat* ja *Sarjat* alussa ovat suosikkisi, *Jatka katsomista* (aloit
 - **Kuvatekstitykset** (PGS, Blu-raylta) ovat valmiita kuvia ja näkyvät sellaisinaan. Koko ja tyyli eivät vaikuta niihin.
 - **Lähetyksen tekstitykset** suorassa TV:ssä (DVB ja teksti-TV) piirtää televisio. Nyvyssä vain kytket ne päälle tai pois.
 
+### Etsi tekstityksiä Jellyfinin avulla
+
+Jellyfinin elokuviin ja jaksoihin voit etsiä tekstityksiä katsoessasi: avaa *Ääni ja tekstitys* ja valitse *Etsi tekstityksiä*. Nyvy etsii tekstityskielillä, jotka olet valinnut kohdassa *Asetukset → Yleiset*. Tiedostoon parhaiten sopivat ovat ensimmäisinä. Palvelin lataa ja tallentaa valitsemasi tekstityksen, ja Nyvy näyttää sen heti.
+
+Tähän tarvitaan palvelimelle tekstityslisäosa, esimerkiksi OpenSubtitles, ja käyttäjälläsi on oltava lupa ladata tekstityksiä.
+
 ### Raidat, joita ei voi toistaa
 
-Raita, jota televisio ei voi toistaa, näkyy himmennettynä tekstillä *ei toistettavissa tällä laitteella*. Yleisimmät ovat DTS ja Dolby TrueHD. Jos elokuvassa on vain tällaista ääntä, Nyvy kertoo sen alussa, ja elokuva toistuu ilman ääntä: valitse toinen versio, jos sellainen on. Kohdasta *Asetukset* → *Tietoja* näet, mitä muotoja televisiosi tukee.
+Raita, jota televisio ei voi toistaa, näkyy himmennettynä tekstillä *ei toistettavissa tällä laitteella*. Yleisimmät ovat DTS ja Dolby TrueHD. Jos elokuvassa on vain tällaista ääntä, Nyvy kertoo sen alussa, ja elokuva toistuu ilman ääntä: valitse toinen versio, jos sellainen on. Jellyfinissä palvelin voi usein muuntaa äänen. Kohdasta *Asetukset* → *Tietoja* näet, mitä muotoja televisiosi tukee.
 
 Jos elokuvan pääääntä ei voi toistaa mutta jotain toista raitaa voi, Nyvy toistaa sen ja ilmoitus kertoo, mikä raita on käytössä. Kommentaariraitoja valitaan vain, kun mitään muuta ei voi toistaa; voit silti valita ne itse.
 
@@ -185,14 +220,16 @@ Kohdassa *Asetukset* → *Yleiset* valitset *Tekstityksen koko* (Pieni, Keskikok
 ![Asetukset](../assets/screens/fi/about.jpg)
 
 - **Tili:**
-  - Näyttää tietosi, milloin valikoima päivitettiin, ja painikkeen *Päivitä valikoima*.
-  - **Muokkaa tietoja:** uusi palvelimen osoite, uusi salasana tai uusi soittolista. Suosikit ja katselukohdat säilyvät, kun kyseessä on sama tili.
-  - **Kirjaudu ulos** poistaa tilin ja sen tiedot televisiosta.
+  - Vasemmalla ovat tilisi ja oikealla valitun tilin tiedot, valikoiman päivitysaika ja painike *Päivitä valikoima*.
+  - **Lisää palveluntarjoaja:** toinen IPTV-tili tai Jellyfin-palvelin.
+  - **Siirrä ylös** ja **Siirrä alas** muuttavat järjestystä, jossa tilit näytetään.
+  - **Muokkaa tietoja:** uusi palvelimen osoite, uusi salasana, uusi nimi tai uusi soittolista. Suosikit ja katselukohdat säilyvät, kun kyseessä on sama tili.
+  - **Kirjaudu ulos** poistaa valitun tilin ja sen tallennetut tiedot televisiosta. Se ei vaikuta muihin tileihisi, ja Jellyfin-palvelimellasi olevat tiedot säilyvät siellä.
 - **Yleiset:** kieli, ajan muoto, ääni ja tekstitys.
 - **Lapsilukko:**
   - Aikuissisältö on alusta asti piilotettu.
   - Nelinumeroisella PIN-koodilla voit näyttää sen sekä lukita tai piilottaa yksittäisiä luokkia.
-  - Lukitut luokat vaativat PIN-koodin.
+  - Lukitut luokat vaativat PIN-koodin. Sama PIN-koodi koskee kaikkia tilejä, mutta luokat lukitaan jokaiselle tilille erikseen.
 - **Tietoja:** versio, mitä muotoja televisiosi voi toistaa, ja linkki tälle sivulle.
 
 ### Lapsilukon käyttöönotto
@@ -209,7 +246,7 @@ PIN-koodia ei voi nollata Nyvyssä, tarkoituksella, koska muuten lapsi voisi kie
 
 ### Tietosuoja
 
-Kaikki, mitä Nyvy tallentaa, pysyy televisiossasi: tilitietosi (salattuina), valikoima, TV-opas, suosikit, kohdat, joihin jäit, ja asetukset. Mitään ei lähetetä Nyvylle. *Kirjaudu ulos* poistaa kaiken. Lue lisää sivulta [Tietosuoja](privacy.html).
+Kaikki, mitä Nyvy tallentaa, pysyy televisiossasi: tilitietosi (salattuina), valikoima, TV-opas, suosikit, kohdat, joihin jäit, ja asetukset. Mitään ei lähetetä Nyvylle. Jellyfinissä suosikit ja kohdat, joihin jäit, tallentuvat myös omalle palvelimellesi. *Kirjaudu ulos* poistaa tilin ja sen tiedot televisiosta. Lue lisää sivulta [Tietosuoja](privacy.html).
 
 ## Usein kysytyt kysymykset {#faq}
 
@@ -232,7 +269,16 @@ Elokuvan pääääntä (usein DTS) ei voi toistaa televisiossa, joten Nyvy toist
 Kaikki soittolistat eivät ilmoita TV-opasta. Kysy palveluntarjoajalta XMLTV-oppaan osoite ja täytä se kohtaan *Asetukset → Tili → Muokkaa tietoja*.
 
 ### En näe elokuvia ja sarjoja (M3U)
-Soittolistat antavat Nyvyssä vain suoran TV:n. Jos sinulla on Xtream-tili, kirjaudu sillä saadaksesi elokuvat ja sarjat.
+Soittolistat antavat Nyvyssä vain suoran TV:n. Jos sait palveluntarjoajalta käyttäjätunnuksen ja salasanan, kirjaudu niillä linkin sijaan, niin saat elokuvat ja sarjat, jos palveluntarjoajalla on niitä.
+
+### "Osoitteessa ei ole soittolistaa"
+Osoite on väärä tai tarvitaan kirjautuminen. Jos sait käyttäjätunnuksen ja salasanan, täytä nekin.
+
+### "Jellyfin on kirjannut tämän television ulos"
+Palvelin ei enää hyväksy kirjautumista, esimerkiksi koska laite on poistettu palvelimelta. Siirry kohtaan *Asetukset → Tili → Muokkaa tietoja* ja kirjaudu uudelleen.
+
+### En saa yhteyttä Jellyfin-palvelimeeni
+Tarkista, että palvelin on käynnissä, että televisio on samassa verkossa tai palvelimeen saa yhteyden ulkopuolelta ja että osoite on oikein, esimerkiksi `192.168.1.5:8096`. Palvelimen version on oltava 10.9 tai uudempi.
 
 ### Miten suljen Nyvyn?
 Paina Takaisin, kunnes sivuvalikko on korostettuna, paina Takaisin vielä kerran ja valitse *Sulje*.
@@ -278,7 +324,9 @@ Ilmoita ongelmasta tai ehdota parannusta [GitHubissa](https://github.com/newlund
 
 ## Sanasto
 
-- **Xtream Codes:** IPTV-palveluntarjoajien yleinen tapa toimittaa kanavia, elokuvia ja sarjoja palvelinosoitteen, käyttäjänimen ja salasanan avulla.
+- **Jellyfin:** ilmainen mediapalvelin, jota ylläpidät itse, esimerkiksi kotona tietokoneella tai NAS-laitteella, omine elokuvinesi ja sarjoinesi.
+- **Quick Connect:** kirjautuminen Jellyfiniin koodilla, jonka hyväksyt toisessa sovelluksessa, salasanan sijaan.
+- **Xtream Codes:** IPTV-palveluntarjoajien yleinen tapa toimittaa kanavia, elokuvia ja sarjoja palvelinosoitteen, käyttäjänimen ja salasanan avulla. Nyvyssä täytät nämä tiedot *IPTV*-välilehdellä.
 - **M3U:** soittolista: pitkä lista kanavia osoitteineen. Antaa suoran TV:n, mutta ei elokuvia ja sarjoja Nyvyssä.
 - **EPG / XMLTV:** TV-oppaan tiedot, eli mitä tulee milloinkin. XMLTV on tiedostomuoto.
 - **Catch-up:** jo esitettyjen ohjelmien katsominen palveluntarjoajan arkistosta (merkitty ↺).

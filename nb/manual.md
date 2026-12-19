@@ -14,22 +14,47 @@ lang: nb
 
 ![Kom i gang](../assets/screens/nb/login.jpg)
 
-Nyvy inneholder ingen kanaler selv. Du trenger et abonnement hos en IPTV-leverandør og opplysningene du har fått fra dem.
+Nyvy er en mediespiller for IPTV og Jellyfin. Appen inneholder ingen kanaler, filmer eller serier selv. Du trenger et abonnement hos en IPTV-leverandør, en egen Jellyfin-server eller begge deler.
 
 ### Logg inn
 
-Første gang du starter Nyvy, velger du kontotype:
+Første gang du starter Nyvy, velger du en fane:
 
-| Kontotype | Dette fyller du inn | Dette får du |
+| Fane | Dette fyller du inn | Dette får du |
 |---|---|---|
-| **Xtream Codes** | Serveradresse, brukernavn og passord | Direkte-TV, TV-guide, catch-up, filmer, serier og kontostatus |
-| **M3U-spilleliste** | Adressen til spillelisten, og ved behov adressen til TV-guiden | Direkte-TV med grupper, TV-guide, favoritter og søk |
+| **IPTV** | Adressen eller lenken fra leverandøren, og brukernavn og passord hvis du har fått det | Direkte-TV og TV-guide. Med brukernavn og passord som oftest også catch-up, filmer og serier |
+| **Jellyfin** | Adressen til serveren din, og brukernavn og passord eller en kode med Quick Connect | Filmer og serier fra serveren |
 
-> Har du fått en «M3U-lenke» som inneholder `get.php?username=…&password=…`? Da er det egentlig en Xtream-konto. Nyvy kjenner det igjen og tilbyr å logge inn som Xtream i stedet, så får du også filmer og serier.
-
-Etter innloggingen henter Nyvy utvalget (kanaler, filmer og serier) og TV-guiden. Første gang kan det ta et minutt, deretter går det fort. Når du starter Nyvy, oppdateres utvalget og guiden automatisk hvis de er eldre enn 12 timer, og du kan alltid oppdatere selv under *Innstillinger → Konto*.
+Etter innloggingen henter Nyvy utvalget og TV-guiden. Første gang kan det ta et minutt, deretter går det fort. Når du starter Nyvy, oppdateres utvalget og guiden automatisk hvis de er eldre enn 12 timer, og du kan alltid oppdatere selv under *Innstillinger → Konto*.
 
 Vil du se deg rundt først? Velg *Hopp over*. Du kan legge til leverandøren senere under *Innstillinger → Konto → Legg til leverandør*.
+
+### IPTV
+
+Skriv det du har fått av leverandøren. Nyvy finner selv ut hva slags konto det er:
+
+- **Adresse, brukernavn og passord:** fyll inn alle tre feltene.
+- **Bare en lenke:** skriv lenken i adressefeltet og la brukernavn og passord stå tomme. Inneholder lenken allerede en innlogging, bruker Nyvy den, slik at du får filmer og serier når leverandøren har dem.
+
+Er lenken en vanlig M3U-spilleliste, får du direkte-TV, TV-guide, favoritter og søk, men ikke filmer og serier.
+
+### Jellyfin
+
+Nyvy viser filmer og serier fra din egen Jellyfin-server, versjon 10.9 eller nyere. TV-en må kunne nå serveren.
+
+- **Quick Connect:** velg *Quick Connect*, så viser Nyvy en kode. Åpne brukermenyen i en Jellyfin-app der du allerede er logget inn, velg Quick Connect og skriv inn koden. Da slipper du å skrive passordet med fjernkontrollen.
+- **Det samme overalt:** favoritter, hva du har sett og hvor du slapp, lagres på serveren og følger med til de andre Jellyfin-appene dine.
+- **Lyd og bilde som TV-en ikke kan spille av:** da ber Nyvy serveren om å konvertere filmen, hvis brukeren din har lov til det.
+
+Direkte-TV og musikk fra Jellyfin vises ikke i Nyvy.
+
+### Flere kontoer
+
+Du kan ha flere kontoer samtidig, for eksempel en IPTV-leverandør og en Jellyfin-server. Legg til flere under *Innstillinger → Konto → Legg til leverandør*, og gi dem gjerne et navn.
+
+- **I listene** har hver konto sin egen overskrift med kategoriene sine. OK på overskriften folder den sammen eller åpner den.
+- **I søket og under Favoritter** ser du hvilken konto en tittel kommer fra.
+- **Kanalnumre** og kanalbytte holder seg innenfor kontoen du ser på.
 
 ## Fjernkontrollen {#remote}
 
@@ -102,7 +127,7 @@ Magic Remote fungerer også: pek for å markere, klikk for å velge og rull med 
 1. Åpne *TV-guide* og velg en kanal med ↺.
 2. Trykk venstre til du kommer til programmet. Programmer du kan se i ettertid, er merket ↺, og informasjonen sier *Catch-up: OK for å se fra starten*.
 3. Trykk OK. Programmet starter fra begynnelsen.
-4. Spol med venstre/høyre (ett helt minutt per trykk), sett på pause med OK og avslutt med Tilbake.
+4. Spol med venstre/høyre (ett helt minutt per trykk), sett på pause med OK og avslutt med Tilbake. På en LG-TV kan det første hoppet på en kanal ta opptil 20 sekunder; etter det går det raskere.
 
 ## Filmer og serier {#films-series}
 
@@ -110,7 +135,7 @@ Magic Remote fungerer også: pek for å markere, klikk for å velge og rull med 
 ![Filmer og serier](../assets/screens/nb/film-details.jpg)
 ![Filmer og serier](../assets/screens/nb/series-details.jpg)
 
-Filmer og serier finnes for Xtream-kontoer.
+Filmer og serier finnes for Jellyfin, og for IPTV-kontoer der leverandøren tilbyr dem. En M3U-spilleliste gir bare direkte-TV.
 
 - **Detaljsiden** viser handling, skuespillere, kvalitet (for eksempel 4K eller Dolby Vision) og knappene *Spill av*, *Fortsett* og *Favoritt*. Finnes filmen i flere versjoner, vises de som valg under knappene.
 - **Serier:** velg sesong og episode. Når en episode er slutt, starter neste etter en nedtelling.
@@ -123,6 +148,10 @@ Filmer og serier finnes for Xtream-kontoer.
 ### Versjoner
 
 Leverandører har ofte samme film i flere versjoner, for eksempel 4K, 1080p eller med andre språk og undertekster. Nyvy samler dem: detaljsiden viser dem under *Versjoner*, og mens filmen spilles, bytter du under *Lyd og undertekster* → *Versjon*.
+
+### Filer fra Jellyfin
+
+På detaljsiden for en film fra Jellyfin vises filens navn og størrelse og mappen den ligger i på serveren. I listen vises størrelsen under filmen.
 
 ### Fortsett å se og sist lagt til
 
@@ -147,9 +176,15 @@ Først i *Filmer* og *Serier* kommer favorittene dine, *Fortsett å se* (det du 
 - **Bildeundertekster** (PGS, fra Blu-ray) er ferdige bilder og vises som de er. Størrelse og stil påvirker dem ikke.
 - **Sendingens undertekster** i direkte-TV (DVB og tekst-TV) tegnes av TV-en. I Nyvy slår du dem bare av eller på.
 
+### Søk etter undertekster med Jellyfin
+
+Til filmer og episoder fra Jellyfin kan du søke etter undertekster mens du ser på: åpne *Lyd og undertekster* og velg *Søk etter undertekster*. Nyvy søker på undertekstspråkene du har valgt under *Innstillinger → Generelt*. De som passer best til filen, står først. Serveren henter og lagrer den du velger, og Nyvy viser den med en gang.
+
+Det krever et tillegg for undertekster på serveren, for eksempel OpenSubtitles, og at brukeren din har lov til å hente undertekster.
+
 ### Spor som ikke kan spilles
 
-Et spor TV-en ikke kan spille, vises nedtonet med teksten *kan ikke spilles av på denne enheten*. Vanligst er DTS og Dolby TrueHD. Har en film bare slik lyd, sier Nyvy fra når den starter, og filmen spilles uten lyd: velg en annen versjon hvis det finnes. Under *Innstillinger* → *Om* ser du hvilke formater TV-en din kan spille.
+Et spor TV-en ikke kan spille, vises nedtonet med teksten *kan ikke spilles av på denne enheten*. Vanligst er DTS og Dolby TrueHD. Har en film bare slik lyd, sier Nyvy fra når den starter, og filmen spilles uten lyd: velg en annen versjon hvis det finnes. Fra Jellyfin kan serveren ofte konvertere lyden i stedet. Under *Innstillinger* → *Om* ser du hvilke formater TV-en din kan spille.
 
 Kan ikke filmens hovedlyd spilles av, men et annet spor kan, spiller Nyvy det sporet, og en melding sier hvilket. Kommentarspor velges bare når ingenting annet kan spilles; du kan fortsatt velge dem selv.
 
@@ -185,14 +220,16 @@ Under *Innstillinger* → *Generelt* velger du *Undertekststørrelse* (Liten, Mi
 ![Innstillinger](../assets/screens/nb/about.jpg)
 
 - **Konto:**
-  - Viser opplysningene dine, når utvalget ble oppdatert, og knappen *Oppdater utvalget*.
-  - **Endre opplysninger:** ny serveradresse, nytt passord eller ny spilleliste. Favoritter og hvor du slapp beholdes så lenge det er samme konto.
-  - **Logg ut** fjerner kontoen og lagrede data fra TV-en.
+  - Til venstre er kontoene dine, til høyre opplysningene for den du har markert, når utvalget ble oppdatert, og knappen *Oppdater utvalget*.
+  - **Legg til leverandør:** enda en IPTV-konto eller en Jellyfin-server.
+  - **Flytt opp** og **Flytt ned** endrer rekkefølgen kontoene vises i.
+  - **Endre opplysninger:** ny serveradresse, nytt passord, nytt navn eller ny spilleliste. Favoritter og hvor du slapp beholdes så lenge det er samme konto.
+  - **Logg ut** fjerner den markerte kontoen og de lagrede dataene dens fra TV-en. De andre kontoene dine påvirkes ikke, og det som ligger på Jellyfin-serveren din, blir der.
 - **Generelt:** språk, tidsformat, lyd og undertekster.
 - **Foreldrekontroll:**
   - Voksent innhold er skjult fra start.
   - Med en firesifret PIN-kode kan du vise det, og låse eller skjule enkelte kategorier.
-  - Låste kategorier krever PIN-koden.
+  - Låste kategorier krever PIN-koden. Den samme PIN-koden gjelder alle kontoer, men du låser kategorier for hver konto for seg.
 - **Om:** versjon, hvilke formater TV-en din kan spille av, og lenken til denne siden.
 
 ### Sette opp foreldrekontroll
@@ -209,7 +246,7 @@ PIN-koden kan ikke tilbakestilles i Nyvy, med vilje, siden et barn ellers kunne 
 
 ### Personvern
 
-Alt Nyvy lagrer, blir på TV-en din: kontoopplysningene (kryptert), utvalget, TV-guiden, favoritter, hvor du slapp og innstillinger. Ingenting sendes til Nyvy. *Logg ut* fjerner alt. Les mer på siden [Personvern](privacy.html).
+Alt Nyvy lagrer, blir på TV-en din: kontoopplysningene (kryptert), utvalget, TV-guiden, favoritter, hvor du slapp og innstillinger. Ingenting sendes til Nyvy. For Jellyfin lagres favoritter og hvor du slapp også på din egen server. *Logg ut* fjerner kontoen og dataene dens fra TV-en. Les mer på siden [Personvern](privacy.html).
 
 ## Vanlige spørsmål {#faq}
 
@@ -232,7 +269,16 @@ Filmens hovedlyd (ofte DTS) kan ikke spilles av på TV-en, så Nyvy spiller det 
 Ikke alle spillelister oppgir en TV-guide. Spør leverandøren om adressen til en XMLTV-guide og fyll den inn under *Innstillinger → Konto → Endre opplysninger*.
 
 ### Jeg ser ikke filmer og serier (M3U)
-Spillelister gir bare direkte-TV i Nyvy. Har du en Xtream-konto, logg inn med den for å få filmer og serier.
+Spillelister gir bare direkte-TV i Nyvy. Har du fått brukernavn og passord av leverandøren, logger du inn med dem i stedet for lenken for å få filmer og serier, hvis leverandøren har dem.
+
+### «Det finnes ingen spilleliste på den adressen»
+Adressen er feil, eller så kreves det innlogging. Har du fått brukernavn og passord, fyller du inn dem også.
+
+### «Jellyfin har logget ut denne TV-en»
+Serveren godtar ikke lenger innloggingen, for eksempel fordi enheten er fjernet på serveren. Gå til *Innstillinger → Konto → Endre opplysninger* og logg inn igjen.
+
+### Jeg når ikke Jellyfin-serveren min
+Kontroller at serveren er i gang, at TV-en er på samme nettverk eller at serveren kan nås utenfra, og at adressen stemmer, for eksempel `192.168.1.5:8096`. Serveren må ha versjon 10.9 eller nyere.
 
 ### Hvordan avslutter jeg Nyvy?
 Trykk Tilbake til sidemenyen er markert, trykk Tilbake igjen og velg *Avslutt*.
@@ -278,7 +324,9 @@ Rapporter et problem eller foreslå en forbedring på [GitHub](https://github.co
 
 ## Ordliste
 
-- **Xtream Codes:** en vanlig måte for IPTV-leverandører å levere kanaler, filmer og serier på, med en serveradresse, et brukernavn og et passord.
+- **Jellyfin:** en gratis medieserver du kjører selv, for eksempel på en datamaskin eller NAS hjemme, med dine egne filmer og serier.
+- **Quick Connect:** innlogging i Jellyfin med en kode du godkjenner i en annen app, i stedet for et passord.
+- **Xtream Codes:** en vanlig måte for IPTV-leverandører å levere kanaler, filmer og serier på, med en serveradresse, et brukernavn og et passord. I Nyvy fyller du inn dette på fanen *IPTV*.
 - **M3U:** en spilleliste: en lang liste med kanaler og adressene deres. Gir direkte-TV, men ikke filmer og serier i Nyvy.
 - **EPG / XMLTV:** TV-guidedata, altså hva som sendes når. XMLTV er filformatet.
 - **Catch-up:** å se programmer som allerede er sendt, fra leverandørens arkiv (merket ↺).

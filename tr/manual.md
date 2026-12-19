@@ -14,22 +14,47 @@ lang: tr
 
 ![Başlarken](../assets/screens/tr/login.jpg)
 
-Nyvy kendisi kanal içermez. Bir IPTV sağlayıcısında aboneliğinizin ve onlardan aldığınız bilgilerin olması gerekir.
+Nyvy, IPTV ve Jellyfin için bir medya oynatıcısıdır. Uygulamanın kendisi kanal, film veya dizi içermez. Bir IPTV sağlayıcısında aboneliğinizin, kendi Jellyfin sunucunuzun veya ikisinin birden olması gerekir.
 
 ### Oturum açma
 
-Nyvy’yi ilk kez başlattığınızda hesap türünü seçin:
+Nyvy’yi ilk kez başlattığınızda bir sekme seçin:
 
-| Hesap türü | Girdiğiniz bilgiler | Elde ettikleriniz |
+| Sekme | Girdiğiniz bilgiler | Elde ettikleriniz |
 |---|---|---|
-| **Xtream Codes** | Sunucu adresi, kullanıcı adı ve şifre | Canlı TV, TV rehberi, catch-up, filmler, diziler ve hesap durumu |
-| **M3U listesi** | Liste adresi ve gerekirse rehber adresi | Gruplarla canlı TV, TV rehberi, favoriler ve arama |
+| **IPTV** | Sağlayıcınızın verdiği adres veya bağlantı ile verildiyse kullanıcı adı ve şifre | Canlı TV ve TV rehberi. Kullanıcı adı ve şifreyle genellikle catch-up, filmler ve diziler de |
+| **Jellyfin** | Sunucunuzun adresi ile kullanıcı adı ve şifre veya Quick Connect kodu | Sunucudaki filmler ve diziler |
 
-> İçinde `get.php?username=…&password=…` bulunan bir "M3U bağlantısı" mı aldınız? Bu aslında bir Xtream hesabıdır. Nyvy bunu tanır ve Xtream olarak oturum açmayı önerir; böylece filmleri ve dizileri de alırsınız.
-
-Oturum açtıktan sonra Nyvy kataloğu (kanallar, filmler ve diziler) ve TV rehberini indirir. İlk seferde bir dakika sürebilir, sonra hızlıdır. Nyvy’yi başlattığınızda katalog ve rehber 12 saatten eskiyse otomatik olarak güncellenir; dilediğiniz zaman *Ayarlar → Hesap* bölümünden kendiniz de güncelleyebilirsiniz.
+Oturum açtıktan sonra Nyvy kataloğu ve TV rehberini indirir. İlk seferde bir dakika sürebilir, sonra hızlıdır. Nyvy’yi başlattığınızda katalog ve rehber 12 saatten eskiyse otomatik olarak güncellenir; dilediğiniz zaman *Ayarlar → Hesap* bölümünden kendiniz de güncelleyebilirsiniz.
 
 Önce etrafa bakmak mı istiyorsunuz? *Şimdilik atla*’yı seçin. Sağlayıcınızı daha sonra *Ayarlar → Hesap → Sağlayıcı ekle* bölümünden ekleyebilirsiniz.
+
+### IPTV
+
+Sağlayıcınızın size verdiği bilgileri girin. Nyvy hesabın türünü kendisi bulur:
+
+- **Adres, kullanıcı adı ve şifre:** üç alanı da doldurun.
+- **Yalnızca bir bağlantı:** bağlantıyı adres alanına yazın, kullanıcı adı ve şifreyi boş bırakın. Bağlantı zaten oturum bilgisi içeriyorsa Nyvy bunu kullanır; böylece sağlayıcıda varsa filmler ve diziler de gelir.
+
+Bağlantı sıradan bir M3U listesiyse canlı TV, TV rehberi, favoriler ve arama gelir, ancak filmler ve diziler gelmez.
+
+### Jellyfin
+
+Nyvy, kendi Jellyfin sunucunuzdaki filmleri ve dizileri gösterir; sunucu sürümü 10.9 veya üzeri olmalıdır. Televizyonun sunucuya erişebilmesi gerekir.
+
+- **Quick Connect:** *Quick Connect* seçeneğini seçin, Nyvy bir kod gösterir. Oturumunuzun açık olduğu bir Jellyfin uygulamasında kullanıcı menüsünü açın, Quick Connect’i seçin ve kodu girin. Böylece şifreyi kumandayla yazmanız gerekmez.
+- **Her yerde aynı:** favoriler, izledikleriniz ve kaldığınız yerler sunucuda saklanır ve diğer Jellyfin uygulamalarınızda da görünür.
+- **Televizyonun oynatamadığı ses ve görüntü:** kullanıcınızın izni varsa Nyvy sunucudan filmi dönüştürmesini ister.
+
+Jellyfin’deki canlı TV ve müzik Nyvy’de gösterilmez.
+
+### Birden fazla hesap
+
+Aynı anda birden fazla hesabınız olabilir, örneğin bir IPTV sağlayıcısı ve bir Jellyfin sunucusu. *Ayarlar → Hesap → Sağlayıcı ekle* bölümünden yenilerini ekleyin ve isterseniz onlara ad verin.
+
+- **Listelerde** her hesabın, kategorilerini içeren kendi başlığı vardır. Başlıkta OK’ye basmak onu kapatır veya açar.
+- **Aramada ve Favoriler bölümünde** bir içeriğin hangi hesaptan geldiğini görürsünüz.
+- **Kanal numaraları** ve kanal değiştirme, izlediğiniz hesabın içinde kalır.
 
 ## Kumanda {#remote}
 
@@ -102,7 +127,7 @@ Magic Remote da çalışır: işaretlemek için gösterin, seçmek için tıklay
 1. *TV Rehberi* açın ve ↺ işaretli bir kanal seçin.
 2. Programa gelene kadar sola basın. Sonradan izlenebilen programlar ↺ ile işaretlidir ve bilgide *Catch-up: baştan izlemek için OK* yazar.
 3. OK’ye basın. Program baştan başlar.
-4. Sol/sağ ile ileri geri sarın (her basışta tam bir dakika), OK ile duraklatın ve Geri ile çıkın.
+4. Sol/sağ ile ileri geri sarın (her basışta tam bir dakika), OK ile duraklatın ve Geri ile çıkın. LG televizyonda bir kanaldaki ilk atlama 20 saniyeye kadar sürebilir; sonrasında daha hızlıdır.
 
 ## Filmler ve diziler {#films-series}
 
@@ -110,7 +135,7 @@ Magic Remote da çalışır: işaretlemek için gösterin, seçmek için tıklay
 ![Filmler ve diziler](../assets/screens/tr/film-details.jpg)
 ![Filmler ve diziler](../assets/screens/tr/series-details.jpg)
 
-Filmler ve diziler Xtream hesaplarında bulunur.
+Filmler ve diziler Jellyfin’de ve sağlayıcının bunları sunduğu IPTV hesaplarında bulunur. M3U listesi yalnızca canlı TV verir.
 
 - **Ayrıntı sayfası** konuyu, oyuncuları, kaliteyi (örneğin 4K veya Dolby Vision) ve *Oynat*, *Devam et* ve *Favori* düğmelerini gösterir. Bir filmin birden fazla sürümü varsa düğmelerin altında seçenek olarak görünür.
 - **Diziler:** sezon ve bölüm seçin. Bir bölüm bittiğinde sonraki bölüm geri sayımdan sonra başlar.
@@ -123,6 +148,10 @@ Filmler ve diziler Xtream hesaplarında bulunur.
 ### Sürümler
 
 Sağlayıcılarda aynı film çoğu zaman birkaç sürümde bulunur, örneğin 4K, 1080p ya da farklı dil ve altyazılarla. Nyvy bunları bir araya getirir: ayrıntı sayfası onları *Sürümler* altında gösterir, oynatma sırasında ise *Ses ve altyazı* → *Sürüm* altından değiştirirsiniz.
+
+### Jellyfin dosyaları
+
+Jellyfin’deki bir filmin ayrıntı sayfasında dosyanın adı, boyutu ve sunucuda bulunduğu klasör gösterilir. Listede boyut, filmin altında yazar.
 
 ### İzlemeye devam et ve son eklenenler
 
@@ -147,9 +176,15 @@ Sağlayıcılarda aynı film çoğu zaman birkaç sürümde bulunur, örneğin 4
 - **Görüntü altyazıları** (PGS, Blu-ray’den) hazır görüntülerdir ve oldukları gibi gösterilir. Boyut ve stil onları etkilemez.
 - **Yayın altyazılarını** canlı TV’de (DVB ve teletekst) televizyon çizer. Nyvy’de yalnızca açıp kapatırsınız.
 
+### Jellyfin ile altyazı arama
+
+Jellyfin’deki filmler ve bölümler için izlerken altyazı arayabilirsiniz: *Ses ve altyazı* menüsünü açın ve *Altyazı ara* seçeneğini seçin. Nyvy, *Ayarlar → Genel* bölümünde seçtiğiniz altyazı dillerinde arar. Dosyaya en uygun olanlar başta yer alır. Sunucu seçtiğiniz altyazıyı indirip kaydeder, Nyvy de hemen gösterir.
+
+Bunun için sunucuda OpenSubtitles gibi bir altyazı eklentisi ve kullanıcınızın altyazı indirme izni olmalıdır.
+
 ### Oynatılamayan parçalar
 
-Televizyonun oynatamadığı bir parça soluk görünür ve yanında *bu cihazda oynatılamaz* yazar. En yaygın olanları DTS ve Dolby TrueHD’dir. Bir filmde yalnızca böyle bir ses varsa Nyvy başlarken bunu söyler ve film sessiz oynar: varsa başka bir sürüm seçin. *Ayarlar* → *Hakkında* televizyonunuzun hangi biçimleri oynatabildiğini gösterir.
+Televizyonun oynatamadığı bir parça soluk görünür ve yanında *bu cihazda oynatılamaz* yazar. En yaygın olanları DTS ve Dolby TrueHD’dir. Bir filmde yalnızca böyle bir ses varsa Nyvy başlarken bunu söyler ve film sessiz oynar: varsa başka bir sürüm seçin. Jellyfin’de sunucu genellikle sesi dönüştürebilir. *Ayarlar* → *Hakkında* televizyonunuzun hangi biçimleri oynatabildiğini gösterir.
 
 Bir filmin ana sesi oynatılamıyor ama başka bir parça oynatılabiliyorsa, Nyvy o parçayı oynatır ve bir bildirim hangisi olduğunu söyler. Yorum parçaları yalnızca başka hiçbir şey oynatılamadığında seçilir; yine de bunları kendiniz seçebilirsiniz.
 
@@ -185,14 +220,16 @@ Bir filmin ana sesi oynatılamıyor ama başka bir parça oynatılabiliyorsa, Ny
 ![Ayarlar](../assets/screens/tr/about.jpg)
 
 - **Hesap:**
-  - Bilgilerinizi, kataloğun ne zaman güncellendiğini ve *Kataloğu güncelle* düğmesini gösterir.
-  - **Bilgileri düzenle:** yeni sunucu adresi, yeni şifre veya yeni liste. Aynı hesap olduğu sürece favoriler ve kaldığınız yerler korunur.
-  - **Oturumu kapat** hesabı ve verilerini televizyondan siler.
+  - Solda hesaplarınız, sağda vurguladığınız hesabın bilgileri, kataloğun ne zaman güncellendiği ve *Kataloğu güncelle* düğmesi bulunur.
+  - **Sağlayıcı ekle:** başka bir IPTV hesabı veya Jellyfin sunucusu.
+  - **Yukarı taşı** ve **Aşağı taşı** hesapların gösterilme sırasını değiştirir.
+  - **Bilgileri düzenle:** yeni sunucu adresi, yeni şifre, yeni ad veya yeni liste. Aynı hesap olduğu sürece favoriler ve kaldığınız yerler korunur.
+  - **Oturumu kapat** vurgulanan hesabı ve saklanan verilerini televizyondan siler. Diğer hesaplarınız etkilenmez ve Jellyfin sunucunuzdakiler orada kalır.
 - **Genel:** dil, saat biçimi, ses ve altyazı.
 - **Ebeveyn denetimi:**
   - Yetişkin içerik baştan gizlidir.
   - Dört haneli bir PIN ile gösterebilir, tek tek kategorileri kilitleyebilir veya gizleyebilirsiniz.
-  - Kilitli kategoriler PIN ister.
+  - Kilitli kategoriler PIN ister. Aynı PIN tüm hesaplar için geçerlidir, ancak kategorileri her hesap için ayrı ayrı kilitlersiniz.
 - **Hakkında:** sürüm, televizyonunuzun oynatabildiği biçimler ve bu sayfanın bağlantısı.
 
 ### Ebeveyn denetimini ayarlama
@@ -209,7 +246,7 @@ PIN, Nyvy’de bilerek sıfırlanamaz; aksi halde bir çocuk onu aşabilirdi. *O
 
 ### Gizlilik
 
-Nyvy’nin kaydettiği her şey televizyonunuzda kalır: hesap bilgileriniz (şifreli), katalog, TV rehberi, favoriler, kaldığınız yerler ve ayarlar. Nyvy’ye hiçbir şey gönderilmez. *Oturumu kapat* hepsini siler. Ayrıntılar [Gizlilik](privacy.html) sayfasında.
+Nyvy’nin kaydettiği her şey televizyonunuzda kalır: hesap bilgileriniz (şifreli), katalog, TV rehberi, favoriler, kaldığınız yerler ve ayarlar. Nyvy’ye hiçbir şey gönderilmez. Jellyfin’de favoriler ve kaldığınız yerler kendi sunucunuzda da saklanır. *Oturumu kapat* hesabı ve verilerini televizyondan siler. Ayrıntılar [Gizlilik](privacy.html) sayfasında.
 
 ## Sık sorulan sorular {#faq}
 
@@ -232,7 +269,16 @@ Filmin ana sesi (genellikle DTS) televizyonda oynatılamıyor, bu yüzden Nyvy o
 Her liste bir TV rehberi belirtmez. Sağlayıcınızdan bir XMLTV rehberinin adresini isteyin ve *Ayarlar → Hesap → Bilgileri düzenle* bölümüne girin.
 
 ### Filmleri ve dizileri göremiyorum (M3U)
-Nyvy’de listeler yalnızca canlı TV verir. Xtream hesabınız varsa filmler ve diziler için onunla oturum açın.
+Nyvy’de listeler yalnızca canlı TV verir. Sağlayıcınız size kullanıcı adı ve şifre verdiyse, sağlayıcıda varsa filmler ve diziler için bağlantı yerine bunlarla oturum açın.
+
+### "Bu adreste bir liste yok"
+Adres yanlış veya oturum açmak gerekiyor. Size kullanıcı adı ve şifre verildiyse onları da girin.
+
+### "Jellyfin bu TV’nin oturumunu kapattı"
+Sunucu artık oturumu kabul etmiyor, örneğin cihaz sunucudan kaldırıldığı için. *Ayarlar → Hesap → Bilgileri düzenle* bölümüne gidip yeniden oturum açın.
+
+### Jellyfin sunucuma ulaşamıyorum
+Sunucunun çalıştığını, televizyonun aynı ağda olduğunu veya sunucuya dışarıdan erişilebildiğini ve adresin doğru olduğunu kontrol edin, örneğin `192.168.1.5:8096`. Sunucu sürümü 10.9 veya üzeri olmalıdır.
 
 ### Nyvy’den nasıl çıkarım?
 Yan menü seçili olana kadar Geri tuşuna basın, tekrar Geri’ye basın ve *Çık*’ı seçin.
@@ -278,7 +324,9 @@ Bir sorunu bildirin veya bir iyileştirme önerin: [GitHub](https://github.com/n
 
 ## Sözlük
 
-- **Xtream Codes:** IPTV sağlayıcılarının kanal, film ve dizileri bir sunucu adresi, kullanıcı adı ve parolayla sunmasının yaygın bir yolu.
+- **Jellyfin:** evdeki bir bilgisayarda veya NAS’ta kendi çalıştırdığınız, kendi film ve dizilerinizi içeren ücretsiz bir medya sunucusu.
+- **Quick Connect:** Jellyfin’de şifre yerine başka bir uygulamada onayladığınız bir kodla oturum açma.
+- **Xtream Codes:** IPTV sağlayıcılarının kanal, film ve dizileri bir sunucu adresi, kullanıcı adı ve parolayla sunmasının yaygın bir yolu. Nyvy’de bunları *IPTV* sekmesine girersiniz.
 - **M3U:** bir oynatma listesi: kanallar ve adreslerinden oluşan uzun bir liste. Canlı TV sağlar, ancak Nyvy’de film ve dizi sağlamaz.
 - **EPG / XMLTV:** TV rehberi verileri, yani ne zaman ne yayınlandığı. XMLTV dosya biçimidir.
 - **Catch-up:** sağlayıcının arşivinden daha önce yayınlanmış programları izlemek (↺ ile işaretli).

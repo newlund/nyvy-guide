@@ -14,22 +14,47 @@ lang: de
 
 ![Erste Schritte](../assets/screens/de/login.jpg)
 
-Nyvy enthält selbst keine Sender. Du brauchst ein Abonnement bei einem IPTV-Anbieter und die Zugangsdaten, die du von ihm bekommen hast.
+Nyvy ist ein Mediaplayer für IPTV und Jellyfin. Die App enthält selbst keine Sender, Filme oder Serien. Du brauchst ein Abonnement bei einem IPTV-Anbieter, einen eigenen Jellyfin-Server oder beides.
 
 ### Anmelden
 
-Beim ersten Start wählst du den Kontotyp:
+Beim ersten Start wählst du einen Tab:
 
-| Kontotyp | Das gibst du ein | Das bekommst du |
+| Tab | Das gibst du ein | Das bekommst du |
 |---|---|---|
-| **Xtream Codes** | Server-Adresse, Benutzername und Passwort | Live-TV, TV-Programm, Catch-up, Filme, Serien und Kontostatus |
-| **M3U-Playlist** | Adresse der Playlist und bei Bedarf die Adresse des TV-Programms | Live-TV mit Gruppen, TV-Programm, Favoriten und Suche |
+| **IPTV** | Die Adresse oder den Link von deinem Anbieter sowie Benutzername und Passwort, falls du sie bekommen hast | Live-TV und TV-Programm. Mit Benutzername und Passwort meist auch Catch-up, Filme und Serien |
+| **Jellyfin** | Die Adresse deines Servers sowie Benutzername und Passwort oder einen Code mit Quick Connect | Filme und Serien vom Server |
 
-> Du hast einen „M3U-Link“ mit `get.php?username=…&password=…` bekommen? Dann ist es eigentlich ein Xtream-Konto. Nyvy erkennt das und bietet an, dich stattdessen als Xtream anzumelden – dann bekommst du auch Filme und Serien.
-
-Nach der Anmeldung lädt Nyvy das Angebot (Sender, Filme und Serien) und das TV-Programm. Beim ersten Mal kann das eine Minute dauern, danach geht es schnell. Beim Start von Nyvy werden Angebot und TV-Programm automatisch aktualisiert, wenn sie älter als 12 Stunden sind. Du kannst sie jederzeit selbst unter *Einstellungen → Konto* aktualisieren.
+Nach der Anmeldung lädt Nyvy das Angebot und das TV-Programm. Beim ersten Mal kann das eine Minute dauern, danach geht es schnell. Beim Start von Nyvy werden Angebot und TV-Programm automatisch aktualisiert, wenn sie älter als 12 Stunden sind. Du kannst sie jederzeit selbst unter *Einstellungen → Konto* aktualisieren.
 
 Möchtest du dich erst umsehen? Wähle *Überspringen*. Deinen Anbieter kannst du später unter *Einstellungen → Konto → Anbieter hinzufügen* eintragen.
+
+### IPTV
+
+Gib ein, was du von deinem Anbieter bekommen hast. Nyvy findet selbst heraus, um welche Art von Konto es sich handelt:
+
+- **Adresse, Benutzername und Passwort:** Fülle alle drei Felder aus.
+- **Nur ein Link:** Gib den Link in das Adressfeld ein und lass Benutzername und Passwort leer. Enthält der Link schon Anmeldedaten, nutzt Nyvy sie, sodass du Filme und Serien bekommst, wenn der Anbieter sie hat.
+
+Ist der Link eine gewöhnliche M3U-Playlist, bekommst du Live-TV, TV-Programm, Favoriten und Suche, aber keine Filme und Serien.
+
+### Jellyfin
+
+Nyvy zeigt Filme und Serien von deinem eigenen Jellyfin-Server, Version 10.9 oder neuer. Der Fernseher muss den Server erreichen können.
+
+- **Quick Connect:** Wähle *Quick Connect*, dann zeigt Nyvy einen Code. Öffne das Benutzermenü in einer Jellyfin-App, in der du schon angemeldet bist, wähle Quick Connect und gib den Code ein. So musst du das Passwort nicht mit der Fernbedienung eintippen.
+- **Überall gleich:** Favoriten, was du gesehen hast und wo du aufgehört hast, werden auf dem Server gespeichert und sind auch in deinen anderen Jellyfin-Apps da.
+- **Ton und Bild, die der Fernseher nicht abspielen kann:** Nyvy bittet den Server, den Film umzuwandeln, wenn dein Benutzer das darf.
+
+Live-TV und Musik von Jellyfin werden in Nyvy nicht angezeigt.
+
+### Mehrere Konten
+
+Du kannst mehrere Konten gleichzeitig haben, zum Beispiel einen IPTV-Anbieter und einen Jellyfin-Server. Weitere fügst du unter *Einstellungen → Konto → Anbieter hinzufügen* hinzu. Gib ihnen am besten einen Namen.
+
+- **In den Listen** hat jedes Konto eine eigene Überschrift mit seinen Kategorien. OK auf der Überschrift klappt sie zu oder auf.
+- **In der Suche und unter Favoriten** siehst du, aus welchem Konto ein Titel stammt.
+- **Sendernummern** und Umschalten bleiben innerhalb des Kontos, das du gerade ansiehst.
 
 ## Fernbedienung {#remote}
 
@@ -102,7 +127,7 @@ Die Magic Remote funktioniert auch: zeigen zum Markieren, klicken zum Auswählen
 1. *TV-Programm* öffnen und einen Sender mit ↺ wählen.
 2. Links drücken, bis du bei der Sendung bist. Sendungen, die du nachträglich ansehen kannst, sind mit ↺ markiert, und die Info zeigt *Catch-up: OK zum Ansehen von Anfang an*.
 3. OK drücken. Die Sendung beginnt von vorn.
-4. Mit links/rechts spulen (eine ganze Minute pro Druck), mit OK pausieren und mit Zurück beenden.
+4. Mit links/rechts spulen (eine ganze Minute pro Druck), mit OK pausieren und mit Zurück beenden. Auf einem LG-Fernseher kann der erste Sprung auf einem Sender bis zu 20 Sekunden dauern; danach geht es schneller.
 
 ## Filme und Serien {#films-series}
 
@@ -110,7 +135,7 @@ Die Magic Remote funktioniert auch: zeigen zum Markieren, klicken zum Auswählen
 ![Filme und Serien](../assets/screens/de/film-details.jpg)
 ![Filme und Serien](../assets/screens/de/series-details.jpg)
 
-Filme und Serien gibt es bei Xtream-Konten.
+Filme und Serien gibt es bei Jellyfin und bei IPTV-Konten, deren Anbieter sie bereitstellt. Eine M3U-Playlist liefert nur Live-TV.
 
 - **Die Detailseite** zeigt Handlung, Besetzung, Qualität (zum Beispiel 4K oder Dolby Vision) und die Tasten *Abspielen*, *Fortsetzen* und *Favorit*. Gibt es einen Film in mehreren Versionen, werden sie unter den Tasten zur Auswahl angezeigt.
 - **Serien:** Staffel und Folge wählen. Wenn eine Folge endet, startet die nächste nach einem Countdown.
@@ -123,6 +148,10 @@ Filme und Serien gibt es bei Xtream-Konten.
 ### Versionen
 
 Anbieter haben denselben Film oft in mehreren Versionen, zum Beispiel 4K, 1080p oder mit anderen Sprachen und Untertiteln. Nyvy fasst sie zusammen: Die Detailseite zeigt sie unter *Versionen*, und während der Film läuft, wechselst du unter *Ton und Untertitel* → *Version*.
+
+### Dateien von Jellyfin
+
+Die Detailseite eines Films von Jellyfin zeigt Name und Größe der Datei und den Ordner, in dem sie auf dem Server liegt. In der Liste steht die Größe unter dem Film.
 
 ### Weiterschauen und zuletzt hinzugefügt
 
@@ -147,9 +176,15 @@ Am Anfang von *Filme* und *Serien* stehen deine Favoriten, *Weiterschauen* (was 
 - **Bilduntertitel** (PGS, von Blu-ray) sind fertige Bilder und werden unverändert gezeigt. Größe und Stil wirken sich nicht auf sie aus.
 - **Untertitel der Sendung** im Live-TV (DVB und Videotext) zeichnet der Fernseher. In Nyvy schaltest du sie nur ein oder aus.
 
+### Untertitel mit Jellyfin suchen
+
+Zu Filmen und Folgen von Jellyfin kannst du während des Ansehens Untertitel suchen: Öffne *Ton und Untertitel* und wähle *Untertitel suchen*. Nyvy sucht in den Untertitelsprachen, die du unter *Einstellungen → Allgemein* gewählt hast. Die am besten zur Datei passenden stehen zuerst. Der Server lädt den gewählten Untertitel herunter und speichert ihn, und Nyvy zeigt ihn sofort an.
+
+Dafür braucht der Server ein Plugin für Untertitel, zum Beispiel OpenSubtitles, und dein Benutzer muss Untertitel herunterladen dürfen.
+
 ### Spuren, die nicht abgespielt werden können
 
-Eine Spur, die der Fernseher nicht abspielen kann, ist ausgegraut und mit *auf diesem Gerät nicht abspielbar* gekennzeichnet. Am häufigsten sind das DTS und Dolby TrueHD. Hat ein Film nur solchen Ton, sagt Nyvy das beim Start, und der Film läuft ohne Ton: Wähle eine andere Version, falls vorhanden. Unter *Einstellungen* → *Info* siehst du, welche Formate dein Fernseher abspielen kann.
+Eine Spur, die der Fernseher nicht abspielen kann, ist ausgegraut und mit *auf diesem Gerät nicht abspielbar* gekennzeichnet. Am häufigsten sind das DTS und Dolby TrueHD. Hat ein Film nur solchen Ton, sagt Nyvy das beim Start, und der Film läuft ohne Ton: Wähle eine andere Version, falls vorhanden. Bei Jellyfin kann der Server den Ton stattdessen oft umwandeln. Unter *Einstellungen* → *Info* siehst du, welche Formate dein Fernseher abspielen kann.
 
 Kann der Hauptton eines Films nicht abgespielt werden, eine andere Spur aber schon, spielt Nyvy diese ab, und ein Hinweis nennt sie. Kommentarspuren werden nur gewählt, wenn sonst nichts abspielbar ist; du kannst sie trotzdem selbst wählen.
 
@@ -185,14 +220,16 @@ Unter *Einstellungen* → *Allgemein* wählst du *Untertitelgröße* (Klein, Mit
 ![Einstellungen](../assets/screens/de/about.jpg)
 
 - **Konto:**
-  - Zeigt deine Daten, wann das Angebot aktualisiert wurde, und die Taste *Angebot aktualisieren*.
-  - **Daten ändern:** neue Server-Adresse, neues Passwort oder neue Playlist. Favoriten und Wiedergabepositionen bleiben, solange es dasselbe Konto ist.
-  - **Abmelden** entfernt das Konto und seine Daten vom Fernseher.
+  - Links stehen deine Konten, rechts die Daten des markierten Kontos, wann das Angebot aktualisiert wurde, und die Taste *Angebot aktualisieren*.
+  - **Anbieter hinzufügen:** ein weiteres IPTV-Konto oder einen Jellyfin-Server.
+  - **Nach oben** und **Nach unten** ändern die Reihenfolge, in der die Konten angezeigt werden.
+  - **Daten ändern:** neue Server-Adresse, neues Passwort, neuer Name oder neue Playlist. Favoriten und Wiedergabepositionen bleiben, solange es dasselbe Konto ist.
+  - **Abmelden** entfernt das markierte Konto und seine gespeicherten Daten vom Fernseher. Deine anderen Konten sind nicht betroffen, und was auf deinem Jellyfin-Server liegt, bleibt dort.
 - **Allgemein:** Sprache, Zeitformat, Ton und Untertitel.
 - **Jugendschutz:**
   - Inhalte für Erwachsene sind von Anfang an ausgeblendet.
   - Mit einer vierstelligen PIN kannst du sie anzeigen und einzelne Kategorien sperren oder ausblenden.
-  - Gesperrte Kategorien brauchen die PIN.
+  - Gesperrte Kategorien brauchen die PIN. Dieselbe PIN gilt für alle Konten, aber Kategorien sperrst du für jedes Konto einzeln.
 - **Info:** Version, welche Formate dein Fernseher abspielen kann, und der Link zu dieser Seite.
 
 ### Kindersicherung einrichten
@@ -209,7 +246,7 @@ Die PIN lässt sich in Nyvy nicht zurücksetzen, mit Absicht, denn sonst könnte
 
 ### Datenschutz
 
-Alles, was Nyvy speichert, bleibt auf deinem Fernseher: deine Kontodaten (verschlüsselt), das Angebot, das TV-Programm, Favoriten, Fortsetzungspunkte und Einstellungen. Nichts wird an Nyvy gesendet. *Abmelden* entfernt alles. Mehr auf der Seite [Datenschutz](privacy.html).
+Alles, was Nyvy speichert, bleibt auf deinem Fernseher: deine Kontodaten (verschlüsselt), das Angebot, das TV-Programm, Favoriten, Fortsetzungspunkte und Einstellungen. Nichts wird an Nyvy gesendet. Bei Jellyfin werden Favoriten und Fortsetzungspunkte auch auf deinem eigenen Server gespeichert. *Abmelden* entfernt das Konto und seine Daten vom Fernseher. Mehr auf der Seite [Datenschutz](privacy.html).
 
 ## Häufige Fragen {#faq}
 
@@ -232,7 +269,16 @@ Der Hauptton des Films (oft DTS) kann auf dem Fernseher nicht abgespielt werden,
 Nicht jede Playlist gibt ein TV-Programm an. Frag deinen Anbieter nach der Adresse eines XMLTV-Programms und trage sie unter *Einstellungen → Konto → Daten ändern* ein.
 
 ### Ich sehe keine Filme und Serien (M3U)
-Playlists liefern in Nyvy nur Live-TV. Wenn du ein Xtream-Konto hast, melde dich damit an, um Filme und Serien zu bekommen.
+Playlists liefern in Nyvy nur Live-TV. Wenn du von deinem Anbieter Benutzername und Passwort bekommen hast, melde dich damit statt mit dem Link an, um Filme und Serien zu bekommen, falls der Anbieter sie hat.
+
+### „Unter dieser Adresse gibt es keine Playlist“
+Die Adresse stimmt nicht, oder es ist eine Anmeldung nötig. Wenn du Benutzername und Passwort bekommen hast, gib sie auch ein.
+
+### „Jellyfin hat diesen Fernseher abgemeldet“
+Der Server akzeptiert die Anmeldung nicht mehr, zum Beispiel weil das Gerät auf dem Server entfernt wurde. Gehe zu *Einstellungen → Konto → Daten ändern* und melde dich neu an.
+
+### Ich erreiche meinen Jellyfin-Server nicht
+Prüfe, ob der Server läuft, ob der Fernseher im selben Netzwerk ist oder der Server von außen erreichbar ist und ob die Adresse stimmt, zum Beispiel `192.168.1.5:8096`. Der Server braucht Version 10.9 oder neuer.
 
 ### Wie beende ich Nyvy?
 Drücke Zurück, bis das Seitenmenü markiert ist, drücke noch einmal Zurück und wähle *Beenden*.
@@ -278,7 +324,9 @@ Melde ein Problem oder schlage eine Verbesserung auf [GitHub](https://github.com
 
 ## Glossar
 
-- **Xtream Codes:** eine verbreitete Art, wie IPTV-Anbieter Sender, Filme und Serien liefern, mit Serveradresse, Benutzername und Passwort.
+- **Jellyfin:** ein kostenloser Medienserver, den du selbst betreibst, zum Beispiel auf einem Computer oder NAS zu Hause, mit deinen eigenen Filmen und Serien.
+- **Quick Connect:** Anmeldung bei Jellyfin mit einem Code, den du in einer anderen App bestätigst, statt mit einem Passwort.
+- **Xtream Codes:** eine verbreitete Art, wie IPTV-Anbieter Sender, Filme und Serien liefern, mit Serveradresse, Benutzername und Passwort. In Nyvy gibst du das im Tab *IPTV* ein.
 - **M3U:** eine Playlist: eine lange Liste von Sendern und ihren Adressen. Liefert Live-TV, in Nyvy aber keine Filme und Serien.
 - **EPG / XMLTV:** TV-Programmdaten, also was wann läuft. XMLTV ist das Dateiformat.
 - **Catch-up:** bereits gesendete Sendungen aus dem Archiv des Anbieters ansehen (mit ↺ markiert).

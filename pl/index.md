@@ -6,7 +6,7 @@ lang: pl
 
 # Pomoc Nyvy
 
-<p class="lead">Nyvy to odtwarzacz IPTV dla telewizorów LG z systemem webOS oraz dla Android TV / Google TV. Logujesz się kontem Xtream Codes lub listą M3U od swojego dostawcy.</p>
+<p class="lead">Nyvy to odtwarzacz multimediów dla IPTV i Jellyfin, dla telewizorów LG z systemem webOS oraz dla Android TV / Google TV. Oglądaj TV na żywo, filmy i seriale od swojego dostawcy IPTV lub z własnego serwera Jellyfin.</p>
 
 <div class="cards">
   <a class="card" href="install.html"><strong>Instalacja</strong><span>Pobierz Nyvy i zainstaluj na telewizorze</span></a>

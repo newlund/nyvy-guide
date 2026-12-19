@@ -14,22 +14,47 @@ lang: nl
 
 ![Aan de slag](../assets/screens/nl/login.jpg)
 
-Nyvy bevat zelf geen zenders. Je hebt een abonnement bij een IPTV-aanbieder nodig en de gegevens die je van hen hebt gekregen.
+Nyvy is een mediaspeler voor IPTV en Jellyfin. De app bevat zelf geen zenders, films of series. Je hebt een abonnement bij een IPTV-aanbieder nodig, een eigen Jellyfin-server, of allebei.
 
 ### Inloggen
 
-De eerste keer dat je Nyvy start, kies je het type account:
+De eerste keer dat je Nyvy start, kies je een tabblad:
 
-| Type account | Wat je invult | Wat je krijgt |
+| Tabblad | Wat je invult | Wat je krijgt |
 |---|---|---|
-| **Xtream Codes** | Serveradres, gebruikersnaam en wachtwoord | Live tv, tv-gids, terugkijken, films, series en accountstatus |
-| **M3U-afspeellijst** | Het adres van de afspeellijst en zo nodig het adres van de tv-gids | Live tv met groepen, tv-gids, favorieten en zoeken |
+| **IPTV** | Het adres of de link van je aanbieder, en de gebruikersnaam en het wachtwoord als je die hebt gekregen | Live tv en tv-gids. Met gebruikersnaam en wachtwoord meestal ook terugkijken, films en series |
+| **Jellyfin** | Het adres van je server, en een gebruikersnaam en wachtwoord of een code met Quick Connect | Films en series van de server |
 
-> Heb je een "M3U-link" met `get.php?username=…&password=…` gekregen? Dan is het eigenlijk een Xtream-account. Nyvy herkent dat en biedt aan om als Xtream in te loggen, zodat je ook films en series krijgt.
-
-Na het inloggen haalt Nyvy het aanbod (zenders, films en series) en de tv-gids op. De eerste keer kan dat een minuut duren, daarna gaat het snel. Bij het starten van Nyvy worden het aanbod en de gids automatisch bijgewerkt als ze ouder zijn dan 12 uur, en je kunt ze altijd zelf bijwerken via *Instellingen → Account*.
+Na het inloggen haalt Nyvy het aanbod en de tv-gids op. De eerste keer kan dat een minuut duren, daarna gaat het snel. Bij het starten van Nyvy worden het aanbod en de gids automatisch bijgewerkt als ze ouder zijn dan 12 uur, en je kunt ze altijd zelf bijwerken via *Instellingen → Account*.
 
 Wil je eerst rondkijken? Kies *Nu overslaan*. Je kunt je aanbieder later toevoegen via *Instellingen → Account → Aanbieder toevoegen*.
+
+### IPTV
+
+Vul in wat je van je aanbieder hebt gekregen. Nyvy zoekt zelf uit wat voor account het is:
+
+- **Adres, gebruikersnaam en wachtwoord:** vul alle drie de velden in.
+- **Alleen een link:** vul de link in het adresveld in en laat gebruikersnaam en wachtwoord leeg. Bevat de link al inloggegevens, dan gebruikt Nyvy die, zodat je films en series krijgt als de aanbieder ze heeft.
+
+Is de link een gewone M3U-afspeellijst, dan krijg je live tv, tv-gids, favorieten en zoeken, maar geen films en series.
+
+### Jellyfin
+
+Nyvy toont films en series van je eigen Jellyfin-server, versie 10.9 of nieuwer. De tv moet de server kunnen bereiken.
+
+- **Quick Connect:** kies *Quick Connect* en Nyvy toont een code. Open het gebruikersmenu in een Jellyfin-app waar je al bent ingelogd, kies Quick Connect en voer de code in. Zo hoef je het wachtwoord niet met de afstandsbediening te typen.
+- **Overal hetzelfde:** favorieten, wat je hebt gezien en waar je was gebleven worden op de server bewaard en gaan mee naar je andere Jellyfin-apps.
+- **Geluid en beeld die de tv niet kan afspelen:** dan vraagt Nyvy de server om de film om te zetten, als jouw gebruiker dat mag.
+
+Live tv en muziek van Jellyfin worden niet getoond in Nyvy.
+
+### Meerdere accounts
+
+Je kunt meerdere accounts tegelijk hebben, bijvoorbeeld een IPTV-aanbieder en een Jellyfin-server. Voeg er meer toe onder *Instellingen → Account → Aanbieder toevoegen* en geef ze eventueel een naam.
+
+- **In de lijsten** heeft elk account een eigen kop met zijn categorieën. OK op de kop klapt die in of uit.
+- **Bij het zoeken en onder Favorieten** zie je van welk account een titel komt.
+- **Zendernummers** en zappen blijven binnen het account dat je bekijkt.
 
 ## De afstandsbediening {#remote}
 
@@ -102,7 +127,7 @@ De Magic Remote werkt ook: wijs aan om te markeren, klik om te kiezen en scrol m
 1. Open *Tv-gids* en kies een zender met ↺.
 2. Druk op links tot je bij het programma bent. Programma’s die je kunt terugkijken, zijn gemarkeerd met ↺, en de info zegt *Terugkijken: OK om vanaf het begin te kijken*.
 3. Druk op OK. Het programma begint vanaf het begin.
-4. Spoel met links/rechts (een hele minuut per druk), pauzeer met OK en sluit af met Terug.
+4. Spoel met links/rechts (een hele minuut per druk), pauzeer met OK en sluit af met Terug. Op een LG-tv kan de eerste sprong op een zender tot 20 seconden duren; daarna gaat het sneller.
 
 ## Films en series {#films-series}
 
@@ -110,7 +135,7 @@ De Magic Remote werkt ook: wijs aan om te markeren, klik om te kiezen en scrol m
 ![Films en series](../assets/screens/nl/film-details.jpg)
 ![Films en series](../assets/screens/nl/series-details.jpg)
 
-Films en series zijn beschikbaar voor Xtream-accounts.
+Films en series zijn beschikbaar voor Jellyfin, en voor IPTV-accounts waarvan de aanbieder ze aanbiedt. Een M3U-afspeellijst geeft alleen live tv.
 
 - **De detailpagina** toont de inhoud, de cast, de kwaliteit (bijvoorbeeld 4K of Dolby Vision) en de knoppen *Afspelen*, *Verder* en *Favoriet*. Bestaat een film in meerdere versies, dan staan die als keuze onder de knoppen.
 - **Series:** kies seizoen en aflevering. Als een aflevering afloopt, start de volgende na een aftelling.
@@ -123,6 +148,10 @@ Films en series zijn beschikbaar voor Xtream-accounts.
 ### Versies
 
 Aanbieders hebben dezelfde film vaak in meerdere versies, bijvoorbeeld 4K, 1080p of met andere talen en ondertitels. Nyvy groepeert ze: de detailpagina toont ze onder *Versies*, en tijdens het afspelen wissel je onder *Audio en ondertiteling* → *Versie*.
+
+### Bestanden van Jellyfin
+
+De detailpagina van een film van Jellyfin toont de naam en grootte van het bestand en de map waarin het op de server staat. In de lijst staat de grootte onder de film.
 
 ### Verder kijken en recent toegevoegd
 
@@ -147,9 +176,15 @@ Bovenaan *Films* en *Series* staan je favorieten, *Verder kijken* (wat je bent b
 - **Beeldondertitels** (PGS, van Blu-ray) zijn kant-en-klare afbeeldingen en worden getoond zoals ze zijn. Grootte en stijl hebben er geen invloed op.
 - **Ondertitels van de uitzending** bij live tv (DVB en teletekst) tekent de tv. In Nyvy zet je ze alleen aan of uit.
 
+### Ondertiteling zoeken met Jellyfin
+
+Bij films en afleveringen van Jellyfin kun je tijdens het kijken ondertiteling zoeken: open *Audio en ondertiteling* en kies *Ondertiteling zoeken*. Nyvy zoekt in de ondertitelingstalen die je onder *Instellingen → Algemeen* hebt gekozen. Wat het best bij het bestand past, staat bovenaan. De server haalt de gekozen ondertiteling op en bewaart die, en Nyvy toont die meteen.
+
+Daarvoor is een ondertitelingsplug-in op de server nodig, bijvoorbeeld OpenSubtitles, en jouw gebruiker moet ondertiteling mogen downloaden.
+
 ### Sporen die niet kunnen worden afgespeeld
 
-Een spoor dat de tv niet kan afspelen, is grijs met de tekst *niet af te spelen op dit apparaat*. Het vaakst zijn dat DTS en Dolby TrueHD. Heeft een film alleen zulk geluid, dan meldt Nyvy dat bij het starten, en speelt de film zonder geluid: kies een andere versie als die er is. *Instellingen* → *Over* toont welke formaten je tv kan afspelen.
+Een spoor dat de tv niet kan afspelen, is grijs met de tekst *niet af te spelen op dit apparaat*. Het vaakst zijn dat DTS en Dolby TrueHD. Heeft een film alleen zulk geluid, dan meldt Nyvy dat bij het starten, en speelt de film zonder geluid: kies een andere versie als die er is. Bij Jellyfin kan de server het geluid vaak omzetten. *Instellingen* → *Over* toont welke formaten je tv kan afspelen.
 
 Kan het hoofdgeluid van een film niet worden afgespeeld maar een ander spoor wel, dan speelt Nyvy dat spoor af en noemt een melding welk het is. Commentaarsporen worden alleen gekozen als niets anders kan worden afgespeeld; je kunt ze nog steeds zelf kiezen.
 
@@ -185,14 +220,16 @@ Onder *Instellingen* → *Algemeen* kies je *Grootte ondertiteling* (Klein, Gemi
 ![Instellingen](../assets/screens/nl/about.jpg)
 
 - **Account:**
-  - Toont je gegevens, wanneer het aanbod is bijgewerkt en de knop *Aanbod bijwerken*.
-  - **Gegevens wijzigen:** nieuw serveradres, nieuw wachtwoord of nieuwe afspeellijst. Favorieten en hervatpunten blijven bewaard zolang het hetzelfde account is.
-  - **Uitloggen** verwijdert het account en de gegevens ervan van de tv.
+  - Links staan je accounts, rechts de gegevens van het gemarkeerde account, wanneer het aanbod is bijgewerkt en de knop *Aanbod bijwerken*.
+  - **Aanbieder toevoegen:** nog een IPTV-account of een Jellyfin-server.
+  - **Omhoog** en **Omlaag** veranderen de volgorde waarin de accounts worden getoond.
+  - **Gegevens wijzigen:** nieuw serveradres, nieuw wachtwoord, nieuwe naam of nieuwe afspeellijst. Favorieten en hervatpunten blijven bewaard zolang het hetzelfde account is.
+  - **Uitloggen** verwijdert het gemarkeerde account en de opgeslagen gegevens ervan van de tv. Je andere accounts blijven ongemoeid, en wat op je Jellyfin-server staat, blijft daar.
 - **Algemeen:** taal, tijdnotatie, audio en ondertiteling.
 - **Ouderlijk toezicht:**
   - Inhoud voor volwassenen is vanaf het begin verborgen.
   - Met een pincode van vier cijfers kun je die tonen en afzonderlijke categorieën vergrendelen of verbergen.
-  - Vergrendelde categorieën vragen om de pincode.
+  - Vergrendelde categorieën vragen om de pincode. Dezelfde pincode geldt voor alle accounts, maar je vergrendelt categorieën per account.
 - **Over:** versie, welke formaten je tv kan afspelen en de link naar deze pagina.
 
 ### Ouderlijk toezicht instellen
@@ -209,7 +246,7 @@ De pincode kan in Nyvy niet worden hersteld, met opzet, want anders kon een kind
 
 ### Privacy
 
-Alles wat Nyvy bewaart, blijft op je tv: je accountgegevens (versleuteld), het aanbod, de tv-gids, favorieten, waar je was gebleven en instellingen. Er wordt niets naar Nyvy gestuurd. *Uitloggen* verwijdert alles. Meer op de pagina [Privacy](privacy.html).
+Alles wat Nyvy bewaart, blijft op je tv: je accountgegevens (versleuteld), het aanbod, de tv-gids, favorieten, waar je was gebleven en instellingen. Er wordt niets naar Nyvy gestuurd. Voor Jellyfin worden favorieten en waar je was gebleven ook op je eigen server bewaard. *Uitloggen* verwijdert het account en de gegevens ervan van de tv. Meer op de pagina [Privacy](privacy.html).
 
 ## Veelgestelde vragen {#faq}
 
@@ -232,7 +269,16 @@ Het hoofdgeluid van de film (vaak DTS) kan niet worden afgespeeld op de tv, dus 
 Niet elke afspeellijst noemt een tv-gids. Vraag je aanbieder om het adres van een XMLTV-gids en vul het in via *Instellingen → Account → Gegevens wijzigen*.
 
 ### Ik zie geen films en series (M3U)
-Afspeellijsten geven in Nyvy alleen live tv. Heb je een Xtream-account, log daar dan mee in om films en series te krijgen.
+Afspeellijsten geven in Nyvy alleen live tv. Heb je van je aanbieder een gebruikersnaam en wachtwoord gekregen, log daar dan mee in in plaats van met de link om films en series te krijgen, als de aanbieder ze heeft.
+
+### "Op dat adres staat geen afspeellijst"
+Het adres klopt niet, of er is een login nodig. Heb je een gebruikersnaam en wachtwoord gekregen, vul die dan ook in.
+
+### "Jellyfin heeft deze tv uitgelogd"
+De server accepteert de login niet meer, bijvoorbeeld omdat het apparaat op de server is verwijderd. Ga naar *Instellingen → Account → Gegevens wijzigen* en log opnieuw in.
+
+### Ik kan mijn Jellyfin-server niet bereiken
+Controleer of de server aanstaat, of de tv op hetzelfde netwerk zit of de server van buitenaf bereikbaar is, en of het adres klopt, bijvoorbeeld `192.168.1.5:8096`. De server moet versie 10.9 of nieuwer hebben.
 
 ### Hoe sluit ik Nyvy af?
 Druk op Terug tot het zijmenu gemarkeerd is, druk nog een keer op Terug en kies *Afsluiten*.
@@ -278,7 +324,9 @@ Meld een probleem of stel een verbetering voor op [GitHub](https://github.com/ne
 
 ## Woordenlijst
 
-- **Xtream Codes:** een veelgebruikte manier waarop iptv-aanbieders zenders, films en series leveren, met een serveradres, een gebruikersnaam en een wachtwoord.
+- **Jellyfin:** een gratis mediaserver die je zelf draait, bijvoorbeeld op een computer of NAS thuis, met je eigen films en series.
+- **Quick Connect:** inloggen bij Jellyfin met een code die je in een andere app goedkeurt, in plaats van met een wachtwoord.
+- **Xtream Codes:** een veelgebruikte manier waarop iptv-aanbieders zenders, films en series leveren, met een serveradres, een gebruikersnaam en een wachtwoord. In Nyvy vul je dit in op het tabblad *IPTV*.
 - **M3U:** een afspeellijst: een lange lijst met zenders en hun adressen. Geeft live tv, maar geen films en series in Nyvy.
 - **EPG / XMLTV:** tv-gidsgegevens: wat er wanneer op tv is. XMLTV is het bestandsformaat.
 - **Terugkijken (catch-up):** programma’s bekijken die al zijn uitgezonden, uit het archief van de aanbieder (gemarkeerd met ↺).

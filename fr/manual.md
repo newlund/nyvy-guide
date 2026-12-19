@@ -14,22 +14,47 @@ lang: fr
 
 ![Premiers pas](../assets/screens/fr/login.jpg)
 
-Nyvy ne contient aucune chaîne. Tu as besoin d’un abonnement auprès d’un fournisseur IPTV et des informations qu’il t’a données.
+Nyvy est un lecteur multimédia pour l’IPTV et Jellyfin. L’application ne contient elle-même aucune chaîne, aucun film ni aucune série. Il te faut un abonnement auprès d’un fournisseur IPTV, ton propre serveur Jellyfin, ou les deux.
 
 ### Se connecter
 
-Au premier démarrage de Nyvy, choisis le type de compte :
+Au premier démarrage de Nyvy, choisis un onglet :
 
-| Type de compte | Ce que tu saisis | Ce que tu obtiens |
+| Onglet | Ce que tu saisis | Ce que tu obtiens |
 |---|---|---|
-| **Xtream Codes** | Adresse du serveur, nom d’utilisateur et mot de passe | TV en direct, guide TV, replay, films, séries et statut du compte |
-| **Liste M3U** | L’adresse de la liste et, si besoin, celle du guide | TV en direct avec groupes, guide TV, favoris et recherche |
+| **IPTV** | L’adresse ou le lien de ton fournisseur, et le nom d’utilisateur et le mot de passe si tu les as reçus | TV en direct et guide TV. Avec un nom d’utilisateur et un mot de passe, en général aussi le replay, les films et les séries |
+| **Jellyfin** | L’adresse de ton serveur, et un nom d’utilisateur et un mot de passe ou un code avec Quick Connect | Les films et séries du serveur |
 
-> On t’a donné un « lien M3U » contenant `get.php?username=…&password=…` ? C’est en fait un compte Xtream. Nyvy le reconnaît et propose de te connecter en Xtream à la place, ce qui te donne aussi les films et les séries.
-
-Après la connexion, Nyvy télécharge le catalogue (chaînes, films et séries) et le guide TV. La première fois peut prendre une minute ; ensuite c’est rapide. Au démarrage de Nyvy, le catalogue et le guide sont mis à jour automatiquement s’ils ont plus de 12 heures, et tu peux toujours les mettre à jour toi-même dans *Réglages → Compte*.
+Après la connexion, Nyvy télécharge le catalogue et le guide TV. La première fois peut prendre une minute ; ensuite c’est rapide. Au démarrage de Nyvy, le catalogue et le guide sont mis à jour automatiquement s’ils ont plus de 12 heures, et tu peux toujours les mettre à jour toi-même dans *Réglages → Compte*.
 
 Tu veux d’abord faire un tour ? Choisis *Passer pour l’instant*. Tu pourras ajouter ton fournisseur plus tard dans *Réglages → Compte → Ajouter un fournisseur*.
+
+### IPTV
+
+Saisis ce que ton fournisseur t’a donné. Nyvy trouve tout seul de quel type de compte il s’agit :
+
+- **Adresse, nom d’utilisateur et mot de passe :** remplis les trois champs.
+- **Seulement un lien :** saisis le lien dans le champ d’adresse et laisse le nom d’utilisateur et le mot de passe vides. Si le lien contient déjà des identifiants, Nyvy les utilise, et tu as donc les films et les séries quand le fournisseur en propose.
+
+Si le lien est une simple liste M3U, tu as la TV en direct, le guide TV, les favoris et la recherche, mais pas les films ni les séries.
+
+### Jellyfin
+
+Nyvy affiche les films et séries de ton propre serveur Jellyfin, version 10.9 ou ultérieure. Le téléviseur doit pouvoir joindre le serveur.
+
+- **Quick Connect :** choisis *Quick Connect* et Nyvy affiche un code. Ouvre le menu utilisateur dans une application Jellyfin où tu es déjà connecté, choisis Quick Connect et saisis le code. Tu n’as ainsi pas à taper le mot de passe avec la télécommande.
+- **Pareil partout :** les favoris, ce que tu as vu et l’endroit où tu t’es arrêté sont enregistrés sur le serveur et te suivent dans tes autres applications Jellyfin.
+- **Son et image que le téléviseur ne peut pas lire :** Nyvy demande au serveur de convertir le film, si ton utilisateur y est autorisé.
+
+La TV en direct et la musique de Jellyfin ne sont pas affichées dans Nyvy.
+
+### Plusieurs comptes
+
+Tu peux avoir plusieurs comptes en même temps, par exemple un fournisseur IPTV et un serveur Jellyfin. Ajoutes-en d’autres dans *Réglages → Compte → Ajouter un fournisseur*, et donne-leur un nom si tu veux.
+
+- **Dans les listes**, chaque compte a son propre titre avec ses catégories. OK sur le titre le replie ou l’ouvre.
+- **Dans la recherche et sous Favoris**, tu vois de quel compte vient un titre.
+- **Les numéros de chaîne** et le changement de chaîne restent dans le compte que tu regardes.
 
 ## La télécommande {#remote}
 
@@ -102,7 +127,7 @@ La Magic Remote fonctionne aussi : pointe pour sélectionner, clique pour valide
 1. Ouvre *Guide TV* et choisis une chaîne marquée ↺.
 2. Appuie sur gauche jusqu’au programme. Les programmes visibles après coup sont marqués ↺, et l’info indique *Replay : OK pour regarder depuis le début*.
 3. Appuie sur OK. Le programme commence au début.
-4. Avance ou recule avec gauche/droite (une minute entière par appui), mets en pause avec OK et quitte avec Retour.
+4. Avance ou recule avec gauche/droite (une minute entière par appui), mets en pause avec OK et quitte avec Retour. Sur un téléviseur LG, le premier saut sur une chaîne peut prendre jusqu’à 20 secondes ; ensuite, c’est plus rapide.
 
 ## Films et séries {#films-series}
 
@@ -110,7 +135,7 @@ La Magic Remote fonctionne aussi : pointe pour sélectionner, clique pour valide
 ![Films et séries](../assets/screens/fr/film-details.jpg)
 ![Films et séries](../assets/screens/fr/series-details.jpg)
 
-Les films et séries sont disponibles avec les comptes Xtream.
+Les films et séries sont disponibles avec Jellyfin, et avec les comptes IPTV dont le fournisseur en propose. Une liste M3U ne donne que la TV en direct.
 
 - **La page de détails** affiche le résumé, la distribution, la qualité (par exemple 4K ou Dolby Vision) et les boutons *Lire*, *Reprendre* et *Favori*. Si un film existe en plusieurs versions, elles apparaissent sous les boutons.
 - **Séries :** choisis la saison et l’épisode. À la fin d’un épisode, le suivant démarre après un compte à rebours.
@@ -123,6 +148,10 @@ Les films et séries sont disponibles avec les comptes Xtream.
 ### Versions
 
 Les fournisseurs proposent souvent le même film en plusieurs versions, par exemple 4K, 1080p, ou avec d’autres langues et sous-titres. Nyvy les regroupe : la page de détails les liste sous *Versions*, et pendant la lecture tu changes sous *Audio et sous-titres* → *Version*.
+
+### Fichiers de Jellyfin
+
+La page de détails d’un film de Jellyfin affiche le nom et la taille du fichier ainsi que le dossier où il se trouve sur le serveur. Dans la liste, la taille est affichée sous le film.
 
 ### Reprendre et ajouts récents
 
@@ -147,9 +176,15 @@ En tête de *Films* et *Séries* viennent tes favoris, *Reprendre* (ce que tu as
 - **Les sous-titres image** (PGS, issus de Blu-ray) sont des images toutes faites, affichées telles quelles. La taille et le style ne les modifient pas.
 - **Les sous-titres de la diffusion** en direct (DVB et télétexte) sont dessinés par le téléviseur. Dans Nyvy, tu peux seulement les activer ou les désactiver.
 
+### Chercher des sous-titres avec Jellyfin
+
+Pour les films et épisodes de Jellyfin, tu peux chercher des sous-titres pendant que tu regardes : ouvre *Audio et sous-titres* et choisis *Rechercher des sous-titres*. Nyvy cherche dans les langues de sous-titres que tu as choisies dans *Réglages → Général*. Ceux qui conviennent le mieux au fichier viennent en premier. Le serveur télécharge et enregistre celui que tu choisis, et Nyvy l’affiche aussitôt.
+
+Il faut pour cela une extension de sous-titres sur le serveur, par exemple OpenSubtitles, et que ton utilisateur ait le droit de télécharger des sous-titres.
+
 ### Pistes illisibles
 
-Une piste que le téléviseur ne peut pas lire apparaît grisée avec la mention *non lisible sur cet appareil*. Les plus courantes sont DTS et Dolby TrueHD. Si un film n’a que ce type de son, Nyvy le signale au démarrage et le film est lu sans son : choisis une autre version s’il y en a une. *Réglages* → *À propos* montre les formats que ton téléviseur sait lire.
+Une piste que le téléviseur ne peut pas lire apparaît grisée avec la mention *non lisible sur cet appareil*. Les plus courantes sont DTS et Dolby TrueHD. Si un film n’a que ce type de son, Nyvy le signale au démarrage et le film est lu sans son : choisis une autre version s’il y en a une. Avec Jellyfin, le serveur peut souvent convertir le son. *Réglages* → *À propos* montre les formats que ton téléviseur sait lire.
 
 Si le son principal d’un film ne peut pas être lu mais qu’une autre piste le peut, Nyvy lit celle-ci et un message indique laquelle. Les pistes de commentaire ne sont choisies que si rien d’autre n’est lisible ; tu peux toujours les choisir toi-même.
 
@@ -185,14 +220,16 @@ Dans *Réglages* → *Général*, tu choisis *Taille des sous-titres* (Petite, M
 ![Réglages](../assets/screens/fr/about.jpg)
 
 - **Compte :**
-  - Affiche tes informations, la date de mise à jour du catalogue et le bouton *Mettre à jour le catalogue*.
-  - **Modifier les informations :** nouvelle adresse de serveur, nouveau mot de passe ou nouvelle liste. Les favoris et les points de reprise sont conservés tant qu’il s’agit du même compte.
-  - **Se déconnecter** supprime le compte et ses données du téléviseur.
+  - À gauche se trouvent tes comptes, à droite les informations de celui que tu as sélectionné, la date de mise à jour du catalogue et le bouton *Mettre à jour le catalogue*.
+  - **Ajouter un fournisseur :** un autre compte IPTV ou un serveur Jellyfin.
+  - **Monter** et **Descendre** changent l’ordre d’affichage des comptes.
+  - **Modifier les informations :** nouvelle adresse de serveur, nouveau mot de passe, nouveau nom ou nouvelle liste. Les favoris et les points de reprise sont conservés tant qu’il s’agit du même compte.
+  - **Se déconnecter** supprime le compte sélectionné et ses données enregistrées du téléviseur. Tes autres comptes ne sont pas touchés, et ce qui se trouve sur ton serveur Jellyfin y reste.
 - **Général :** langue, format de l’heure, audio et sous-titres.
 - **Contrôle parental :**
   - Le contenu pour adultes est masqué dès le départ.
   - Avec un code PIN à quatre chiffres, tu peux l’afficher, et verrouiller ou masquer des catégories.
-  - Les catégories verrouillées demandent le code PIN.
+  - Les catégories verrouillées demandent le code PIN. Le même code PIN vaut pour tous les comptes, mais tu verrouilles les catégories pour chaque compte séparément.
 - **À propos :** version, formats que ton téléviseur peut lire, et le lien vers cette page.
 
 ### Configurer le contrôle parental
@@ -209,7 +246,7 @@ Le code PIN ne peut pas être réinitialisé dans Nyvy, volontairement, sinon un
 
 ### Confidentialité
 
-Tout ce que Nyvy enregistre reste sur ton téléviseur : tes identifiants (chiffrés), le catalogue, le guide TV, les favoris, les reprises et les réglages. Rien n’est envoyé à Nyvy. *Se déconnecter* supprime tout. Plus d’infos sur la page [Confidentialité](privacy.html).
+Tout ce que Nyvy enregistre reste sur ton téléviseur : tes identifiants (chiffrés), le catalogue, le guide TV, les favoris, les reprises et les réglages. Rien n’est envoyé à Nyvy. Pour Jellyfin, les favoris et les reprises sont aussi enregistrés sur ton propre serveur. *Se déconnecter* supprime le compte et ses données du téléviseur. Plus d’infos sur la page [Confidentialité](privacy.html).
 
 ## Questions fréquentes {#faq}
 
@@ -232,7 +269,16 @@ Le son principal du film (souvent DTS) ne peut pas être lu sur le téléviseur,
 Toutes les listes n’indiquent pas de guide. Demande à ton fournisseur l’adresse d’un guide XMLTV et saisis-la dans *Réglages → Compte → Modifier les informations*.
 
 ### Je ne vois ni films ni séries (M3U)
-Dans Nyvy, les listes ne donnent que la TV en direct. Si tu as un compte Xtream, connecte-toi avec pour avoir les films et les séries.
+Dans Nyvy, les listes ne donnent que la TV en direct. Si ton fournisseur t’a donné un nom d’utilisateur et un mot de passe, connecte-toi avec eux plutôt qu’avec le lien pour avoir les films et les séries, si le fournisseur en propose.
+
+### « Il n’y a pas de liste à cette adresse »
+L’adresse est incorrecte, ou il faut une connexion. Si tu as reçu un nom d’utilisateur et un mot de passe, saisis-les aussi.
+
+### « Jellyfin a déconnecté ce téléviseur »
+Le serveur n’accepte plus la connexion, par exemple parce que l’appareil a été supprimé sur le serveur. Va dans *Réglages → Compte → Modifier les informations* et reconnecte-toi.
+
+### Je n’arrive pas à joindre mon serveur Jellyfin
+Vérifie que le serveur est en marche, que le téléviseur est sur le même réseau ou que le serveur est accessible de l’extérieur, et que l’adresse est correcte, par exemple `192.168.1.5:8096`. Le serveur doit être en version 10.9 ou ultérieure.
 
 ### Comment quitter Nyvy ?
 Appuie sur Retour jusqu’à ce que le menu latéral soit sélectionné, appuie encore sur Retour et choisis *Quitter*.
@@ -278,7 +324,9 @@ Signale un problème ou propose une amélioration sur [GitHub](https://github.co
 
 ## Glossaire
 
-- **Xtream Codes:** une façon courante pour les fournisseurs IPTV de livrer chaînes, films et séries, avec une adresse de serveur, un nom d’utilisateur et un mot de passe.
+- **Jellyfin :** un serveur multimédia gratuit que tu fais tourner toi-même, par exemple sur un ordinateur ou un NAS à la maison, avec tes propres films et séries.
+- **Quick Connect :** connexion à Jellyfin avec un code que tu approuves dans une autre application, au lieu d’un mot de passe.
+- **Xtream Codes:** une façon courante pour les fournisseurs IPTV de livrer chaînes, films et séries, avec une adresse de serveur, un nom d’utilisateur et un mot de passe. Dans Nyvy, tu les saisis dans l’onglet *IPTV*.
 - **M3U:** une liste de lecture : une longue liste de chaînes et de leurs adresses. Donne la TV en direct, mais pas les films et séries dans Nyvy.
 - **EPG / XMLTV:** les données du guide TV : ce qui passe et quand. XMLTV est le format de fichier.
 - **Replay (catch-up):** regarder des programmes déjà diffusés, depuis l’archive du fournisseur (marqués ↺).
