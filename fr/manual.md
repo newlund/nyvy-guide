@@ -173,7 +173,7 @@ En tête de *Films* et *Séries* viennent tes favoris, *Reprendre* (ce que tu as
 ### Sous-titres texte et image
 
 - **Les sous-titres texte** (par exemple SRT et ASS) sont dessinés par Nyvy, dans la taille et le style que tu choisis.
-- **Les sous-titres image** (PGS, issus de Blu-ray) sont des images toutes faites, affichées telles quelles. La taille et le style ne les modifient pas.
+- **Les sous-titres image** (PGS, issus de Blu-ray) sont des images toutes faites, affichées telles quelles. La taille et le style ne les modifient pas. Dans un film Jellyfin que le serveur convertit, leur préparation peut prendre quelques minutes la première fois. Nyvy l’indique pendant l’attente.
 - **Les sous-titres de la diffusion** en direct (DVB et télétexte) sont dessinés par le téléviseur. Dans Nyvy, tu peux seulement les activer ou les désactiver.
 
 ### Chercher des sous-titres avec Jellyfin
@@ -184,7 +184,7 @@ Il faut pour cela une extension de sous-titres sur le serveur, par exemple OpenS
 
 ### Pistes illisibles
 
-Une piste que le téléviseur ne peut pas lire apparaît grisée avec la mention *non lisible sur cet appareil*. Les plus courantes sont DTS et Dolby TrueHD. Si un film n’a que ce type de son, Nyvy le signale au démarrage et le film est lu sans son : choisis une autre version s’il y en a une. Avec Jellyfin, le serveur peut souvent convertir le son. *Réglages* → *À propos* montre les formats que ton téléviseur sait lire.
+Une piste que le téléviseur ne peut pas lire apparaît grisée avec la mention *non lisible sur cet appareil*. Les plus courantes sont DTS et Dolby TrueHD. Si un film n’a que ce type de son, Nyvy le signale au démarrage et le film est lu sans son : choisis une autre version s’il y en a une. Dans les films de Jellyfin, tu peux quand même choisir une telle piste si elle porte la mention *converti par le serveur* : le serveur convertit alors le son, si ton utilisateur y est autorisé. *Réglages* → *À propos* montre les formats que ton téléviseur sait lire.
 
 Si le son principal d’un film ne peut pas être lu mais qu’une autre piste le peut, Nyvy lit celle-ci et un message indique laquelle. Les pistes de commentaire ne sont choisies que si rien d’autre n’est lisible ; tu peux toujours les choisir toi-même.
 

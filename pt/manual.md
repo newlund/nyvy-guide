@@ -173,7 +173,7 @@ No início de *Filmes* e *Séries* ficam seus favoritos, *Continuar assistindo* 
 ### Legendas de texto e de imagem
 
 - **Legendas de texto** (por exemplo SRT e ASS) são desenhadas pelo Nyvy, no tamanho e estilo que você escolher.
-- **Legendas de imagem** (PGS, de Blu-ray) são imagens prontas e aparecem como são. Tamanho e estilo não as afetam.
+- **Legendas de imagem** (PGS, de Blu-ray) são imagens prontas e aparecem como são. Tamanho e estilo não as afetam. Em um filme do Jellyfin que o servidor converte, elas podem levar alguns minutos para ficar prontas na primeira vez. O Nyvy avisa enquanto você espera.
 - **Legendas da transmissão** na TV ao vivo (DVB e teletexto) são desenhadas pela TV. No Nyvy você só as liga ou desliga.
 
 ### Procurar legendas com o Jellyfin
@@ -184,7 +184,7 @@ Para isso, o servidor precisa de um plugin de legendas, por exemplo o OpenSubtit
 
 ### Faixas que não podem ser reproduzidas
 
-Uma faixa que a TV não consegue reproduzir aparece esmaecida com o texto *não reproduz neste aparelho*. As mais comuns são DTS e Dolby TrueHD. Se um filme só tem esse áudio, o Nyvy avisa ao começar, e o filme toca sem som: escolha outra versão, se houver. No Jellyfin, o servidor muitas vezes consegue converter o áudio. *Configurações* → *Sobre* mostra quais formatos sua TV reproduz.
+Uma faixa que a TV não consegue reproduzir aparece esmaecida com o texto *não reproduz neste aparelho*. As mais comuns são DTS e Dolby TrueHD. Se um filme só tem esse áudio, o Nyvy avisa ao começar, e o filme toca sem som: escolha outra versão, se houver. Nos filmes do Jellyfin, você ainda pode escolher uma faixa assim se aparecer *convertido pelo servidor*: o servidor então converte o áudio, se o seu usuário tiver permissão. *Configurações* → *Sobre* mostra quais formatos sua TV reproduz.
 
 Se o som principal de um filme não puder ser reproduzido, mas outra faixa puder, o Nyvy reproduz essa e um aviso diz qual é. Faixas de comentário só são escolhidas quando nada mais pode ser reproduzido; você ainda pode escolhê-las.
 

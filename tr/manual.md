@@ -173,7 +173,7 @@ Jellyfin’deki bir filmin ayrıntı sayfasında dosyanın adı, boyutu ve sunuc
 ### Metin ve görüntü altyazıları
 
 - **Metin altyazılarını** (örneğin SRT ve ASS) Nyvy, seçtiğiniz boyut ve stilde kendisi çizer.
-- **Görüntü altyazıları** (PGS, Blu-ray’den) hazır görüntülerdir ve oldukları gibi gösterilir. Boyut ve stil onları etkilemez.
+- **Görüntü altyazıları** (PGS, Blu-ray’den) hazır görüntülerdir ve oldukları gibi gösterilir. Boyut ve stil onları etkilemez. Sunucunun dönüştürdüğü bir Jellyfin filminde bunların hazırlanması ilk seferde birkaç dakika sürebilir. Nyvy siz beklerken bunu bildirir.
 - **Yayın altyazılarını** canlı TV’de (DVB ve teletekst) televizyon çizer. Nyvy’de yalnızca açıp kapatırsınız.
 
 ### Jellyfin ile altyazı arama
@@ -184,7 +184,7 @@ Bunun için sunucuda OpenSubtitles gibi bir altyazı eklentisi ve kullanıcını
 
 ### Oynatılamayan parçalar
 
-Televizyonun oynatamadığı bir parça soluk görünür ve yanında *bu cihazda oynatılamaz* yazar. En yaygın olanları DTS ve Dolby TrueHD’dir. Bir filmde yalnızca böyle bir ses varsa Nyvy başlarken bunu söyler ve film sessiz oynar: varsa başka bir sürüm seçin. Jellyfin’de sunucu genellikle sesi dönüştürebilir. *Ayarlar* → *Hakkında* televizyonunuzun hangi biçimleri oynatabildiğini gösterir.
+Televizyonun oynatamadığı bir parça soluk görünür ve yanında *bu cihazda oynatılamaz* yazar. En yaygın olanları DTS ve Dolby TrueHD’dir. Bir filmde yalnızca böyle bir ses varsa Nyvy başlarken bunu söyler ve film sessiz oynar: varsa başka bir sürüm seçin. Jellyfin filmlerinde, yanında *sunucu tarafından dönüştürülür* yazıyorsa böyle bir parçayı yine de seçebilirsiniz: kullanıcınızın izni varsa sunucu sesi dönüştürür. *Ayarlar* → *Hakkında* televizyonunuzun hangi biçimleri oynatabildiğini gösterir.
 
 Bir filmin ana sesi oynatılamıyor ama başka bir parça oynatılabiliyorsa, Nyvy o parçayı oynatır ve bir bildirim hangisi olduğunu söyler. Yorum parçaları yalnızca başka hiçbir şey oynatılamadığında seçilir; yine de bunları kendiniz seçebilirsiniz.
 

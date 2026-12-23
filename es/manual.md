@@ -173,7 +173,7 @@ Al principio de *Películas* y *Series* están tus favoritos, *Seguir viendo* (l
 ### Subtítulos de texto y de imagen
 
 - **Los subtítulos de texto** (por ejemplo SRT y ASS) los dibuja Nyvy, con el tamaño y estilo que elijas.
-- **Los subtítulos de imagen** (PGS, de Blu-ray) son imágenes ya hechas y se muestran tal cual. El tamaño y el estilo no les afectan.
+- **Los subtítulos de imagen** (PGS, de Blu-ray) son imágenes ya hechas y se muestran tal cual. El tamaño y el estilo no les afectan. En una película de Jellyfin que el servidor convierte, pueden tardar unos minutos en prepararse la primera vez. Nyvy lo indica mientras esperas.
 - **Los subtítulos de la emisión** en directo (DVB y teletexto) los dibuja el televisor. En Nyvy solo los activas o desactivas.
 
 ### Buscar subtítulos con Jellyfin
@@ -184,7 +184,7 @@ Para ello hace falta un complemento de subtítulos en el servidor, por ejemplo O
 
 ### Pistas que no se pueden reproducir
 
-Una pista que el televisor no puede reproducir aparece atenuada con el texto *no se puede reproducir en este dispositivo*. Las más comunes son DTS y Dolby TrueHD. Si una película solo tiene ese audio, Nyvy lo avisa al empezar y se reproduce sin sonido: elige otra versión si la hay. Con Jellyfin, el servidor a menudo puede convertir el audio. *Ajustes* → *Acerca de* muestra qué formatos admite tu televisor.
+Una pista que el televisor no puede reproducir aparece atenuada con el texto *no se puede reproducir en este dispositivo*. Las más comunes son DTS y Dolby TrueHD. Si una película solo tiene ese audio, Nyvy lo avisa al empezar y se reproduce sin sonido: elige otra versión si la hay. En las películas de Jellyfin puedes elegir igualmente una pista así si pone *convertido por el servidor*: el servidor convierte entonces el audio, si tu usuario tiene permiso. *Ajustes* → *Acerca de* muestra qué formatos admite tu televisor.
 
 Si el sonido principal de una película no se puede reproducir pero otra pista sí, Nyvy reproduce esa y un aviso indica cuál. Las pistas de comentarios solo se eligen cuando no se puede reproducir nada más; puedes seguir eligiéndolas tú.
 

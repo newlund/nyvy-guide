@@ -173,7 +173,7 @@ Kohtien *Elokuvat* ja *Sarjat* alussa ovat suosikkisi, *Jatka katsomista* (aloit
 ### Teksti- ja kuvatekstitykset
 
 - **Tekstitekstitykset** (esimerkiksi SRT ja ASS) Nyvy piirtää itse valitsemassasi koossa ja tyylissä.
-- **Kuvatekstitykset** (PGS, Blu-raylta) ovat valmiita kuvia ja näkyvät sellaisinaan. Koko ja tyyli eivät vaikuta niihin.
+- **Kuvatekstitykset** (PGS, Blu-raylta) ovat valmiita kuvia ja näkyvät sellaisinaan. Koko ja tyyli eivät vaikuta niihin. Kun palvelin muuntaa Jellyfin-elokuvaa, niiden valmistelu voi ensimmäisellä kerralla kestää muutaman minuutin. Nyvy kertoo siitä odottaessasi.
 - **Lähetyksen tekstitykset** suorassa TV:ssä (DVB ja teksti-TV) piirtää televisio. Nyvyssä vain kytket ne päälle tai pois.
 
 ### Etsi tekstityksiä Jellyfinin avulla
@@ -184,7 +184,7 @@ Tähän tarvitaan palvelimelle tekstityslisäosa, esimerkiksi OpenSubtitles, ja 
 
 ### Raidat, joita ei voi toistaa
 
-Raita, jota televisio ei voi toistaa, näkyy himmennettynä tekstillä *ei toistettavissa tällä laitteella*. Yleisimmät ovat DTS ja Dolby TrueHD. Jos elokuvassa on vain tällaista ääntä, Nyvy kertoo sen alussa, ja elokuva toistuu ilman ääntä: valitse toinen versio, jos sellainen on. Jellyfinissä palvelin voi usein muuntaa äänen. Kohdasta *Asetukset* → *Tietoja* näet, mitä muotoja televisiosi tukee.
+Raita, jota televisio ei voi toistaa, näkyy himmennettynä tekstillä *ei toistettavissa tällä laitteella*. Yleisimmät ovat DTS ja Dolby TrueHD. Jos elokuvassa on vain tällaista ääntä, Nyvy kertoo sen alussa, ja elokuva toistuu ilman ääntä: valitse toinen versio, jos sellainen on. Jellyfinin elokuvissa voit silti valita tällaisen raidan, jos siinä lukee *palvelin muuntaa*: palvelin muuntaa äänen, jos käyttäjälläsi on siihen oikeus. Kohdasta *Asetukset* → *Tietoja* näet, mitä muotoja televisiosi tukee.
 
 Jos elokuvan pääääntä ei voi toistaa mutta jotain toista raitaa voi, Nyvy toistaa sen ja ilmoitus kertoo, mikä raita on käytössä. Kommentaariraitoja valitaan vain, kun mitään muuta ei voi toistaa; voit silti valita ne itse.
 

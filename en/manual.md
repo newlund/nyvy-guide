@@ -173,7 +173,7 @@ First in *Movies* and *Series* come your favorites, *Continue watching* (what yo
 ### Text and picture subtitles
 
 - **Text subtitles** (for example SRT and ASS) are drawn by Nyvy, in the size and style you choose.
-- **Picture subtitles** (PGS, from Blu-ray) are ready-made images and are shown as they are. Size and style don't affect them.
+- **Picture subtitles** (PGS, from Blu-ray) are ready-made images and are shown as they are. Size and style don't affect them. In a Jellyfin film the server converts, they can take a few minutes to prepare the first time; Nyvy says so while you wait.
 - **Broadcast subtitles** in live TV (DVB and teletext) are drawn by the TV. In Nyvy you only turn them on or off.
 
 ### Search for subtitles with Jellyfin
@@ -184,7 +184,7 @@ This needs a subtitle plugin on the server, for example OpenSubtitles, and that 
 
 ### Tracks that can't be played
 
-A track the TV can't play is greyed out with the text *not playable on this device*. The most common are DTS and Dolby TrueHD. If a film only has such audio, Nyvy says so when it starts and the film plays without sound: choose another version if there is one. From Jellyfin, the server can often convert the sound instead. *Settings* → *About* shows which formats your TV can play.
+A track the TV can't play is greyed out with the text *not playable on this device*. The most common are DTS and Dolby TrueHD. If a film only has such audio, Nyvy says so when it starts and the film plays without sound: choose another version if there is one. In films from Jellyfin you can still choose such a track if it says *converted by the server*: the server then converts the sound, if your user is allowed to. *Settings* → *About* shows which formats your TV can play.
 
 If a film's main audio can't be played but another track can, Nyvy plays that one and a notice names it. Commentary tracks are only chosen when nothing else can be played; you can still pick them yourself.
 

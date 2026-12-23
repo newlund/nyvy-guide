@@ -173,7 +173,7 @@ All’inizio di *Film* e *Serie* ci sono i tuoi preferiti, *Continua a guardare*
 ### Sottotitoli di testo e a immagine
 
 - **I sottotitoli di testo** (per esempio SRT e ASS) li disegna Nyvy, nelle dimensioni e nello stile che scegli.
-- **I sottotitoli a immagine** (PGS, da Blu-ray) sono immagini già pronte e vengono mostrati così come sono. Dimensioni e stile non li modificano.
+- **I sottotitoli a immagine** (PGS, da Blu-ray) sono immagini già pronte e vengono mostrati così come sono. Dimensioni e stile non li modificano. In un film di Jellyfin che il server converte, la prima volta la preparazione può richiedere qualche minuto. Nyvy lo segnala durante l’attesa.
 - **I sottotitoli della trasmissione** nella TV in diretta (DVB e televideo) li disegna la TV. In Nyvy puoi solo attivarli o disattivarli.
 
 ### Cercare sottotitoli con Jellyfin
@@ -184,7 +184,7 @@ Serve un plugin per i sottotitoli sul server, per esempio OpenSubtitles, e il tu
 
 ### Tracce non riproducibili
 
-Una traccia che la TV non può riprodurre appare in grigio con la scritta *non riproducibile su questo dispositivo*. Le più comuni sono DTS e Dolby TrueHD. Se un film ha solo audio di questo tipo, Nyvy lo dice all’avvio e il film parte senza audio: scegli un’altra versione, se c’è. Con Jellyfin il server può spesso convertire l’audio. *Impostazioni* → *Info* mostra quali formati la tua TV può riprodurre.
+Una traccia che la TV non può riprodurre appare in grigio con la scritta *non riproducibile su questo dispositivo*. Le più comuni sono DTS e Dolby TrueHD. Se un film ha solo audio di questo tipo, Nyvy lo dice all’avvio e il film parte senza audio: scegli un’altra versione, se c’è. Nei film di Jellyfin puoi comunque scegliere una traccia di questo tipo se c’è scritto *convertito dal server*: il server converte allora l’audio, se il tuo utente è autorizzato. *Impostazioni* → *Info* mostra quali formati la tua TV può riprodurre.
 
 Se l’audio principale di un film non può essere riprodotto ma un’altra traccia sì, Nyvy riproduce quella e un avviso indica quale. Le tracce di commento vengono scelte solo quando nient’altro è riproducibile; puoi comunque sceglierle tu.
 

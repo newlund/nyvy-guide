@@ -173,7 +173,7 @@ Na początku *Filmy* i *Seriale* są twoje ulubione, *Oglądaj dalej* (to, co za
 ### Napisy tekstowe i graficzne
 
 - **Napisy tekstowe** (np. SRT i ASS) Nyvy rysuje samo, w wybranym rozmiarze i stylu.
-- **Napisy graficzne** (PGS, z Blu-ray) to gotowe obrazy i są pokazywane bez zmian. Rozmiar i styl na nie nie wpływają.
+- **Napisy graficzne** (PGS, z Blu-ray) to gotowe obrazy i są pokazywane bez zmian. Rozmiar i styl na nie nie wpływają. W filmie z Jellyfin, który serwer konwertuje, ich przygotowanie może za pierwszym razem potrwać kilka minut. Nyvy informuje o tym podczas czekania.
 - **Napisy z transmisji** w TV na żywo (DVB i telegazeta) rysuje telewizor. W Nyvy tylko je włączasz lub wyłączasz.
 
 ### Szukanie napisów z Jellyfin
@@ -184,7 +184,7 @@ Wymaga to wtyczki do napisów na serwerze, na przykład OpenSubtitles, oraz zgod
 
 ### Ścieżki, których nie da się odtworzyć
 
-Ścieżka, której telewizor nie potrafi odtworzyć, jest wyszarzona z napisem *nie można odtworzyć na tym urządzeniu*. Najczęściej to DTS i Dolby TrueHD. Jeśli film ma tylko taki dźwięk, Nyvy mówi o tym na starcie, a film gra bez dźwięku: wybierz inną wersję, jeśli jest. W przypadku Jellyfin serwer często może przekonwertować dźwięk. W *Ustawienia* → *Informacje* zobaczysz, jakie formaty obsługuje twój telewizor.
+Ścieżka, której telewizor nie potrafi odtworzyć, jest wyszarzona z napisem *nie można odtworzyć na tym urządzeniu*. Najczęściej to DTS i Dolby TrueHD. Jeśli film ma tylko taki dźwięk, Nyvy mówi o tym na starcie, a film gra bez dźwięku: wybierz inną wersję, jeśli jest. W filmach z Jellyfin możesz mimo to wybrać taką ścieżkę, jeśli jest przy niej napis *konwertowane przez serwer*: serwer przekonwertuje wtedy dźwięk, jeśli twój użytkownik ma na to zgodę. W *Ustawienia* → *Informacje* zobaczysz, jakie formaty obsługuje twój telewizor.
 
 Jeśli głównego dźwięku filmu nie można odtworzyć, ale inną ścieżkę tak, Nyvy odtwarza tę ścieżkę, a komunikat informuje, którą. Ścieżki z komentarzem są wybierane tylko wtedy, gdy nic innego nie da się odtworzyć; nadal możesz wybrać je sam.
 

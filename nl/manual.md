@@ -173,7 +173,7 @@ Bovenaan *Films* en *Series* staan je favorieten, *Verder kijken* (wat je bent b
 ### Tekst- en beeldondertitels
 
 - **Tekstondertitels** (bijvoorbeeld SRT en ASS) tekent Nyvy zelf, in de grootte en stijl die je kiest.
-- **Beeldondertitels** (PGS, van Blu-ray) zijn kant-en-klare afbeeldingen en worden getoond zoals ze zijn. Grootte en stijl hebben er geen invloed op.
+- **Beeldondertitels** (PGS, van Blu-ray) zijn kant-en-klare afbeeldingen en worden getoond zoals ze zijn. Grootte en stijl hebben er geen invloed op. Bij een Jellyfin-film die de server omzet, kan het voorbereiden de eerste keer een paar minuten duren. Nyvy meldt dat terwijl je wacht.
 - **Ondertitels van de uitzending** bij live tv (DVB en teletekst) tekent de tv. In Nyvy zet je ze alleen aan of uit.
 
 ### Ondertiteling zoeken met Jellyfin
@@ -184,7 +184,7 @@ Daarvoor is een ondertitelingsplug-in op de server nodig, bijvoorbeeld OpenSubti
 
 ### Sporen die niet kunnen worden afgespeeld
 
-Een spoor dat de tv niet kan afspelen, is grijs met de tekst *niet af te spelen op dit apparaat*. Het vaakst zijn dat DTS en Dolby TrueHD. Heeft een film alleen zulk geluid, dan meldt Nyvy dat bij het starten, en speelt de film zonder geluid: kies een andere versie als die er is. Bij Jellyfin kan de server het geluid vaak omzetten. *Instellingen* → *Over* toont welke formaten je tv kan afspelen.
+Een spoor dat de tv niet kan afspelen, is grijs met de tekst *niet af te spelen op dit apparaat*. Het vaakst zijn dat DTS en Dolby TrueHD. Heeft een film alleen zulk geluid, dan meldt Nyvy dat bij het starten, en speelt de film zonder geluid: kies een andere versie als die er is. Bij films van Jellyfin kun je zo'n spoor toch kiezen als er *omgezet door de server* bij staat: de server zet het geluid dan om, als je gebruiker dat mag. *Instellingen* → *Over* toont welke formaten je tv kan afspelen.
 
 Kan het hoofdgeluid van een film niet worden afgespeeld maar een ander spoor wel, dan speelt Nyvy dat spoor af en noemt een melding welk het is. Commentaarsporen worden alleen gekozen als niets anders kan worden afgespeeld; je kunt ze nog steeds zelf kiezen.
 

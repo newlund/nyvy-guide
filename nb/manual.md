@@ -173,7 +173,7 @@ Først i *Filmer* og *Serier* kommer favorittene dine, *Fortsett å se* (det du 
 ### Tekst- og bildeundertekster
 
 - **Tekstundertekster** (for eksempel SRT og ASS) tegner Nyvy selv, i den størrelsen og stilen du velger.
-- **Bildeundertekster** (PGS, fra Blu-ray) er ferdige bilder og vises som de er. Størrelse og stil påvirker dem ikke.
+- **Bildeundertekster** (PGS, fra Blu-ray) er ferdige bilder og vises som de er. Størrelse og stil påvirker dem ikke. I en Jellyfin-film som serveren konverterer, kan de ta noen minutter å forberede første gang. Nyvy sier fra mens du venter.
 - **Sendingens undertekster** i direkte-TV (DVB og tekst-TV) tegnes av TV-en. I Nyvy slår du dem bare av eller på.
 
 ### Søk etter undertekster med Jellyfin
@@ -184,7 +184,7 @@ Det krever et tillegg for undertekster på serveren, for eksempel OpenSubtitles,
 
 ### Spor som ikke kan spilles
 
-Et spor TV-en ikke kan spille, vises nedtonet med teksten *kan ikke spilles av på denne enheten*. Vanligst er DTS og Dolby TrueHD. Har en film bare slik lyd, sier Nyvy fra når den starter, og filmen spilles uten lyd: velg en annen versjon hvis det finnes. Fra Jellyfin kan serveren ofte konvertere lyden i stedet. Under *Innstillinger* → *Om* ser du hvilke formater TV-en din kan spille.
+Et spor TV-en ikke kan spille, vises nedtonet med teksten *kan ikke spilles av på denne enheten*. Vanligst er DTS og Dolby TrueHD. Har en film bare slik lyd, sier Nyvy fra når den starter, og filmen spilles uten lyd: velg en annen versjon hvis det finnes. I filmer fra Jellyfin kan du likevel velge et slikt spor hvis det står *konverteres av serveren*: da konverterer serveren lyden, hvis brukeren din har lov til det. Under *Innstillinger* → *Om* ser du hvilke formater TV-en din kan spille.
 
 Kan ikke filmens hovedlyd spilles av, men et annet spor kan, spiller Nyvy det sporet, og en melding sier hvilket. Kommentarspor velges bare når ingenting annet kan spilles; du kan fortsatt velge dem selv.
 

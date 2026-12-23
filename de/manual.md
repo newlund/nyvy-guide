@@ -173,7 +173,7 @@ Am Anfang von *Filme* und *Serien* stehen deine Favoriten, *Weiterschauen* (was 
 ### Text- und Bilduntertitel
 
 - **Textuntertitel** (zum Beispiel SRT und ASS) zeichnet Nyvy selbst, in der Größe und dem Stil, die du wählst.
-- **Bilduntertitel** (PGS, von Blu-ray) sind fertige Bilder und werden unverändert gezeigt. Größe und Stil wirken sich nicht auf sie aus.
+- **Bilduntertitel** (PGS, von Blu-ray) sind fertige Bilder und werden unverändert gezeigt. Größe und Stil wirken sich nicht auf sie aus. Bei einem Jellyfin-Film, den der Server umwandelt, kann die Vorbereitung beim ersten Mal ein paar Minuten dauern. Nyvy sagt es dir, während du wartest.
 - **Untertitel der Sendung** im Live-TV (DVB und Videotext) zeichnet der Fernseher. In Nyvy schaltest du sie nur ein oder aus.
 
 ### Untertitel mit Jellyfin suchen
@@ -184,7 +184,7 @@ Dafür braucht der Server ein Plugin für Untertitel, zum Beispiel OpenSubtitles
 
 ### Spuren, die nicht abgespielt werden können
 
-Eine Spur, die der Fernseher nicht abspielen kann, ist ausgegraut und mit *auf diesem Gerät nicht abspielbar* gekennzeichnet. Am häufigsten sind das DTS und Dolby TrueHD. Hat ein Film nur solchen Ton, sagt Nyvy das beim Start, und der Film läuft ohne Ton: Wähle eine andere Version, falls vorhanden. Bei Jellyfin kann der Server den Ton stattdessen oft umwandeln. Unter *Einstellungen* → *Info* siehst du, welche Formate dein Fernseher abspielen kann.
+Eine Spur, die der Fernseher nicht abspielen kann, ist ausgegraut und mit *auf diesem Gerät nicht abspielbar* gekennzeichnet. Am häufigsten sind das DTS und Dolby TrueHD. Hat ein Film nur solchen Ton, sagt Nyvy das beim Start, und der Film läuft ohne Ton: Wähle eine andere Version, falls vorhanden. Bei Filmen von Jellyfin kannst du eine solche Spur trotzdem wählen, wenn dort *wird vom Server umgewandelt* steht: Dann wandelt der Server den Ton um, sofern dein Benutzer das darf. Unter *Einstellungen* → *Info* siehst du, welche Formate dein Fernseher abspielen kann.
 
 Kann der Hauptton eines Films nicht abgespielt werden, eine andere Spur aber schon, spielt Nyvy diese ab, und ein Hinweis nennt sie. Kommentarspuren werden nur gewählt, wenn sonst nichts abspielbar ist; du kannst sie trotzdem selbst wählen.
 
