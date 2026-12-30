@@ -44,7 +44,7 @@ Nyvy shows films and series from your own Jellyfin server, version 10.9 or later
 
 - **Quick Connect:** choose *Quick Connect* and Nyvy shows a code. Open the user menu in a Jellyfin app where you are already signed in, choose Quick Connect and enter the code. That saves you typing the password with the remote.
 - **The same everywhere:** favorites, what you have watched and where you stopped are kept on the server and follow you to your other Jellyfin apps.
-- **Sound and picture the TV can't play:** Nyvy asks the server to convert the film, if your user is allowed to.
+- **Sound and picture the TV can't play:** Nyvy asks the server to convert the film, if your user is allowed to. The first time, a film the server converts can take up to a minute or so to start on a small server.
 
 Live TV and music from Jellyfin aren't shown in Nyvy.
 
@@ -155,7 +155,7 @@ The details page of a film from Jellyfin shows the file's name and size and the 
 
 ### Continue watching and recently added
 
-First in *Movies* and *Series* come your favorites, *Continue watching* (what you have started) and *Recently added* (what the provider added last). The details page of something you have started says, for example, *Resume from 42:10*, with *Play from start* next to it.
+First in *Movies* and *Series* come your favorites, *Continue watching* (what you have started) and *Recently added* (what the provider added last). The details page of something you have started says, for example, *Resume from 42:10*, with *Play from start* next to it. A film can begin up to 15 seconds before where you stopped, because that starts faster.
 
 ### 4K, HDR and Dolby Vision
 
@@ -297,6 +297,9 @@ The provider didn't answer when Nyvy asked about the film or series. Choose *Ret
 
 ### The picture stutters or keeps loading
 Check the network. 4K needs about 25 Mbit/s steadily, and a wired connection is more reliable than Wi-Fi. If only one channel or film stutters, the problem is usually at the provider. When a film's picture stops to wait for data, a spinner shows on it until it continues. If the picture keeps stopping, Nyvy now and then shows "Slow connection: the video is waiting for data", so you know the app hasn't hung.
+
+### The picture goes black for a moment just after a film starts (LG)
+This is on purpose. In 4K films at 50–60 frames per second, some LG TVs can show thin streaks along the top of the picture. Nyvy takes the picture away for a fifth of a second, about 2 seconds after the start, and that clears them. The sound goes on meanwhile.
 
 ### "Switched to the TV's own player to keep this film playing smoothly"
 A few very high-bitrate 4K films have stretches that are too large for Nyvy's player on the TV. Nyvy then continues in the TV's own player from the same spot, so the film keeps playing. A subtitle you have chosen is then drawn by the TV in its own style, so it can look different from your settings.

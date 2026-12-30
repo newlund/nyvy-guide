@@ -44,7 +44,7 @@ Nyvy toont films en series van je eigen Jellyfin-server, versie 10.9 of nieuwer.
 
 - **Quick Connect:** kies *Quick Connect* en Nyvy toont een code. Open het gebruikersmenu in een Jellyfin-app waar je al bent ingelogd, kies Quick Connect en voer de code in. Zo hoef je het wachtwoord niet met de afstandsbediening te typen.
 - **Overal hetzelfde:** favorieten, wat je hebt gezien en waar je was gebleven worden op de server bewaard en gaan mee naar je andere Jellyfin-apps.
-- **Geluid en beeld die de tv niet kan afspelen:** dan vraagt Nyvy de server om de film om te zetten, als jouw gebruiker dat mag.
+- **Geluid en beeld die de tv niet kan afspelen:** dan vraagt Nyvy de server om de film om te zetten, als jouw gebruiker dat mag. De eerste keer kan een film die de server omzet op een kleine server tot ongeveer een minuut nodig hebben om te starten.
 
 Live tv en muziek van Jellyfin worden niet getoond in Nyvy.
 
@@ -155,7 +155,7 @@ De detailpagina van een film van Jellyfin toont de naam en grootte van het besta
 
 ### Verder kijken en recent toegevoegd
 
-Bovenaan *Films* en *Series* staan je favorieten, *Verder kijken* (wat je bent begonnen) en *Recent toegevoegd* (wat de aanbieder als laatste toevoegde). Op de detailpagina van iets wat je bent begonnen, staat bijvoorbeeld *Verder vanaf 42:10*, met *Vanaf het begin* ernaast.
+Bovenaan *Films* en *Series* staan je favorieten, *Verder kijken* (wat je bent begonnen) en *Recent toegevoegd* (wat de aanbieder als laatste toevoegde). Op de detailpagina van iets wat je bent begonnen, staat bijvoorbeeld *Verder vanaf 42:10*, met *Vanaf het begin* ernaast. Een film kan tot 15 seconden vóór het punt beginnen waar je was gestopt, omdat hij dan sneller start.
 
 ### 4K, HDR en Dolby Vision
 
@@ -297,6 +297,9 @@ De aanbieder antwoordde niet toen Nyvy de gegevens van de film of serie opvroeg.
 
 ### Het beeld hapert of blijft laden
 Controleer het netwerk. 4K heeft ongeveer 25 Mbit/s stabiel nodig, en een bekabelde verbinding is betrouwbaarder dan wifi. Hapert maar één zender of film, dan ligt het probleem meestal bij de aanbieder. Als het beeld van een film stilstaat omdat het op data wacht, verschijnt er een laadcirkel op tot het verdergaat. Staat het beeld steeds weer stil, dan toont Nyvy af en toe "Trage verbinding: de video wacht op gegevens", zodat je weet dat de app niet is vastgelopen.
+
+### Het beeld wordt even zwart, vlak nadat een film is gestart (LG)
+Dat is de bedoeling. Bij 4K-films met 50–60 beelden per seconde kunnen sommige LG-tv's dunne strepen langs de bovenrand van het beeld tonen. Nyvy haalt het beeld ongeveer 2 seconden na de start een vijfde seconde weg, en dan verdwijnen de strepen. Het geluid gaat gewoon door.
 
 ### "Overgeschakeld naar de eigen speler van de tv, zodat de film zonder onderbreking speelt"
 Enkele 4K-films met een zeer hoge bitrate hebben stukken die te groot zijn voor de speler van Nyvy op de tv. Nyvy gaat dan op dezelfde plek verder in de eigen speler van de tv, zodat de film doorspeelt. Een gekozen ondertitel wordt dan door de tv in zijn eigen stijl getekend en kan er anders uitzien dan je instellingen.

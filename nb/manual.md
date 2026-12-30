@@ -44,7 +44,7 @@ Nyvy viser filmer og serier fra din egen Jellyfin-server, versjon 10.9 eller nye
 
 - **Quick Connect:** velg *Quick Connect*, så viser Nyvy en kode. Åpne brukermenyen i en Jellyfin-app der du allerede er logget inn, velg Quick Connect og skriv inn koden. Da slipper du å skrive passordet med fjernkontrollen.
 - **Det samme overalt:** favoritter, hva du har sett og hvor du slapp, lagres på serveren og følger med til de andre Jellyfin-appene dine.
-- **Lyd og bilde som TV-en ikke kan spille av:** da ber Nyvy serveren om å konvertere filmen, hvis brukeren din har lov til det.
+- **Lyd og bilde som TV-en ikke kan spille av:** da ber Nyvy serveren om å konvertere filmen, hvis brukeren din har lov til det. Første gang kan en film som serveren konverterer, bruke opptil et minutts tid på å starte på en liten server.
 
 Direkte-TV og musikk fra Jellyfin vises ikke i Nyvy.
 
@@ -155,7 +155,7 @@ På detaljsiden for en film fra Jellyfin vises filens navn og størrelse og mapp
 
 ### Fortsett å se og sist lagt til
 
-Først i *Filmer* og *Serier* kommer favorittene dine, *Fortsett å se* (det du har begynt på) og *Nylig lagt til* (det leverandøren la til sist). På detaljsiden for noe du har begynt på, står det for eksempel *Fortsett fra 42:10*, med *Spill av fra start* ved siden av.
+Først i *Filmer* og *Serier* kommer favorittene dine, *Fortsett å se* (det du har begynt på) og *Nylig lagt til* (det leverandøren la til sist). På detaljsiden for noe du har begynt på, står det for eksempel *Fortsett fra 42:10*, med *Spill av fra start* ved siden av. En film kan begynne opptil 15 sekunder før stedet der du stoppet, fordi den da starter raskere.
 
 ### 4K, HDR og Dolby Vision
 
@@ -297,6 +297,9 @@ Leverandøren svarte ikke da Nyvy spurte om filmen eller serien. Velg *Prøv igj
 
 ### Bildet hakker eller laster hele tiden
 Sjekk nettverket. 4K trenger omtrent 25 Mbit/s stabilt, og kablet tilkobling er mer pålitelig enn wifi. Hakker bare én kanal eller film, ligger problemet som regel hos leverandøren. Når bildet i en film står stille og venter på data, vises et ventehjul på det til det fortsetter. Står bildet stille igjen og igjen, viser Nyvy av og til «Treg tilkobling: videoen venter på data», så du vet at appen ikke har hengt seg.
+
+### Bildet blir svart et øyeblikk rett etter at en film har startet (LG)
+Det er meningen. I 4K-filmer med 50–60 bilder i sekundet kan noen LG-TV-er vise tynne striper langs bildets øvre kant. Nyvy tar bort bildet i en femdels sekund, omtrent 2 sekunder etter starten, og da forsvinner stripene. Lyden fortsetter hele tiden.
 
 ### «Byttet til TV-ens egen spiller slik at filmen spilles av uten avbrudd»
 Noen få 4K-filmer med svært høy bitrate har partier som er for store for Nyvys spiller på TV-en. Da fortsetter Nyvy i TV-ens egen spiller fra samme sted, så filmen spilles videre. En undertekst du har valgt, tegnes da av TV-en i dens egen stil og kan se annerledes ut enn innstillingene dine.

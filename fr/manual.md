@@ -44,7 +44,7 @@ Nyvy affiche les films et séries de ton propre serveur Jellyfin, version 10.9 o
 
 - **Quick Connect :** choisis *Quick Connect* et Nyvy affiche un code. Ouvre le menu utilisateur dans une application Jellyfin où tu es déjà connecté, choisis Quick Connect et saisis le code. Tu n’as ainsi pas à taper le mot de passe avec la télécommande.
 - **Pareil partout :** les favoris, ce que tu as vu et l’endroit où tu t’es arrêté sont enregistrés sur le serveur et te suivent dans tes autres applications Jellyfin.
-- **Son et image que le téléviseur ne peut pas lire :** Nyvy demande au serveur de convertir le film, si ton utilisateur y est autorisé.
+- **Son et image que le téléviseur ne peut pas lire :** Nyvy demande au serveur de convertir le film, si ton utilisateur y est autorisé. La première fois, un film converti par le serveur peut mettre jusqu’à une minute environ à démarrer sur un petit serveur.
 
 La TV en direct et la musique de Jellyfin ne sont pas affichées dans Nyvy.
 
@@ -155,7 +155,7 @@ La page de détails d’un film de Jellyfin affiche le nom et la taille du fichi
 
 ### Reprendre et ajouts récents
 
-En tête de *Films* et *Séries* viennent tes favoris, *Reprendre* (ce que tu as commencé) et *Ajouts récents* (ce que le fournisseur a ajouté en dernier). La page de détails de quelque chose que tu as commencé indique par exemple *Reprendre à 42:10*, avec *Lire depuis le début* à côté.
+En tête de *Films* et *Séries* viennent tes favoris, *Reprendre* (ce que tu as commencé) et *Ajouts récents* (ce que le fournisseur a ajouté en dernier). La page de détails de quelque chose que tu as commencé indique par exemple *Reprendre à 42:10*, avec *Lire depuis le début* à côté. Un film peut commencer jusqu’à 15 secondes avant l’endroit où tu t’es arrêté, car il démarre ainsi plus vite.
 
 ### 4K, HDR et Dolby Vision
 
@@ -297,6 +297,9 @@ Le fournisseur n’a pas répondu quand Nyvy a demandé les détails du film ou 
 
 ### L’image saccade ou se recharge sans cesse
 Vérifie le réseau. La 4K demande environ 25 Mbit/s en continu, et une connexion filaire est plus fiable que le Wi-Fi. Si une seule chaîne ou un seul film saccade, le problème vient généralement du fournisseur. Quand l’image d’un film s’arrête en attendant des données, un indicateur de chargement s’affiche dessus jusqu’à ce qu’elle reprenne. Si l’image s’arrête encore et encore, Nyvy affiche de temps en temps « Connexion lente : la vidéo attend des données », pour que tu saches que l’application n’est pas bloquée.
+
+### L’image devient noire un instant juste après le début d’un film (LG)
+C’est voulu. Avec les films 4K à 50–60 images par seconde, certains téléviseurs LG peuvent afficher de fines traînées le long du bord supérieur de l’image. Nyvy retire l’image pendant un cinquième de seconde, environ 2 secondes après le début, et les traînées disparaissent. Le son continue pendant ce temps.
 
 ### « Passage au lecteur intégré du téléviseur pour une lecture fluide de ce film »
 Quelques films 4K à très haut débit ont des passages trop lourds pour le lecteur de Nyvy sur le téléviseur. Nyvy continue alors dans le lecteur intégré du téléviseur au même endroit, pour que le film continue. Les sous-titres choisis sont alors dessinés par le téléviseur dans son propre style et peuvent être différents de tes réglages.

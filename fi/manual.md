@@ -44,7 +44,7 @@ Nyvy näyttää elokuvat ja sarjat omalta Jellyfin-palvelimeltasi, jonka version
 
 - **Quick Connect:** valitse *Quick Connect*, niin Nyvy näyttää koodin. Avaa käyttäjävalikko Jellyfin-sovelluksessa, johon olet jo kirjautunut, valitse Quick Connect ja anna koodi. Näin sinun ei tarvitse kirjoittaa salasanaa kaukosäätimellä.
 - **Sama kaikkialla:** suosikit, katsotut ja kohdat, joihin jäit, tallentuvat palvelimelle ja näkyvät myös muissa Jellyfin-sovelluksissasi.
-- **Ääni ja kuva, joita televisio ei pysty toistamaan:** Nyvy pyytää palvelinta muuntamaan elokuvan, jos käyttäjälläsi on siihen lupa.
+- **Ääni ja kuva, joita televisio ei pysty toistamaan:** Nyvy pyytää palvelinta muuntamaan elokuvan, jos käyttäjälläsi on siihen lupa. Ensimmäisellä kerralla palvelimen muuntaman elokuvan käynnistyminen voi kestää pienellä palvelimella jopa noin minuutin.
 
 Jellyfinin suoraa TV:tä ja musiikkia ei näytetä Nyvyssä.
 
@@ -155,7 +155,7 @@ Jellyfin-elokuvan tietosivulla näkyvät tiedoston nimi ja koko sekä kansio, jo
 
 ### Jatka katsomista ja viimeksi lisätyt
 
-Kohtien *Elokuvat* ja *Sarjat* alussa ovat suosikkisi, *Jatka katsomista* (aloittamasi) ja *Viimeksi lisätyt* (palveluntarjoajan viimeksi lisäämät). Aloittamasi kohteen tietosivulla lukee esimerkiksi *Jatka kohdasta 42:10*, ja vieressä on *Toista alusta*.
+Kohtien *Elokuvat* ja *Sarjat* alussa ovat suosikkisi, *Jatka katsomista* (aloittamasi) ja *Viimeksi lisätyt* (palveluntarjoajan viimeksi lisäämät). Aloittamasi kohteen tietosivulla lukee esimerkiksi *Jatka kohdasta 42:10*, ja vieressä on *Toista alusta*. Elokuva voi alkaa enintään 15 sekuntia ennen kohtaa, johon jäit, koska silloin se käynnistyy nopeammin.
 
 ### 4K, HDR ja Dolby Vision
 
@@ -297,6 +297,9 @@ Palveluntarjoaja ei vastannut, kun Nyvy pyysi elokuvan tai sarjan tietoja. Valit
 
 ### Kuva pätkii tai latautuu jatkuvasti
 Tarkista verkko. 4K tarvitsee noin 25 Mbit/s tasaisesti, ja kiinteä yhteys on luotettavampi kuin wifi. Jos vain yksi kanava tai elokuva pätkii, ongelma on yleensä palveluntarjoajan päässä. Kun elokuvan kuva pysähtyy odottamaan dataa, sen päälle tulee latausosoitin, kunnes kuva jatkuu. Jos kuva pysähtyy yhä uudelleen, Nyvy näyttää välillä "Hidas yhteys: video odottaa dataa", jotta tiedät, ettei sovellus ole jumissa.
+
+### Kuva muuttuu hetkeksi mustaksi heti elokuvan alettua (LG)
+Tämä on tarkoituksellista. 4K-elokuvissa, joissa on 50–60 kuvaa sekunnissa, jotkin LG-televisiot voivat näyttää ohuita viivoja kuvan yläreunassa. Nyvy piilottaa kuvan sekunnin viidesosaksi noin 2 sekuntia alun jälkeen, ja viivat häviävät. Ääni jatkuu koko ajan.
 
 ### "Vaihdettiin television omaan soittimeen, jotta elokuva toistuu katkeamatta"
 Muutamassa erittäin suuren bittinopeuden 4K-elokuvassa on kohtia, jotka ovat liian suuria Nyvyn soittimelle televisiossa. Silloin Nyvy jatkaa television omassa soittimessa samasta kohdasta, jotta elokuva jatkuu. Valitsemasi tekstitys piirretään silloin television omalla tyylillä, joten se voi näyttää erilaiselta kuin asetuksesi.

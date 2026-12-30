@@ -44,7 +44,7 @@ Nyvy, kendi Jellyfin sunucunuzdaki filmleri ve dizileri gösterir; sunucu sürü
 
 - **Quick Connect:** *Quick Connect* seçeneğini seçin, Nyvy bir kod gösterir. Oturumunuzun açık olduğu bir Jellyfin uygulamasında kullanıcı menüsünü açın, Quick Connect’i seçin ve kodu girin. Böylece şifreyi kumandayla yazmanız gerekmez.
 - **Her yerde aynı:** favoriler, izledikleriniz ve kaldığınız yerler sunucuda saklanır ve diğer Jellyfin uygulamalarınızda da görünür.
-- **Televizyonun oynatamadığı ses ve görüntü:** kullanıcınızın izni varsa Nyvy sunucudan filmi dönüştürmesini ister.
+- **Televizyonun oynatamadığı ses ve görüntü:** kullanıcınızın izni varsa Nyvy sunucudan filmi dönüştürmesini ister. Sunucunun dönüştürdüğü bir filmin başlaması, küçük bir sunucuda ilk seferde yaklaşık bir dakikayı bulabilir.
 
 Jellyfin’deki canlı TV ve müzik Nyvy’de gösterilmez.
 
@@ -155,7 +155,7 @@ Jellyfin’deki bir filmin ayrıntı sayfasında dosyanın adı, boyutu ve sunuc
 
 ### İzlemeye devam et ve son eklenenler
 
-*Filmler* ve *Diziler* bölümlerinin başında favorileriniz, *İzlemeye devam et* (başladıklarınız) ve *Son eklenenler* (sağlayıcının en son ekledikleri) yer alır. Başladığınız bir şeyin ayrıntı sayfasında örneğin *42:10 itibarıyla devam et* yazar, yanında da *Baştan oynat* bulunur.
+*Filmler* ve *Diziler* bölümlerinin başında favorileriniz, *İzlemeye devam et* (başladıklarınız) ve *Son eklenenler* (sağlayıcının en son ekledikleri) yer alır. Başladığınız bir şeyin ayrıntı sayfasında örneğin *42:10 itibarıyla devam et* yazar, yanında da *Baştan oynat* bulunur. Film, kaldığınız yerden en fazla 15 saniye önce başlayabilir, çünkü böylece daha hızlı açılır.
 
 ### 4K, HDR ve Dolby Vision
 
@@ -297,6 +297,9 @@ Nyvy film veya dizinin ayrıntılarını istediğinde sağlayıcı yanıt vermed
 
 ### Görüntü takılıyor veya sürekli yükleniyor
 Ağı kontrol edin. 4K için yaklaşık 25 Mbit/sn kararlı hız gerekir ve kablolu bağlantı Wi-Fi’den daha güvenilirdir. Yalnızca bir kanal veya film takılıyorsa sorun genellikle sağlayıcıdadır. Bir filmin görüntüsü veri beklerken durduğunda, devam edene kadar üzerinde bir yükleme göstergesi görünür. Görüntü tekrar tekrar duruyorsa Nyvy, uygulamanın donmadığını bilmeniz için arada bir "Yavaş bağlantı: video veri bekliyor" gösterir.
+
+### Film başladıktan hemen sonra görüntü bir an kararıyor (LG)
+Bu bilerek yapılır. Saniyede 50–60 kare içeren 4K filmlerde bazı LG televizyonlar görüntünün üst kenarında ince çizgiler gösterebilir. Nyvy, başlangıçtan yaklaşık 2 saniye sonra görüntüyü saniyenin beşte biri kadar kaldırır ve çizgiler kaybolur. Bu sırada ses devam eder.
 
 ### "Filmin kesintisiz oynaması için televizyonun kendi oynatıcısına geçildi"
 Çok yüksek bit hızlı birkaç 4K filmde, Nyvy’nin televizyondaki oynatıcısı için fazla büyük bölümler vardır. Nyvy bu durumda filmin devam etmesi için aynı noktadan televizyonun kendi oynatıcısında sürdürür. Seçtiğiniz altyazı o zaman televizyon tarafından kendi stilinde çizilir ve ayarlarınızdan farklı görünebilir.

@@ -44,7 +44,7 @@ Nyvy pokazuje filmy i seriale z twojego serwera Jellyfin w wersji 10.9 lub nowsz
 
 - **Quick Connect:** wybierz *Quick Connect*, a Nyvy pokaże kod. Otwórz menu użytkownika w aplikacji Jellyfin, w której trwa już twoja sesja, wybierz Quick Connect i wpisz kod. Dzięki temu nie trzeba wpisywać hasła pilotem.
 - **Wszędzie to samo:** ulubione, obejrzane i miejsca wznowienia są zapisywane na serwerze i dostępne w innych twoich aplikacjach Jellyfin.
-- **Dźwięk i obraz, których telewizor nie odtworzy:** Nyvy prosi serwer o przekonwertowanie filmu, jeśli twój użytkownik ma na to zgodę.
+- **Dźwięk i obraz, których telewizor nie odtworzy:** Nyvy prosi serwer o przekonwertowanie filmu, jeśli twój użytkownik ma na to zgodę. Za pierwszym razem film przekonwertowany przez serwer może na małym serwerze uruchamiać się nawet około minuty.
 
 TV na żywo i muzyka z Jellyfin nie są pokazywane w Nyvy.
 
@@ -155,7 +155,7 @@ Strona szczegółów filmu z Jellyfin pokazuje nazwę i rozmiar pliku oraz folde
 
 ### Kontynuuj oglądanie i ostatnio dodane
 
-Na początku *Filmy* i *Seriale* są twoje ulubione, *Oglądaj dalej* (to, co zacząłeś) i *Ostatnio dodane* (to, co dostawca dodał ostatnio). Na stronie szczegółów czegoś, co zacząłeś, widać np. *Wznów od 42:10*, a obok *Odtwórz od początku*.
+Na początku *Filmy* i *Seriale* są twoje ulubione, *Oglądaj dalej* (to, co zacząłeś) i *Ostatnio dodane* (to, co dostawca dodał ostatnio). Na stronie szczegółów czegoś, co zacząłeś, widać np. *Wznów od 42:10*, a obok *Odtwórz od początku*. Film może zacząć się do 15 sekund przed miejscem, w którym przerwano oglądanie, bo wtedy uruchamia się szybciej.
 
 ### 4K, HDR i Dolby Vision
 
@@ -297,6 +297,9 @@ Dostawca nie odpowiedział, gdy Nyvy pytało o szczegóły filmu lub serialu. Wy
 
 ### Obraz się zacina lub ciągle wczytuje
 Sprawdź sieć. 4K potrzebuje około 25 Mbit/s stabilnie, a połączenie kablowe jest pewniejsze niż Wi-Fi. Jeśli zacina się tylko jeden kanał lub film, problem zwykle leży po stronie dostawcy. Gdy obraz filmu zatrzymuje się w oczekiwaniu na dane, pojawia się na nim wskaźnik ładowania, dopóki nie ruszy dalej. Jeśli obraz raz po raz się zatrzymuje, Nyvy co jakiś czas pokazuje „Wolne połączenie: wideo czeka na dane”, żeby było wiadomo, że aplikacja się nie zawiesiła.
+
+### Obraz na chwilę robi się czarny tuż po rozpoczęciu filmu (LG)
+To celowe. W filmach 4K z 50–60 klatkami na sekundę niektóre telewizory LG mogą pokazywać cienkie smugi wzdłuż górnej krawędzi obrazu. Nyvy ukrywa obraz na jedną piątą sekundy, około 2 sekund po starcie, i smugi znikają. Dźwięk jest w tym czasie odtwarzany dalej.
 
 ### „Przełączono na odtwarzacz telewizora, aby film odtwarzał się płynnie”
 Kilka filmów 4K o bardzo wysokiej przepływności ma fragmenty zbyt duże dla odtwarzacza Nyvy w telewizorze. Nyvy kontynuuje wtedy w odtwarzaczu telewizora od tego samego miejsca, żeby film grał dalej. Wybrane napisy rysuje wtedy telewizor we własnym stylu, więc mogą wyglądać inaczej niż w twoich ustawieniach.
