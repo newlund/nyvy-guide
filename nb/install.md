@@ -123,16 +123,18 @@ Installer den nye filen på samme måte. Konto, favoritter og innstillinger beho
 
 En Samsung-TV tar bare imot apper som er signert for akkurat den TV-en. Det gjør [TizenBrew Installer](https://github.com/reisxd/TizenBrewInstaller/releases/latest). Det er et gratis program for Windows, Mac og Linux, laget av andre og ikke av Nyvy, og du logger på Samsung-kontoen din med det.
 
-1. Last ned Nyvy-filen ovenfor og programmet, og start programmet.
+1. Last ned programmet og start det.
 2. Skriv inn TV-ens IP-adresse under **Connect to TV**.
-3. Velg **Select file to install** og velg Nyvy-filen.
-4. Logg på Samsung-kontoen din når programmet ber om det. Hvis installasjonen ikke fortsetter etterpå, velger du filen på nytt.
+3. Velg **Install from GitHub**, skriv `newlund/nyvy-guide` og trykk på Enter. Programmet henter selv den nyeste Nyvy.
+4. Logg på Samsung-kontoen din når programmet ber om det. Gjør deretter trinn 3 en gang til: installasjonen fortsetter ikke av seg selv.
 
-Har du Samsungs Tizen Studio, kan du signere og installere filen med det i stedet.
+Har du Samsungs Tizen Studio, kan du signere og installere filen ovenfor med det i stedet. Behold det samme sertifikatet for oppdateringer.
 
 ## Oppdatering
 
-Installer den nye filen på samme måte.
+Gjør trinn 2 og 3 igjen, på den samme datamaskinen. Kontoer, favoritter og innstillinger beholdes.
+
+**Ikke bruk «Select file to install»** i TizenBrew Installer. Det sletter sertifikatet som programmet har laget for deg, og da avviser TV-en neste oppdatering («Author certificate not match»). Skjer det, avinstallerer du Nyvy på TV-en og installerer på nytt; da går kontoer, favoritter og innstillinger tapt.
 
 ## Finnes ikke ennå
 

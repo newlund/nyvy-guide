@@ -123,16 +123,18 @@ Yeni dosyayı aynı şekilde yükleyin. Hesap, favoriler ve ayarlar korunur. Nyv
 
 Samsung televizyonlar yalnızca o televizyon için imzalanmış uygulamaları kabul eder. Bunu [TizenBrew Installer](https://github.com/reisxd/TizenBrewInstaller/releases/latest) yapar. Windows, Mac ve Linux için ücretsiz bir programdır; Nyvy tarafından değil, başkaları tarafından yapılmıştır ve bu programda Samsung hesabınıza giriş yaparsınız.
 
-1. Yukarıdaki Nyvy dosyasını ve programı indirin, ardından programı başlatın.
+1. Programı indirin ve başlatın.
 2. **Connect to TV** altına televizyonun IP adresini girin.
-3. **Select file to install** seçeneğini seçin ve Nyvy dosyasını belirtin.
-4. Program istediğinde Samsung hesabınıza giriş yapın. Kurulum bundan sonra devam etmezse dosyayı yeniden seçin.
+3. **Install from GitHub** seçeneğini seçin, `newlund/nyvy-guide` yazın ve Enter tuşuna basın. Program en yeni Nyvy sürümünü kendisi indirir.
+4. Program istediğinde Samsung hesabınıza giriş yapın. Ardından 3. adımı bir kez daha yapın: kurulum kendiliğinden devam etmez.
 
-Samsung’un Tizen Studio programı varsa dosyayı onunla da imzalayıp kurabilirsiniz.
+Samsung’un Tizen Studio programı varsa yukarıdaki dosyayı onunla da imzalayıp kurabilirsiniz. Güncellemeler için aynı sertifikayı kullanın.
 
 ## Güncelleme
 
-Yeni dosyayı aynı şekilde kurun.
+Aynı bilgisayarda 2. ve 3. adımları yeniden yapın. Hesaplar, favoriler ve ayarlar korunur.
+
+TizenBrew Installer’da **“Select file to install” seçeneğini kullanmayın**. Bu seçenek, programın sizin için oluşturduğu sertifikayı siler ve televizyon bir sonraki güncellemeyi reddeder (“Author certificate not match”). Böyle olursa Nyvy’yi televizyondan kaldırıp yeniden kurun; bu durumda hesaplar, favoriler ve ayarlar silinir.
 
 ## Henüz yok
 
