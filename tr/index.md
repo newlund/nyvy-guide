@@ -6,7 +6,7 @@ lang: tr
 
 # Nyvy yardım
 
-<p class="lead">Nyvy, webOS’lu LG televizyonlar ile Android TV / Google TV için bir IPTV ve Jellyfin medya oynatıcısıdır. IPTV sağlayıcınızdan veya kendi Jellyfin sunucunuzdan canlı TV, film ve dizi izleyin.</p>
+<p class="lead">Nyvy, webOS’lu LG televizyonlar ile Android TV / Google TV için bir IPTV ve Jellyfin medya oynatıcısıdır. <a href="install.html#samsung">Samsung televizyonlar</a> için bir beta sürümü de var. IPTV sağlayıcınızdan veya kendi Jellyfin sunucunuzdan canlı TV, film ve dizi izleyin.</p>
 
 <div class="cards">
   <a class="card" href="install.html"><strong>Kurulum</strong><span>Nyvy’yi indirin ve televizyonunuza kurun</span></a>

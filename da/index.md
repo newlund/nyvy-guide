@@ -6,7 +6,7 @@ lang: da
 
 # Hjælp til Nyvy
 
-<p class="lead">Nyvy er en medieafspiller til IPTV og Jellyfin, til LG-tv med webOS og til Android TV / Google TV. Se live-tv, film og serier fra din IPTV-udbyder eller din egen Jellyfin-server.</p>
+<p class="lead">Nyvy er en medieafspiller til IPTV og Jellyfin, til LG-tv med webOS og til Android TV / Google TV. Der findes også en beta til <a href="install.html#samsung">Samsung-tv</a>. Se live-tv, film og serier fra din IPTV-udbyder eller din egen Jellyfin-server.</p>
 
 <div class="cards">
   <a class="card" href="install.html"><strong>Installér</strong><span>Hent Nyvy og læg den på dit tv</span></a>

@@ -6,7 +6,7 @@ lang: es
 
 # Ayuda de Nyvy
 
-<p class="lead">Nyvy es un reproductor multimedia para IPTV y Jellyfin, para televisores LG con webOS y para Android TV / Google TV. Mira TV en directo, películas y series de tu proveedor de IPTV o de tu propio servidor Jellyfin.</p>
+<p class="lead">Nyvy es un reproductor multimedia para IPTV y Jellyfin, para televisores LG con webOS y para Android TV / Google TV. También hay una beta para <a href="install.html#samsung">televisores Samsung</a>. Mira TV en directo, películas y series de tu proveedor de IPTV o de tu propio servidor Jellyfin.</p>
 
 <div class="cards">
   <a class="card" href="install.html"><strong>Instalar</strong><span>Descarga Nyvy e instálala en tu televisor</span></a>
