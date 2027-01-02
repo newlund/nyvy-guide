@@ -16,6 +16,7 @@
       <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Nyvy" height="40" width="107">
     </a>
     <nav>
+      {% if L.about_page %}<a href="{{ '/' | append: page.lang | append: '/' | append: L.about_page | append: '.html' | relative_url }}">{{ L.about }}</a>{% endif %}
       <a href="{{ '/' | append: page.lang | append: '/' | append: L.install_page | append: '.html' | relative_url }}">{{ L.install }}</a>
       <a href="{{ '/' | append: page.lang | append: '/manual.html' | relative_url }}">{{ L.manual }}</a>
       <a href="{{ '/' | append: page.lang | append: '/' | append: L.support_page | append: '.html' | relative_url }}">{{ L.support }}</a>
@@ -34,7 +35,8 @@
   <main>
     {% if L.auto_note %}<p class="machine-note">{{ L.auto_note }}</p>{% endif %}
     {% if L.machine_note %}<p class="machine-note">{{ L.machine_note }} <a href="{{ page.url | replace_first: page.lang, 'en' | relative_url }}">{{ L.read_english }}</a></p>{% endif %}
-    {% if L and page.url contains '/manual' %}<p class="version">{{ L.for_version | replace: '%v', site.app_version }}</p>{% endif %}
+    {% assign about_url = '/' | append: L.about_page | append: '.html' %}
+    {% if L %}{% if page.url contains '/manual' or page.url contains about_url %}<p class="version">{{ L.for_version | replace: '%v', site.app_version }}</p>{% endif %}{% endif %}
     {{ content }}
   </main>
   {% if page.url contains '/install' or page.url contains '/installera' %}<script src="{{ '/assets/platform.js' | relative_url }}" defer></script>{% endif %}

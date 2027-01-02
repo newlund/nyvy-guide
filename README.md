@@ -3,7 +3,7 @@
 User manual, support page and privacy policy for **Nyvy**, a media player for IPTV and Jellyfin, for LG webOS, Android TV and Samsung (beta).
 Published with GitHub Pages at <https://newlund.github.io/nyvy-guide/> in the app's 13 languages (da, de, en, es, fi, fr, it, nb, nl, pl, pt, sv, tr).
 
-- `<language>/`: the pages, in Markdown: `index`, `install`, `manual`, `support`, `privacy` (Swedish: `installera`, `stod`, `integritet`). Manual headings use the same anchors in every language (`{#getting-started}` …).
+- `<language>/`: the pages, in Markdown: `index`, `about`, `install`, `manual`, `support`, `privacy` (Swedish: `om`, `installera`, `stod`, `integritet`). Manual headings use the same anchors in every language (`{#getting-started}` …).
 - `assets/screens/<language>/`: screenshots for the manuals (8 per language, 1280×720 JPEG), taken on the TV with demo data — no provider content, addresses or accounts. Remake them with `node scripts/guide-screenshots.mjs` in the app repo (TV on, Nyvy installed), then `node scripts/guide-screenshots-insert.mjs` to place them in the manuals.
 - `_data/i18n.yml`: each language's name, menu labels, page names and footer; the start page lists the languages from it.
 - Languages other than Swedish and English are machine-translated: their `machine_note` and `read_english` labels show a note on every page with a link to the English page. Remove a language's two labels once a native speaker has reviewed it.

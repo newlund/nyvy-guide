@@ -2,6 +2,8 @@
 # Page addresses: /<code>/manual.html, /<code>/<support>.html, /<code>/<privacy>.html
 da:
   name: Dansk
+  about: "Om Nyvy"
+  about_page: about
   manual: Vejledning
   support: Støt Nyvy
   privacy: Privatliv
@@ -19,6 +21,8 @@ da:
   read_english: "Læs den på engelsk"
 de:
   name: Deutsch
+  about: "Über Nyvy"
+  about_page: about
   manual: Anleitung
   support: Nyvy unterstützen
   privacy: Datenschutz
@@ -36,6 +40,8 @@ de:
   read_english: "Auf Englisch lesen"
 en:
   name: English
+  about: "About Nyvy"
+  about_page: about
   manual: Manual
   support: Support Nyvy
   privacy: Privacy
@@ -51,6 +57,8 @@ en:
   auto_note: "This guide is generated automatically and may contain errors."
 es:
   name: Español
+  about: "Acerca de Nyvy"
+  about_page: about
   manual: Manual
   support: Apoya a Nyvy
   privacy: Privacidad
@@ -68,6 +76,8 @@ es:
   read_english: "Leer en inglés"
 fr:
   name: Français
+  about: "À propos de Nyvy"
+  about_page: about
   manual: Manuel
   support: Soutenir Nyvy
   privacy: Confidentialité
@@ -85,6 +95,8 @@ fr:
   read_english: "Lire en anglais"
 it:
   name: Italiano
+  about: "Informazioni su Nyvy"
+  about_page: about
   manual: Manuale
   support: Sostieni Nyvy
   privacy: Privacy
@@ -102,6 +114,8 @@ it:
   read_english: "Leggi in inglese"
 nl:
   name: Nederlands
+  about: "Over Nyvy"
+  about_page: about
   manual: Handleiding
   support: Steun Nyvy
   privacy: Privacy
@@ -119,6 +133,8 @@ nl:
   read_english: "Lees in het Engels"
 nb:
   name: Norsk
+  about: "Om Nyvy"
+  about_page: about
   manual: Brukerveiledning
   support: Støtt Nyvy
   privacy: Personvern
@@ -136,6 +152,8 @@ nb:
   read_english: "Les den på engelsk"
 pl:
   name: Polski
+  about: "O Nyvy"
+  about_page: about
   manual: Instrukcja
   support: Wesprzyj Nyvy
   privacy: Prywatność
@@ -153,6 +171,8 @@ pl:
   read_english: "Czytaj po angielsku"
 pt:
   name: Português
+  about: "Sobre o Nyvy"
+  about_page: about
   manual: Manual
   support: Apoie o Nyvy
   privacy: Privacidade
@@ -170,6 +190,8 @@ pt:
   read_english: "Ler em inglês"
 fi:
   name: Suomi
+  about: "Tietoa Nyvystä"
+  about_page: about
   manual: Käyttöohje
   support: Tue Nyvyä
   privacy: Tietosuoja
@@ -187,6 +209,8 @@ fi:
   read_english: "Lue englanniksi"
 sv:
   name: Svenska
+  about: Om Nyvy
+  about_page: om
   manual: Manual
   support: Stöd Nyvy
   privacy: Integritet
@@ -202,6 +226,8 @@ sv:
   auto_note: "Den här guiden är automatiskt genererad och kan innehålla fel."
 tr:
   name: Türkçe
+  about: "Nyvy hakkında"
+  about_page: about
   manual: Kılavuz
   support: Nyvy’yi destekle
   privacy: Gizlilik
