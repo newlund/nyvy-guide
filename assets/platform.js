@@ -1,5 +1,5 @@
-// Install page: show the steps for one platform (LG webOS or Android TV). #android in the address picks
-// Android; the choice is kept for the next visit. Without JavaScript both sections stay visible.
+// Install page: show the steps for one platform (LG webOS, Android TV or Samsung). #android or #samsung in the
+// address picks it; the choice is kept for the next visit. Without JavaScript all sections stay visible.
 (function () {
   var sw = document.querySelector('.platform-switch');
   if (!sw) return;
@@ -16,10 +16,11 @@
       var p = this.getAttribute('data-platform');
       show(p);
       try { localStorage.setItem('nyvy-platform', p); } catch (e) {}
-      history.replaceState(null, '', p === 'android' ? '#android' : location.pathname + location.search);
+      history.replaceState(null, '', p !== 'lg' ? '#' + p : location.pathname + location.search);
     });
   }
-  var first = location.hash === '#android' ? 'android' : location.hash === '#lg' ? 'lg' : stored() || 'lg';
-  show(first === 'android' ? 'android' : 'lg');
+  function known(p) { return p && sw.querySelector('button[data-platform="' + p + '"]') ? p : null; }
+  var hash = /^#(lg|android|samsung)$/.exec(location.hash);
+  show(known(hash && hash[1]) || known(stored()) || 'lg');
   sw.hidden = false;
 })();

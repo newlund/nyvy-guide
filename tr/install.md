@@ -9,6 +9,7 @@ lang: tr
 <div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
   <button type="button" data-platform="lg">LG webOS</button>
   <button type="button" data-platform="android">Android TV / Google TV</button>
+  <button type="button" data-platform="samsung">Samsung (beta)</button>
 </div>
 
 <div class="platform" data-platform="lg" markdown="1">
@@ -67,7 +68,7 @@ Geliştirici modu, Developer Mode uygulamasında gösterilen sınırlı bir sür
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy, Android TV ve Google TV’de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır; orada ileri sararken önizleme görüntüleri henüz yoktur.</p>
+<p class="lead">Nyvy, Android TV ve Google TV’de çalışır; örneğin Google TV’li bir Chromecast’te. Henüz Google Play’de değil, bu yüzden dosyayı kendiniz yüklersiniz. Video, Android’in kendi oynatıcısında oynatılır.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Nyvy {{ site.app_version }} indir</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Yenilikler</a></p>
 
@@ -101,5 +102,42 @@ Menü adları modele göre biraz farklı olabilir.
 ## Güncelleme
 
 Yeni dosyayı aynı şekilde yükleyin. Hesap, favoriler ve ayarlar korunur. Nyvy ileride Google Play’e gelirse, onu yüklemeden önce bu sürümü bir kez kaldırın.
+
+</div>
+
+<div class="platform" data-platform="samsung" markdown="1">
+
+<h2 class="platform-title">Samsung (beta)</h2>
+
+<p class="lead"><strong>Bu bir beta sürümüdür.</strong> Nyvy yalnızca Samsung’un TV emülatöründe çalıştırıldı, hiçbir zaman gerçek bir Samsung televizyonda çalıştırılmadı; aşağıdaki adımlar da gerçek bir televizyonda denenmedi. Tizen 7.0 ve sonrası içindir: 2023 ve sonrası televizyonlar ile Samsung’un yükselttiği daha eski modeller. Samsung’un uygulama mağazasında yoktur.</p>
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-samsung-unsigned.wgt">Nyvy {{ site.app_version }} indir</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Yenilikler</a></p>
+
+## 1. Televizyonda geliştirici modunu açın
+
+1. **Apps** bölümünü açın ve kumandayla **12345** yazın.
+2. **Developer mode** seçeneğini açın ve bilgisayarınızın IP adresini girin.
+3. Televizyonu yeniden başlatın: Samsung logosu görünene kadar güç düğmesini basılı tutun.
+
+## 2. Nyvy’yi kurun
+
+Samsung televizyonlar yalnızca o televizyon için imzalanmış uygulamaları kabul eder. Bunu [TizenBrew Installer](https://github.com/reisxd/TizenBrewInstaller/releases/latest) yapar. Windows, Mac ve Linux için ücretsiz bir programdır; Nyvy tarafından değil, başkaları tarafından yapılmıştır ve bu programda Samsung hesabınıza giriş yaparsınız.
+
+1. Yukarıdaki Nyvy dosyasını ve programı indirin, ardından programı başlatın.
+2. **Connect to TV** altına televizyonun IP adresini girin.
+3. **Select file to install** seçeneğini seçin ve Nyvy dosyasını belirtin.
+4. Program istediğinde Samsung hesabınıza giriş yapın. Kurulum bundan sonra devam etmezse dosyayı yeniden seçin.
+
+Samsung’un Tizen Studio programı varsa dosyayı onunla da imzalayıp kurabilirsiniz.
+
+## Güncelleme
+
+Yeni dosyayı aynı şekilde kurun.
+
+## Henüz yok
+
+Canlı yayınlarda altyazılar ve ileri sararken önizleme görüntüleri.
+
+Denediniz mi? [Nasıl gittiğini](https://github.com/newlund/nyvy-guide/issues) ve televizyonunuzun modelini bize yazın.
 
 </div>

@@ -108,8 +108,9 @@ main img {
   font-size: 15px;
 }
 .machine-note { color: var(--dim); font-size: 14px; margin: 16px 0 0; }
-/* Install page: LG webOS or Android TV (assets/platform.js; without JavaScript both are shown). */
-.platform-switch { display: inline-flex; gap: 4px; margin: 8px 0 20px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-elev); }
+/* Install page: LG webOS, Android TV or Samsung (assets/platform.js; without JavaScript all are shown). */
+/* Three names don't fit beside each other on a phone. */
+.platform-switch { display: inline-flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 20px; padding: 4px; border: 1px solid var(--line); border-radius: 26px; background: var(--bg-elev); }
 .platform-switch[hidden] { display: none; }
 .platform-switch button { font: inherit; font-weight: 600; padding: 10px 22px; border: 0; border-radius: 999px; background: transparent; color: var(--dim); cursor: pointer; }
 .platform-switch button:hover { color: var(--text); }

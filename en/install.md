@@ -9,6 +9,7 @@ lang: en
 <div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
   <button type="button" data-platform="lg">LG webOS</button>
   <button type="button" data-platform="android">Android TV / Google TV</button>
+  <button type="button" data-platform="samsung">Samsung (beta)</button>
 </div>
 
 <div class="platform" data-platform="lg" markdown="1">
@@ -67,7 +68,7 @@ Developer Mode runs for a limited time, shown in the Developer Mode app. Open it
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy runs on Android TV and Google TV, for example a Chromecast with Google TV. It isn't in Google Play yet, so you install the file yourself. Video plays in Android's own player; seek preview pictures aren't available there yet.</p>
+<p class="lead">Nyvy runs on Android TV and Google TV, for example a Chromecast with Google TV. It isn't in Google Play yet, so you install the file yourself. Video plays in Android's own player.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Download Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">What's new</a></p>
 
@@ -101,5 +102,42 @@ The menu names can differ a little between models.
 ## Updating
 
 Install the new file the same way. Your account, favorites and settings are kept. If Nyvy later comes to Google Play, uninstall this version once before installing that one.
+
+</div>
+
+<div class="platform" data-platform="samsung" markdown="1">
+
+<h2 class="platform-title">Samsung (beta)</h2>
+
+<p class="lead"><strong>This is a beta.</strong> Nyvy has only run in Samsung’s TV emulator, never on a real Samsung TV, and the steps below haven’t been tried on one. It is for Tizen 7.0 and later: TVs from 2023 and on, and older ones that Samsung has upgraded. It isn’t in Samsung’s app store.</p>
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-samsung-unsigned.wgt">Download Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">What's new</a></p>
+
+## 1. Turn on Developer Mode on the TV
+
+1. Open **Apps** and type **12345** with the remote.
+2. Turn on **Developer mode** and enter your computer’s IP address.
+3. Restart the TV: hold the power button until the Samsung logo appears.
+
+## 2. Install Nyvy
+
+A Samsung TV only takes apps that are signed for that very TV. [TizenBrew Installer](https://github.com/reisxd/TizenBrewInstaller/releases/latest) does that. It is a free program for Windows, Mac and Linux, made by others and not by Nyvy, and you sign in to your Samsung account with it.
+
+1. Download the Nyvy file above and the program, and start the program.
+2. Under **Connect to TV**, enter the TV’s IP address.
+3. Choose **Select file to install** and pick the Nyvy file.
+4. Sign in to your Samsung account when the program asks. If the installation doesn’t continue afterwards, pick the file again.
+
+If you have Samsung’s Tizen Studio, you can sign and install the file with that instead.
+
+## Updating
+
+Install the new file the same way.
+
+## Not there yet
+
+Subtitles in live broadcasts, and preview pictures while seeking.
+
+Have you tried it? [Tell us how it went](https://github.com/newlund/nyvy-guide/issues), and which TV model you have.
 
 </div>

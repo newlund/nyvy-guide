@@ -9,6 +9,7 @@ lang: fi
 <div class="platform-switch" role="group" aria-label="{{ site.data.i18n[page.lang].choose_tv }}" hidden>
   <button type="button" data-platform="lg">LG webOS</button>
   <button type="button" data-platform="android">Android TV / Google TV</button>
+  <button type="button" data-platform="samsung">Samsung (beta)</button>
 </div>
 
 <div class="platform" data-platform="lg" markdown="1">
@@ -67,7 +68,7 @@ Kehittäjätila on voimassa rajoitetun ajan, joka näkyy Developer Mode -sovellu
 
 <h2 class="platform-title">Android TV / Google TV</h2>
 
-<p class="lead">Nyvy toimii Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa; kelauksen esikatselukuvia siellä ei vielä ole.</p>
+<p class="lead">Nyvy toimii Android TV:ssä ja Google TV:ssä, esimerkiksi Chromecast with Google TV:ssä. Se ei ole vielä Google Playssa, joten asennat tiedoston itse. Video toistetaan Androidin omassa soittimessa.</p>
 
 <p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-android.apk">Lataa Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
 
@@ -101,5 +102,42 @@ Valikoiden nimet voivat vaihdella hieman mallista toiseen.
 ## Päivittäminen
 
 Asenna uusi tiedosto samalla tavalla. Tili, suosikit ja asetukset säilyvät. Jos Nyvy tulee myöhemmin Google Playhin, poista tämä versio kerran ennen sen asentamista.
+
+</div>
+
+<div class="platform" data-platform="samsung" markdown="1">
+
+<h2 class="platform-title">Samsung (beta)</h2>
+
+<p class="lead"><strong>Tämä on beetaversio.</strong> Nyvyä on ajettu vain Samsungin TV-emulaattorissa, ei koskaan oikeassa Samsung-televisiossa, eikä alla olevia vaiheita ole kokeiltu sellaisessa. Se on tarkoitettu Tizen 7.0:lle ja uudemmille: vuoden 2023 ja sitä uudemmille televisioille sekä vanhemmille, jotka Samsung on päivittänyt. Se ei ole Samsungin sovelluskaupassa.</p>
+
+<p><a class="button" href="https://github.com/newlund/nyvy-guide/releases/download/v{{ site.app_version }}/nyvy-{{ site.app_version }}-samsung-unsigned.wgt">Lataa Nyvy {{ site.app_version }}</a> <a class="button secondary" href="https://github.com/newlund/nyvy-guide/releases/tag/v{{ site.app_version }}">Uutta</a></p>
+
+## 1. Ota kehittäjätila käyttöön televisiossa
+
+1. Avaa **Apps** ja näppäile kaukosäätimellä **12345**.
+2. Kytke **Developer mode** päälle ja anna tietokoneesi IP-osoite.
+3. Käynnistä televisio uudelleen: pidä virtapainiketta painettuna, kunnes Samsungin logo tulee näkyviin.
+
+## 2. Asenna Nyvy
+
+Samsung-televisio hyväksyy vain sovelluksia, jotka on allekirjoitettu juuri sille televisiolle. Sen tekee [TizenBrew Installer](https://github.com/reisxd/TizenBrewInstaller/releases/latest). Se on ilmainen ohjelma Windowsille, Macille ja Linuxille. Sen ovat tehneet muut, ei Nyvy, ja kirjaudut siinä Samsung-tilillesi.
+
+1. Lataa yllä oleva Nyvy-tiedosto ja ohjelma, ja käynnistä ohjelma.
+2. Anna television IP-osoite kohtaan **Connect to TV**.
+3. Valitse **Select file to install** ja sitten Nyvy-tiedosto.
+4. Kirjaudu Samsung-tilillesi, kun ohjelma pyytää sitä. Jos asennus ei jatku sen jälkeen, valitse tiedosto uudelleen.
+
+Jos sinulla on Samsungin Tizen Studio, voit allekirjoittaa ja asentaa tiedoston sillä.
+
+## Päivittäminen
+
+Asenna uusi tiedosto samalla tavalla.
+
+## Ei vielä saatavilla
+
+Suorien lähetysten tekstitykset ja kelauksen esikatselukuvat.
+
+Kokeilitko? [Kerro, miten kävi](https://github.com/newlund/nyvy-guide/issues) ja mikä televisiomalli sinulla on.
 
 </div>
